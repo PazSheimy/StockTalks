@@ -17,14 +17,6 @@
    "hits": 18
   },
   {
-   "t": "SHAZ",
-   "name": "SharonAI",
-   "cik": 2068385,
-   "ind": "ai-infrastructure",
-   "phrase": "GPU cloud",
-   "hits": 15
-  },
-  {
    "t": "NCLA",
    "name": "Nuclea Energy",
    "cik": 2101996,
@@ -113,27 +105,11 @@
    "hits": 9
   },
   {
-   "t": "ASPI",
-   "name": "ASP Isotopes",
-   "cik": 1921865,
-   "ind": "nuclear-energy",
-   "phrase": "HALEU",
-   "hits": 9
-  },
-  {
    "t": "BGLC",
    "name": "BioNexus Gene Lab",
    "cik": 1737523,
    "ind": "healthcare-technology",
    "phrase": "liquid biopsy",
-   "hits": 9
-  },
-  {
-   "t": "MSEX",
-   "name": "Middlesex Water Co",
-   "cik": 66004,
-   "ind": "water-technology",
-   "phrase": "water treatment",
    "hits": 9
   },
   {
@@ -1196,6 +1172,30 @@
    "t": "ASX",
    "name": "ASE Technology Holding",
    "cik": 1122411,
+   "ind": "semiconductors",
+   "phrase": "advanced packaging",
+   "hits": 3
+  },
+  {
+   "t": "ACMR",
+   "name": "ACM Research",
+   "cik": 1680062,
+   "ind": "semiconductors",
+   "phrase": "advanced packaging",
+   "hits": 3
+  },
+  {
+   "t": "Q",
+   "name": "Qnity Electronics",
+   "cik": 2058873,
+   "ind": "semiconductors",
+   "phrase": "advanced packaging",
+   "hits": 3
+  },
+  {
+   "t": "ESI",
+   "name": "Element Solutions",
+   "cik": 1590714,
    "ind": "semiconductors",
    "phrase": "advanced packaging",
    "hits": 3

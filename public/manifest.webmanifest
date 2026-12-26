@@ -1,0 +1,12 @@
+{
+  "name": "Stock Talks",
+  "short_name": "Stock Talks",
+  "description": "Learn to find and analyze growth companies in bite-sized cards.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0c1220",
+  "theme_color": "#0c1220",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c1220">
+<meta name="description" content="Learn to analyze growth companies in bite-sized cards, with a screener that updates every day.">
+<title>Stock Talks – learn to find growth companies</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Stock Talks">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <h1>📈 Stock Talks</h1>
+    <span id="streak" class="count" title="Lesson cards learned"></span>
+    <button id="aboutBtn" class="icon" aria-label="About">ℹ️</button>
+  </div>
+  <nav id="tabs" class="chips" aria-label="Sections"></nav>
+</header>
+
+<main id="view" class="view"></main>
+
+<dialog id="sheet" class="sheet"></dialog>
+
+<dialog id="about">
+  <h2>About Stock Talks</h2>
+  <p>A daily routine for learning how to find and analyze growth companies: short lesson cards, one company studied step by step each week, and a screener of about 200 companies in 15 industries that updates itself.</p>
+  <p>The numbers come from official company filings on SEC EDGAR, prices from Yahoo Finance and headlines from Google News. They are read by a program and can contain errors: check the original filing before relying on a figure.</p>
+  <p><strong>This is a learning tool, not financial advice.</strong> The score describes past figures. It does not predict share prices.</p>
+  <p>Your notes, journal and progress are stored in this browser only.</p>
+  <p class="row">
+    <button id="exportBtn" class="pill">⬇️ Save a backup</button>
+    <button id="importBtn" class="pill">⬆️ Restore a backup</button>
+    <input id="importFile" type="file" accept="application/json" hidden>
+  </p>
+  <p id="dataDate" class="muted"></p>
+  <form method="dialog"><button class="pill primary">Close</button></form>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>

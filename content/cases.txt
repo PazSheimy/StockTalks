@@ -1,0 +1,152 @@
+# Saturday case studies: one historical investment per week, successes and failures in turn.
+#
+#   ## Company | emoji | success or failure | years
+#   @ Card title
+#   Paragraph.
+#   ! Optional takeaway.
+#
+# Figures are rounded and come from company reports and widely reported history.
+
+## Amazon | 📦 | success | 1997–2010
+
+@ The story
+Amazon listed its shares in 1997 as an online bookshop. By the end of 1999 the price had risen about fifty times. Then the internet bubble burst, and between December 1999 and September 2001 the shares lost more than 90% of their value. Many newspapers predicted bankruptcy.
+
+@ What the numbers showed
+During the collapse, revenue kept growing: about $1.6 billion in 1999, $2.8 billion in 2000 and $3.1 billion in 2001. Customers kept coming back. At the end of 2001 Amazon reported its first quarterly profit. The share price told one story and the business told another.
+
+@ The lesson
+The shares took about eight years to return to their 1999 high, and later rose several hundred times above it. Investors who watched revenue, customers and cash could see that the business was alive.
+! A falling price is information about the market's mood. Check the business figures before deciding what it means.
+
+## Cisco | 🌐 | failure | 2000–2020
+
+@ The story
+In March 2000 Cisco, which makes the equipment that runs the internet, became the most valuable company in the world at over $500 billion. It was profitable, growing about 50% a year and the leader in its market. Almost every analyst recommended it.
+
+@ What the numbers showed
+The price was well over 100 times yearly profit. That assumed fast growth for decades. When customers cut spending in 2001, revenue fell and the shares lost more than 80%. The business recovered and revenue later tripled.
+
+@ The lesson
+The shares stayed below their 2000 peak for more than twenty years. Nothing was wrong with the company. The price paid in 2000 already contained all the growth that followed.
+! A great business bought at an extreme price can be a poor investment for a generation.
+
+## Nvidia | 🎮 | success | 1999–2024
+
+@ The story
+Nvidia began by making graphics chips for video games. In 2006 it released CUDA, software that let scientists use those chips for general calculations. For years this cost money and earned little. When AI research took off after 2012, researchers were already using Nvidia chips and its software.
+
+@ What the numbers showed
+The shares fell about 85% in 2002, about 80% in 2008 and about 65% in 2022. Each time the company kept investing in research. Data center revenue grew from under $1 billion in 2016 to tens of billions a year by 2024, with gross margins above 70%.
+
+@ The lesson
+The moat was the software and the developers trained on it, built over fifteen years before it paid off.
+! Look for companies investing patiently in something that customers will find hard to leave. Expect very deep falls along the way.
+
+## Enron | 🧨 | failure | 1996–2001
+
+@ The story
+Enron was an energy company that turned itself into a trader of gas, electricity and other contracts. In 2000 it reported over $100 billion of revenue and was named America's most innovative company six years in a row. In December 2001 it went bankrupt.
+
+@ What the numbers showed
+Reported profits rose every year, but cash from operations did not follow. Enron recorded the expected future profit of long contracts immediately, and it moved debt into partnerships run by its own finance chief. The annual report disclosed these partnerships in footnotes that few people read.
+
+@ The lesson
+Shareholders lost everything, as did employees who held their pensions in Enron shares.
+! When profit rises and cash does not, and you cannot explain how the company makes money, stay out.
+
+## Monster Beverage | 🥤 | success | 2002–2015
+
+@ The story
+Hansen Natural was a small California maker of juices and sodas. In 2002 it launched Monster, an energy drink in a large can. It had no technology and no patents. It was one of the best performing US stocks of the following decade.
+
+@ What the numbers showed
+Sales grew from under $100 million in 2002 to over $2 billion in 2012. The company owned no factories and paid others to make and deliver the drinks, so it needed little capital and earned very high returns on it. It had almost no debt.
+
+@ The lesson
+The shares multiplied several hundred times. Few analysts followed the company in the early years.
+! Multibaggers are not always technology companies. Look for fast growth, high returns on capital and a small starting size.
+
+## Zoom | 🎥 | failure | 2020–2023
+
+@ The story
+When offices closed in 2020, Zoom became the way the world held meetings. Revenue grew from $623 million to $2.65 billion in one year. The product worked well and the company was profitable. The shares rose about eightfold in ten months.
+
+@ What the numbers showed
+At the peak in October 2020, the company was valued at over 100 times its sales. That assumed the 2020 growth would continue. When offices reopened, growth fell to single digits, and large competitors bundled video meetings with their other software.
+
+@ The lesson
+The shares lost about 90% from the peak, while revenue kept rising slowly and the company stayed profitable.
+! Ask whether a jump in demand is permanent or was pulled forward from future years, and what the price assumes.
+
+## Netflix | 🎬 | success | 2002–2021
+
+@ The story
+Netflix started by mailing DVDs. In 2007 it began streaming films over the internet, competing against its own DVD business. In 2011 it tried to split the two services, lost 800,000 subscribers, and the shares fell about 75%.
+
+@ What the numbers showed
+Subscribers returned and kept growing, from about 23 million in 2011 to over 200 million in 2021. The company borrowed heavily to make its own series, so free cash flow was negative for years while reported profit was positive.
+
+@ The lesson
+Management was willing to damage a profitable product to build its replacement, and admitted its mistake in 2011 quickly.
+! Judge management by how it responds when a decision goes wrong. Watch whether subscriber growth, the key measure, recovers.
+
+## Peloton | 🚴 | failure | 2019–2022
+
+@ The story
+Peloton sold exercise bikes with a screen and a monthly subscription to online classes. In 2020 gyms closed and demand exploded. Revenue reached $4 billion and the company was valued at about $50 billion. Management ordered huge inventories and bought a factory.
+
+@ What the numbers showed
+When gyms reopened, sales of bikes fell sharply. The company was left with unsold stock, high fixed costs and large losses. Its growth had depended on selling expensive hardware once to each household.
+
+@ The lesson
+The shares lost about 95% from their peak.
+! Be careful when management treats an unusual year as the new normal and builds capacity for it.
+
+## Tesla | 🚘 | success | 2012–2021
+
+@ The story
+In 2018 Tesla was struggling to build its first mass-market car, the Model 3. It was losing money, had billions in debt, and its chief executive later said it was within weeks of bankruptcy. It was the most heavily shorted stock in the US.
+
+@ What the numbers showed
+Deliveries rose from about 100,000 cars in 2017 to nearly 500,000 in 2020. From late 2019 the company reported profits each quarter. In 2020 it sold over $12 billion of new shares at high prices, which removed the bankruptcy risk.
+
+@ The lesson
+The shares rose more than tenfold in two years. For much of the previous decade the outcome was uncertain, and the company could have failed.
+! Survival was not guaranteed. Position size is what lets you hold a company through such a period.
+
+## WeWork | 🏢 | failure | 2010–2023
+
+@ The story
+WeWork rented office buildings on long leases, decorated them and rented desks by the month. It described itself as a technology company. In 2019 private investors valued it at $47 billion and it prepared to sell shares to the public.
+
+@ What the numbers showed
+The listing document showed a loss of $1.9 billion on $1.8 billion of revenue in 2018. Each new office increased the loss. The company owed tens of billions in long leases while its customers could leave in a month. The founder controlled the votes and did business with the company himself.
+
+@ The lesson
+The listing was cancelled. WeWork later went public at a fraction of that value and filed for bankruptcy in 2023.
+! Read the actual filing. Check whether each unit earns money and who controls the company.
+
+## Nikola | 🚛 | failure | 2020–2025
+
+@ The story
+Nikola promised hydrogen and electric trucks. It listed in June 2020 through a merger with a shell company, without selling a single truck. Within days it was valued at about $30 billion, more than Ford at the time.
+
+@ What the numbers showed
+There was no revenue from trucks. In September 2020 a research firm reported that a promotional video of a moving truck had been filmed by rolling it down a hill. The founder left, and in 2022 a court convicted him of fraud.
+
+@ The lesson
+The company filed for bankruptcy in 2025.
+! With no revenue, a company is valued on its story. Check what has been built and delivered, and treat promotional founders with caution.
+
+## Kodak | 📷 | failure | 1975–2012
+
+@ The story
+Kodak dominated photographic film for a century. In 1975 one of its own engineers built the first digital camera. Management decided not to pursue it, because film was extremely profitable and digital photography would replace it.
+
+@ What the numbers showed
+Film earned gross margins of around 70%. Digital cameras earned much less, and phones later made cameras free. Kodak's revenue peaked in the 1990s and then declined each year as film sales fell.
+
+@ The lesson
+Kodak filed for bankruptcy in 2012.
+! A moat can be made worthless by a new technology. Ask what could replace the product, and whether management would give up today's profit to respond.

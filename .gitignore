@@ -1,0 +1,3 @@
+# Downloaded data is cached here and can be fetched again.
+data/cache/
+__pycache__/

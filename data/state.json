@@ -1,0 +1,1225 @@
+{
+ "discovered": [
+  {
+   "t": "SDEV",
+   "name": "Stablecoin Development",
+   "cik": 1389545,
+   "ind": "financial-technology",
+   "phrase": "stablecoin",
+   "hits": 23
+  },
+  {
+   "t": "NIMU",
+   "name": "Non Invasive Monitoring Systems Inc /Fl/",
+   "cik": 720762,
+   "ind": "space-technology",
+   "phrase": "low Earth orbit",
+   "hits": 16
+  },
+  {
+   "t": "SHAZ",
+   "name": "SharonAI",
+   "cik": 2068385,
+   "ind": "ai-infrastructure",
+   "phrase": "GPU cloud",
+   "hits": 15
+  },
+  {
+   "t": "NCLA",
+   "name": "Nuclea Energy",
+   "cik": 2101996,
+   "ind": "nuclear-energy",
+   "phrase": "small modular reactor",
+   "hits": 15
+  },
+  {
+   "t": "VUECF",
+   "name": "Verdera Energy",
+   "cik": 2111453,
+   "ind": "nuclear-energy",
+   "phrase": "microreactor",
+   "hits": 15
+  },
+  {
+   "t": "IMDX",
+   "name": "Insight Molecular Diagnostics",
+   "cik": 1642380,
+   "ind": "healthcare-technology",
+   "phrase": "molecular diagnostics",
+   "hits": 13
+  },
+  {
+   "t": "SEQC",
+   "name": "SeeQC",
+   "cik": 1779977,
+   "ind": "quantum-computing",
+   "phrase": "quantum computing",
+   "hits": 13
+  },
+  {
+   "t": "AGLT",
+   "name": "Agility Robotics",
+   "cik": 2074973,
+   "ind": "robotics",
+   "phrase": "humanoid robot",
+   "hits": 12
+  },
+  {
+   "t": "FJET",
+   "name": "Starfighters Space",
+   "cik": 1947016,
+   "ind": "space-technology",
+   "phrase": "low Earth orbit",
+   "hits": 12
+  },
+  {
+   "t": "STI",
+   "name": "Solidion Technology",
+   "cik": 1881551,
+   "ind": "energy-storage",
+   "phrase": "solid-state battery",
+   "hits": 12
+  },
+  {
+   "t": "QMLS",
+   "name": "QumulusAI",
+   "cik": 2084026,
+   "ind": "ai-infrastructure",
+   "phrase": "GPU cloud",
+   "hits": 11
+  },
+  {
+   "t": "HAWK",
+   "name": "HawkEye 360",
+   "cik": 1750704,
+   "ind": "space-technology",
+   "phrase": "satellite constellation",
+   "hits": 10
+  },
+  {
+   "t": "BLGO",
+   "name": "Biolargo Inc",
+   "cik": 880242,
+   "ind": "energy-storage",
+   "phrase": "grid-scale energy storage",
+   "hits": 10
+  },
+  {
+   "t": "LIS",
+   "name": "LIS Technologies",
+   "cik": 1973276,
+   "ind": "nuclear-energy",
+   "phrase": "microreactor",
+   "hits": 9
+  },
+  {
+   "t": "ASPI",
+   "name": "ASP Isotopes",
+   "cik": 1921865,
+   "ind": "nuclear-energy",
+   "phrase": "HALEU",
+   "hits": 9
+  },
+  {
+   "t": "BGLC",
+   "name": "BioNexus Gene Lab",
+   "cik": 1737523,
+   "ind": "healthcare-technology",
+   "phrase": "liquid biopsy",
+   "hits": 9
+  },
+  {
+   "t": "MSEX",
+   "name": "Middlesex Water Co",
+   "cik": 66004,
+   "ind": "water-technology",
+   "phrase": "water treatment",
+   "hits": 9
+  },
+  {
+   "t": "DGXX",
+   "name": "Digi Power X",
+   "cik": 1854368,
+   "ind": "ai-infrastructure",
+   "phrase": "AI data center",
+   "hits": 8
+  },
+  {
+   "t": "BIAI",
+   "name": "Bitari",
+   "cik": 2091680,
+   "ind": "ai-infrastructure",
+   "phrase": "AI data center",
+   "hits": 8
+  },
+  {
+   "t": "FISN",
+   "name": "Deep Fission Inc",
+   "cik": 1918102,
+   "ind": "nuclear-energy",
+   "phrase": "small modular reactor",
+   "hits": 8
+  },
+  {
+   "t": "EU",
+   "name": "enCore Energy",
+   "cik": 1500881,
+   "ind": "nuclear-energy",
+   "phrase": "small modular reactor",
+   "hits": 8
+  },
+  {
+   "t": "SCTX",
+   "name": "Scribe Therapeutics",
+   "cik": 1853921,
+   "ind": "biotechnology",
+   "phrase": "base editing",
+   "hits": 8
+  },
+  {
+   "t": "HQ",
+   "name": "Horizon Quantum",
+   "cik": 2088256,
+   "ind": "quantum-computing",
+   "phrase": "quantum computing",
+   "hits": 8
+  },
+  {
+   "t": "BCHT",
+   "name": "Birchtech",
+   "cik": 728385,
+   "ind": "water-technology",
+   "phrase": "water treatment",
+   "hits": 8
+  },
+  {
+   "t": "BKKT",
+   "name": "Bakkt",
+   "cik": 1820302,
+   "ind": "financial-technology",
+   "phrase": "payment infrastructure",
+   "hits": 8
+  },
+  {
+   "t": "HIVE",
+   "name": "HIVE Digital Technologies",
+   "cik": 1720424,
+   "ind": "ai-infrastructure",
+   "phrase": "GPU cloud",
+   "hits": 7
+  },
+  {
+   "t": "XE",
+   "name": "X-Energy",
+   "cik": 2088896,
+   "ind": "semiconductors",
+   "phrase": "silicon carbide",
+   "hits": 7
+  },
+  {
+   "t": "NUCL",
+   "name": "Eagle Nuclear Energy",
+   "cik": 2089283,
+   "ind": "nuclear-energy",
+   "phrase": "small modular reactor",
+   "hits": 7
+  },
+  {
+   "t": "ALMR",
+   "name": "Alamar Biosciences",
+   "cik": 2104204,
+   "ind": "healthcare-technology",
+   "phrase": "liquid biopsy",
+   "hits": 7
+  },
+  {
+   "t": "CAI",
+   "name": "Caris Life Sciences",
+   "cik": 2019410,
+   "ind": "healthcare-technology",
+   "phrase": "molecular diagnostics",
+   "hits": 7
+  },
+  {
+   "t": "XNDU",
+   "name": "Xanadu Quantum Technologies",
+   "cik": 2097163,
+   "ind": "quantum-computing",
+   "phrase": "quantum computing",
+   "hits": 7
+  },
+  {
+   "t": "IQMX",
+   "name": "IQM Quantum Computers Oyj",
+   "cik": 2113060,
+   "ind": "quantum-computing",
+   "phrase": "quantum computing",
+   "hits": 7
+  },
+  {
+   "t": "GRDX",
+   "name": "GridAI Technologies",
+   "cik": 1604191,
+   "ind": "ai-infrastructure",
+   "phrase": "AI data center",
+   "hits": 6
+  },
+  {
+   "t": "AIB",
+   "name": "BlockchAIn Digital Infrastructure",
+   "cik": 2070542,
+   "ind": "ai-infrastructure",
+   "phrase": "AI data center",
+   "hits": 6
+  },
+  {
+   "t": "QUIK",
+   "name": "Quicklogic",
+   "cik": 882508,
+   "ind": "semiconductors",
+   "phrase": "custom silicon",
+   "hits": 6
+  },
+  {
+   "t": "BIRD",
+   "name": "Smartbird",
+   "cik": 1653909,
+   "ind": "semiconductors",
+   "phrase": "custom silicon",
+   "hits": 6
+  },
+  {
+   "t": "ASYS",
+   "name": "Amtech Systems Inc",
+   "cik": 720500,
+   "ind": "semiconductors",
+   "phrase": "advanced packaging",
+   "hits": 6
+  },
+  {
+   "t": "INTC",
+   "name": "Intel Corp",
+   "cik": 50863,
+   "ind": "semiconductors",
+   "phrase": "advanced packaging",
+   "hits": 6
+  },
+  {
+   "t": "WOLF",
+   "name": "Wolfspeed Inc",
+   "cik": 895419,
+   "ind": "semiconductors",
+   "phrase": "silicon carbide",
+   "hits": 6
+  },
+  {
+   "t": "MNTS",
+   "name": "Momentus",
+   "cik": 1781162,
+   "ind": "space-technology",
+   "phrase": "low Earth orbit",
+   "hits": 6
+  },
+  {
+   "t": "SIDU",
+   "name": "Sidus Space",
+   "cik": 1879726,
+   "ind": "space-technology",
+   "phrase": "low Earth orbit",
+   "hits": 6
+  },
+  {
+   "t": "SATL",
+   "name": "Satellogic",
+   "cik": 1874315,
+   "ind": "space-technology",
+   "phrase": "satellite constellation",
+   "hits": 6
+  },
+  {
+   "t": "LSTM",
+   "name": "Libertystream Infrastructure Partners Inc",
+   "cik": 2107904,
+   "ind": "energy-storage",
+   "phrase": "grid-scale energy storage",
+   "hits": 6
+  },
+  {
+   "t": "FAC",
+   "name": "Factorial Energy",
+   "cik": 2049662,
+   "ind": "energy-storage",
+   "phrase": "solid-state battery",
+   "hits": 6
+  },
+  {
+   "t": "MGX",
+   "name": "Metagenomi Therapeutics",
+   "cik": 1785279,
+   "ind": "biotechnology",
+   "phrase": "base editing",
+   "hits": 6
+  },
+  {
+   "t": "ALLO",
+   "name": "Allogene Therapeutics",
+   "cik": 1737287,
+   "ind": "biotechnology",
+   "phrase": "CRISPR",
+   "hits": 6
+  },
+  {
+   "t": "DTIL",
+   "name": "Precision Biosciences Inc",
+   "cik": 1357874,
+   "ind": "biotechnology",
+   "phrase": "CRISPR",
+   "hits": 6
+  },
+  {
+   "t": "BLLN",
+   "name": "BillionToOne",
+   "cik": 2070849,
+   "ind": "healthcare-technology",
+   "phrase": "liquid biopsy",
+   "hits": 6
+  },
+  {
+   "t": "VNRX",
+   "name": "Volitionrx Ltd",
+   "cik": 93314,
+   "ind": "healthcare-technology",
+   "phrase": "liquid biopsy",
+   "hits": 6
+  },
+  {
+   "t": "PSNL",
+   "name": "Personalis",
+   "cik": 1527753,
+   "ind": "healthcare-technology",
+   "phrase": "liquid biopsy",
+   "hits": 6
+  },
+  {
+   "t": "IDXG",
+   "name": "Interpace Biosciences Inc",
+   "cik": 1054102,
+   "ind": "healthcare-technology",
+   "phrase": "molecular diagnostics",
+   "hits": 6
+  },
+  {
+   "t": "RNAZ",
+   "name": "Transcode Therapeutics",
+   "cik": 1829635,
+   "ind": "healthcare-technology",
+   "phrase": "molecular diagnostics",
+   "hits": 6
+  },
+  {
+   "t": "PRE",
+   "name": "Prenetics Global",
+   "cik": 1876431,
+   "ind": "healthcare-technology",
+   "phrase": "precision oncology",
+   "hits": 6
+  },
+  {
+   "t": "ZPTA",
+   "name": "Zapata Quantum",
+   "cik": 1843714,
+   "ind": "quantum-computing",
+   "phrase": "quantum computing",
+   "hits": 6
+  },
+  {
+   "t": "ARTNA",
+   "name": "Artesian Resources Corp",
+   "cik": 863110,
+   "ind": "water-technology",
+   "phrase": "water treatment",
+   "hits": 6
+  },
+  {
+   "t": "EROK",
+   "name": "EagleRock Land LLC",
+   "cik": 2104882,
+   "ind": "water-technology",
+   "phrase": "water treatment",
+   "hits": 6
+  },
+  {
+   "t": "DD",
+   "name": "DuPont de Nemours",
+   "cik": 1666700,
+   "ind": "water-technology",
+   "phrase": "desalination",
+   "hits": 6
+  },
+  {
+   "t": "FORM",
+   "name": "Formfactor Inc",
+   "cik": 1039399,
+   "ind": "photonics",
+   "phrase": "silicon photonics",
+   "hits": 6
+  },
+  {
+   "t": "GM",
+   "name": "General Motors",
+   "cik": 1467858,
+   "ind": "autonomous-transportation",
+   "phrase": "robotaxi",
+   "hits": 6
+  },
+  {
+   "t": "LCID",
+   "name": "Lucid Group",
+   "cik": 1811210,
+   "ind": "autonomous-transportation",
+   "phrase": "robotaxi",
+   "hits": 6
+  },
+  {
+   "t": "LIDR",
+   "name": "AEye",
+   "cik": 1818644,
+   "ind": "autonomous-transportation",
+   "phrase": "autonomous trucking",
+   "hits": 6
+  },
+  {
+   "t": "AIIO",
+   "name": "Roboai Inc",
+   "cik": 1932737,
+   "ind": "autonomous-transportation",
+   "phrase": "autonomous driving",
+   "hits": 6
+  },
+  {
+   "t": "GHYP",
+   "name": "Grayscale HYPE ETF",
+   "cik": 2107730,
+   "ind": "financial-technology",
+   "phrase": "digital bank",
+   "hits": 6
+  },
+  {
+   "t": "SBET",
+   "name": "Sharplink",
+   "cik": 1981535,
+   "ind": "financial-technology",
+   "phrase": "digital bank",
+   "hits": 6
+  },
+  {
+   "t": "HYPD",
+   "name": "Hyperion Defi Inc",
+   "cik": 1682639,
+   "ind": "financial-technology",
+   "phrase": "digital bank",
+   "hits": 6
+  },
+  {
+   "t": "AAON",
+   "name": "Aaon Inc",
+   "cik": 824142,
+   "ind": "ai-infrastructure",
+   "phrase": "liquid cooling",
+   "hits": 5
+  },
+  {
+   "t": "CBRS",
+   "name": "Cerebras Systems",
+   "cik": 2021728,
+   "ind": "semiconductors",
+   "phrase": "custom silicon",
+   "hits": 5
+  },
+  {
+   "t": "DIOD",
+   "name": "Diodes Inc /Del/",
+   "cik": 29002,
+   "ind": "semiconductors",
+   "phrase": "advanced packaging",
+   "hits": 5
+  },
+  {
+   "t": "LIQT",
+   "name": "Liqtech International Inc",
+   "cik": 1307579,
+   "ind": "semiconductors",
+   "phrase": "silicon carbide",
+   "hits": 5
+  },
+  {
+   "t": "MX",
+   "name": "Magnachip Semiconductor",
+   "cik": 1325702,
+   "ind": "semiconductors",
+   "phrase": "silicon carbide",
+   "hits": 5
+  },
+  {
+   "t": "GUER",
+   "name": "Guerrilla RF",
+   "cik": 1832487,
+   "ind": "semiconductors",
+   "phrase": "silicon carbide",
+   "hits": 5
+  },
+  {
+   "t": "PRSO",
+   "name": "Peraso",
+   "cik": 890394,
+   "ind": "semiconductors",
+   "phrase": "fabless semiconductor",
+   "hits": 5
+  },
+  {
+   "t": "INIS",
+   "name": "Radnostix Inc",
+   "cik": 1038277,
+   "ind": "nuclear-energy",
+   "phrase": "HALEU",
+   "hits": 5
+  },
+  {
+   "t": "TECH",
+   "name": "Bio-Techne",
+   "cik": 842023,
+   "ind": "healthcare-technology",
+   "phrase": "liquid biopsy",
+   "hits": 5
+  },
+  {
+   "t": "RLAY",
+   "name": "Relay Therapeutics",
+   "cik": 1812364,
+   "ind": "healthcare-technology",
+   "phrase": "molecular diagnostics",
+   "hits": 5
+  },
+  {
+   "t": "IMNN",
+   "name": "Imunon",
+   "cik": 749647,
+   "ind": "healthcare-technology",
+   "phrase": "minimal residual disease",
+   "hits": 5
+  },
+  {
+   "t": "ARQ",
+   "name": "Arq",
+   "cik": 1515156,
+   "ind": "water-technology",
+   "phrase": "water treatment",
+   "hits": 5
+  },
+  {
+   "t": "CWT",
+   "name": "California Water Service Group",
+   "cik": 1035201,
+   "ind": "water-technology",
+   "phrase": "water treatment",
+   "hits": 5
+  },
+  {
+   "t": "RIVN",
+   "name": "Rivian Automotive",
+   "cik": 1874178,
+   "ind": "autonomous-transportation",
+   "phrase": "robotaxi",
+   "hits": 5
+  },
+  {
+   "t": "GEN",
+   "name": "Gen Digital",
+   "cik": 849399,
+   "ind": "financial-technology",
+   "phrase": "embedded finance",
+   "hits": 5
+  },
+  {
+   "t": "FBDT",
+   "name": "First Breach",
+   "cik": 1892704,
+   "ind": "agricultural-technology",
+   "phrase": "precision agriculture",
+   "hits": 5
+  },
+  {
+   "t": "SATT",
+   "name": "Sativus Tech Corp",
+   "cik": 1661600,
+   "ind": "agricultural-technology",
+   "phrase": "vertical farming",
+   "hits": 5
+  },
+  {
+   "t": "UGRO",
+   "name": "urban-gro",
+   "cik": 1706524,
+   "ind": "agricultural-technology",
+   "phrase": "vertical farming",
+   "hits": 5
+  },
+  {
+   "t": "AZIO",
+   "name": "Azio Ai Holdings Inc",
+   "cik": 1563568,
+   "ind": "ai-infrastructure",
+   "phrase": "AI data center",
+   "hits": 4
+  },
+  {
+   "t": "EDGM",
+   "name": "Edgemode",
+   "cik": 1652958,
+   "ind": "ai-infrastructure",
+   "phrase": "AI data center",
+   "hits": 4
+  },
+  {
+   "t": "ADVI",
+   "name": "Alpha Digital Voltz Inc",
+   "cik": 1985554,
+   "ind": "ai-infrastructure",
+   "phrase": "AI data center",
+   "hits": 4
+  },
+  {
+   "t": "WULF",
+   "name": "Terawulf Inc",
+   "cik": 1083301,
+   "ind": "ai-infrastructure",
+   "phrase": "AI data center",
+   "hits": 4
+  },
+  {
+   "t": "XLAB",
+   "name": "Exascale Labs",
+   "cik": 2109869,
+   "ind": "ai-infrastructure",
+   "phrase": "GPU cloud",
+   "hits": 4
+  },
+  {
+   "t": "BTCT",
+   "name": "BTC Digital",
+   "cik": 1796514,
+   "ind": "ai-infrastructure",
+   "phrase": "liquid cooling",
+   "hits": 4
+  },
+  {
+   "t": "QCOM",
+   "name": "Qualcomm Inc/De",
+   "cik": 804328,
+   "ind": "semiconductors",
+   "phrase": "custom silicon",
+   "hits": 4
+  },
+  {
+   "t": "SHMD",
+   "name": "SCHMID Group",
+   "cik": 1987240,
+   "ind": "semiconductors",
+   "phrase": "advanced packaging",
+   "hits": 4
+  },
+  {
+   "t": "PLAB",
+   "name": "Photronics Inc",
+   "cik": 810136,
+   "ind": "semiconductors",
+   "phrase": "advanced packaging",
+   "hits": 4
+  },
+  {
+   "t": "CVV",
+   "name": "Cvd Equipment Corp",
+   "cik": 766792,
+   "ind": "semiconductors",
+   "phrase": "silicon carbide",
+   "hits": 4
+  },
+  {
+   "t": "PALX",
+   "name": "Palomino Laboratories",
+   "cik": 1938569,
+   "ind": "semiconductors",
+   "phrase": "fabless semiconductor",
+   "hits": 4
+  },
+  {
+   "t": "AMBQ",
+   "name": "Ambiq Micro",
+   "cik": 1500412,
+   "ind": "semiconductors",
+   "phrase": "fabless semiconductor",
+   "hits": 4
+  },
+  {
+   "t": "EMAT",
+   "name": "Evolution Metals & Technologies",
+   "cik": 1866226,
+   "ind": "robotics",
+   "phrase": "autonomous mobile robots",
+   "hits": 4
+  },
+  {
+   "t": "PTRN",
+   "name": "Pattern Group",
+   "cik": 1811935,
+   "ind": "robotics",
+   "phrase": "warehouse automation",
+   "hits": 4
+  },
+  {
+   "t": "YSS",
+   "name": "York Space Systems",
+   "cik": 2086587,
+   "ind": "space-technology",
+   "phrase": "low Earth orbit",
+   "hits": 4
+  },
+  {
+   "t": "SGBAF",
+   "name": "Ses",
+   "cik": 1347408,
+   "ind": "space-technology",
+   "phrase": "low Earth orbit",
+   "hits": 4
+  },
+  {
+   "t": "HNUC",
+   "name": "Holtec Nuclear",
+   "cik": 2104277,
+   "ind": "nuclear-energy",
+   "phrase": "small modular reactor",
+   "hits": 4
+  },
+  {
+   "t": "URG",
+   "name": "Ur-Energy Inc",
+   "cik": 1375205,
+   "ind": "nuclear-energy",
+   "phrase": "small modular reactor",
+   "hits": 4
+  },
+  {
+   "t": "DFLI",
+   "name": "Dragonfly Energy",
+   "cik": 1847986,
+   "ind": "energy-storage",
+   "phrase": "solid-state battery",
+   "hits": 4
+  },
+  {
+   "t": "ZEO",
+   "name": "Zeo Energy",
+   "cik": 1865506,
+   "ind": "energy-storage",
+   "phrase": "long-duration energy storage",
+   "hits": 4
+  },
+  {
+   "t": "NIVF",
+   "name": "NewGenIvf Group",
+   "cik": 1981662,
+   "ind": "biotechnology",
+   "phrase": "CRISPR",
+   "hits": 4
+  },
+  {
+   "t": "ISPC",
+   "name": "iSpecimen",
+   "cik": 1558569,
+   "ind": "healthcare-technology",
+   "phrase": "liquid biopsy",
+   "hits": 4
+  },
+  {
+   "t": "AIDX",
+   "name": "20/20 Biolabs",
+   "cik": 1139685,
+   "ind": "healthcare-technology",
+   "phrase": "liquid biopsy",
+   "hits": 4
+  },
+  {
+   "t": "LABT",
+   "name": "Lakewood-Amedex Biotherapeutics",
+   "cik": 2079272,
+   "ind": "healthcare-technology",
+   "phrase": "liquid biopsy",
+   "hits": 4
+  },
+  {
+   "t": "CODX",
+   "name": "Co-Diagnostics",
+   "cik": 1692415,
+   "ind": "healthcare-technology",
+   "phrase": "molecular diagnostics",
+   "hits": 4
+  },
+  {
+   "t": "CRIS",
+   "name": "Curis Inc",
+   "cik": 1108205,
+   "ind": "healthcare-technology",
+   "phrase": "precision oncology",
+   "hits": 4
+  },
+  {
+   "t": "OTLC",
+   "name": "Oncotelic Therapeutics",
+   "cik": 908259,
+   "ind": "healthcare-technology",
+   "phrase": "precision oncology",
+   "hits": 4
+  },
+  {
+   "t": "INMB",
+   "name": "Inmune Bio",
+   "cik": 1711754,
+   "ind": "healthcare-technology",
+   "phrase": "minimal residual disease",
+   "hits": 4
+  },
+  {
+   "t": "ROC",
+   "name": "Rank One Computing",
+   "cik": 2077709,
+   "ind": "cybersecurity",
+   "phrase": "identity security",
+   "hits": 4
+  },
+  {
+   "t": "KOD",
+   "name": "Kodiak Sciences",
+   "cik": 1468748,
+   "ind": "cybersecurity",
+   "phrase": "identity security",
+   "hits": 4
+  },
+  {
+   "t": "ATDS",
+   "name": "Data443 Risk Mitigation",
+   "cik": 1068689,
+   "ind": "cybersecurity",
+   "phrase": "extended detection and response",
+   "hits": 4
+  },
+  {
+   "t": "FCCN",
+   "name": "Spectral Capital",
+   "cik": 1131903,
+   "ind": "quantum-computing",
+   "phrase": "quantum computing",
+   "hits": 4
+  },
+  {
+   "t": "PSQL",
+   "name": "Pasqal Holding",
+   "cik": 2119292,
+   "ind": "quantum-computing",
+   "phrase": "quantum computing",
+   "hits": 4
+  },
+  {
+   "t": "CDZI",
+   "name": "Cadiz Inc",
+   "cik": 727273,
+   "ind": "water-technology",
+   "phrase": "water treatment",
+   "hits": 4
+  },
+  {
+   "t": "WTTR",
+   "name": "Select Water Solutions",
+   "cik": 1693256,
+   "ind": "water-technology",
+   "phrase": "water treatment",
+   "hits": 4
+  },
+  {
+   "t": "AWR",
+   "name": "American States Water Co",
+   "cik": 1056903,
+   "ind": "water-technology",
+   "phrase": "water treatment",
+   "hits": 4
+  },
+  {
+   "t": "QIND",
+   "name": "Quality Industrial",
+   "cik": 1393781,
+   "ind": "water-technology",
+   "phrase": "desalination",
+   "hits": 4
+  },
+  {
+   "t": "PESI",
+   "name": "Perma Fix Environmental Services Inc",
+   "cik": 891532,
+   "ind": "water-technology",
+   "phrase": "PFAS",
+   "hits": 4
+  },
+  {
+   "t": "MOT",
+   "name": "MetaOptics",
+   "cik": 2099681,
+   "ind": "photonics",
+   "phrase": "silicon photonics",
+   "hits": 4
+  },
+  {
+   "t": "ENRD",
+   "name": "Einride AB",
+   "cik": 2095096,
+   "ind": "autonomous-transportation",
+   "phrase": "autonomous trucking",
+   "hits": 4
+  },
+  {
+   "t": "AIRO",
+   "name": "AIRO Group",
+   "cik": 1927958,
+   "ind": "autonomous-transportation",
+   "phrase": "eVTOL",
+   "hits": 4
+  },
+  {
+   "t": "TKNZ",
+   "name": "T Rowe Price Active Crypto ETF",
+   "cik": 2089855,
+   "ind": "financial-technology",
+   "phrase": "digital bank",
+   "hits": 4
+  },
+  {
+   "t": "HYPG",
+   "name": "Grayscale Hyperliquid Staking ETF",
+   "cik": 2107730,
+   "ind": "financial-technology",
+   "phrase": "digital bank",
+   "hits": 4
+  },
+  {
+   "t": "TRSO",
+   "name": "Transuiteorg Inc",
+   "cik": 1758699,
+   "ind": "financial-technology",
+   "phrase": "payment infrastructure",
+   "hits": 4
+  },
+  {
+   "t": "GDOT",
+   "name": "Green Dot Corp",
+   "cik": 1386278,
+   "ind": "financial-technology",
+   "phrase": "embedded finance",
+   "hits": 4
+  },
+  {
+   "t": "ON",
+   "name": "On Semiconductor Corp",
+   "cik": 1097864,
+   "ind": "ai-infrastructure",
+   "phrase": "AI data center",
+   "hits": 3
+  },
+  {
+   "t": "VIVO",
+   "name": "VivoPower",
+   "cik": 1681348,
+   "ind": "ai-infrastructure",
+   "phrase": "AI data center",
+   "hits": 3
+  },
+  {
+   "t": "FABC",
+   "name": "FabricAI",
+   "cik": 1086745,
+   "ind": "ai-infrastructure",
+   "phrase": "AI data center",
+   "hits": 3
+  },
+  {
+   "t": "JTAI",
+   "name": "JetAI",
+   "cik": 1861622,
+   "ind": "ai-infrastructure",
+   "phrase": "AI data center",
+   "hits": 3
+  },
+  {
+   "t": "OXBR",
+   "name": "Oxbridge Re Holdings",
+   "cik": 1584831,
+   "ind": "ai-infrastructure",
+   "phrase": "AI data center",
+   "hits": 3
+  },
+  {
+   "t": "WSTRF",
+   "name": "Western Uranium & Vanadium",
+   "cik": 1621906,
+   "ind": "ai-infrastructure",
+   "phrase": "AI data center",
+   "hits": 3
+  },
+  {
+   "t": "GPUS",
+   "name": "Hyperscale Data",
+   "cik": 896493,
+   "ind": "ai-infrastructure",
+   "phrase": "AI data center",
+   "hits": 3
+  },
+  {
+   "t": "VECO",
+   "name": "Veeco Instruments Inc",
+   "cik": 103145,
+   "ind": "ai-infrastructure",
+   "phrase": "AI data center",
+   "hits": 3
+  },
+  {
+   "t": "SUPX",
+   "name": "SuperX AI Technology",
+   "cik": 1897087,
+   "ind": "ai-infrastructure",
+   "phrase": "AI data center",
+   "hits": 3
+  },
+  {
+   "t": "EFOI",
+   "name": "Energy Focus Inc/De",
+   "cik": 924168,
+   "ind": "ai-infrastructure",
+   "phrase": "AI data center",
+   "hits": 3
+  },
+  {
+   "t": "CHCI",
+   "name": "Comstock Holding Companies",
+   "cik": 1299969,
+   "ind": "ai-infrastructure",
+   "phrase": "AI data center",
+   "hits": 3
+  },
+  {
+   "t": "RUM",
+   "name": "RUM Group",
+   "cik": 1830081,
+   "ind": "ai-infrastructure",
+   "phrase": "AI data center",
+   "hits": 3
+  },
+  {
+   "t": "WYFI",
+   "name": "WhiteFiber",
+   "cik": 2042022,
+   "ind": "ai-infrastructure",
+   "phrase": "GPU cloud",
+   "hits": 3
+  },
+  {
+   "t": "BTBT",
+   "name": "Bit Digital",
+   "cik": 1710350,
+   "ind": "ai-infrastructure",
+   "phrase": "GPU cloud",
+   "hits": 3
+  },
+  {
+   "t": "TT",
+   "name": "Trane Technologies",
+   "cik": 1466258,
+   "ind": "ai-infrastructure",
+   "phrase": "liquid cooling",
+   "hits": 3
+  },
+  {
+   "t": "MOG-A",
+   "name": "Moog Inc",
+   "cik": 67887,
+   "ind": "ai-infrastructure",
+   "phrase": "liquid cooling",
+   "hits": 3
+  },
+  {
+   "t": "FLEX",
+   "name": "Flex Ltd",
+   "cik": 866374,
+   "ind": "ai-infrastructure",
+   "phrase": "liquid cooling",
+   "hits": 3
+  },
+  {
+   "t": "GCDT",
+   "name": "Green Circle Decarbonize Technology",
+   "cik": 1926293,
+   "ind": "ai-infrastructure",
+   "phrase": "liquid cooling",
+   "hits": 3
+  },
+  {
+   "t": "ALP",
+   "name": "Alpha Compute",
+   "cik": 1095435,
+   "ind": "ai-infrastructure",
+   "phrase": "liquid cooling",
+   "hits": 3
+  },
+  {
+   "t": "SYNA",
+   "name": "Synaptics",
+   "cik": 817720,
+   "ind": "semiconductors",
+   "phrase": "custom silicon",
+   "hits": 3
+  },
+  {
+   "t": "CRUS",
+   "name": "Cirrus Logic Inc",
+   "cik": 772406,
+   "ind": "semiconductors",
+   "phrase": "custom silicon",
+   "hits": 3
+  },
+  {
+   "t": "TG",
+   "name": "Tredegar Corp",
+   "cik": 850429,
+   "ind": "semiconductors",
+   "phrase": "advanced packaging",
+   "hits": 3
+  }
+ ],
+ "weeks": {
+  "2026-W52": {
+   "discover": [
+    "SHAZ",
+    "ASPI",
+    "MSEX",
+    "DLO",
+    "CAMT"
+   ],
+   "focus": [
+    "CRDO",
+    "KRMN"
+   ],
+   "extra": [
+    "SHAZ",
+    "ASPI",
+    "MSEX"
+   ],
+   "n": 0
+  }
+ }
+}

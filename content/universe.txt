@@ -1,0 +1,350 @@
+# The research universe: 15 industries and the companies followed in each.
+#
+#   ## Industry name | emoji | what to investigate
+#   > why:    why demand could grow over the next decade
+#   > money:  how companies in it make money
+#   > metric: the number to watch
+#   > risk:   what usually goes wrong
+#   > search: phrases used to discover new companies in SEC filings (separated by ;)
+#   > news:   Google News query for the weekly industry headlines
+#   TICKER | one line: what the company sells
+#
+# Add a company by adding a line. Remove one by deleting its line. Then run: python tools/update.py
+
+## AI infrastructure | 🖥️ | Computing, networking and data centers
+> why: Training and running AI models needs far more chips, power and cooling than ordinary software. Cloud companies are spending hundreds of billions of dollars a year to build that capacity.
+> money: Selling hardware (servers, switches, cooling), or renting computing power and data center space by the month under multi-year contracts.
+> metric: Backlog and capital spending plans of the big cloud buyers. When their budgets grow, suppliers grow.
+> risk: A handful of customers buy almost everything. If they pause spending, orders fall quickly, and hardware bought with debt keeps costing money.
+> search: "AI data center"; "GPU cloud"; "liquid cooling"; "high-performance computing hosting"
+> news: AI data center capacity contract
+NVDA | Graphics processors and software that train and run most AI models
+ANET | High-speed network switches for cloud data centers
+VRT | Power and cooling equipment for data centers
+SMCI | Servers and racks built around AI processors
+CRWV | Rents AI computing power from its own GPU data centers
+NBIS | AI cloud provider renting GPU capacity, based in Europe
+DELL | Servers, storage and PCs, with a fast-growing AI server line
+CLS | Builds networking and server hardware for cloud companies
+APLD | Builds and leases data centers designed for AI computing
+IREN | Bitcoin miner converting its powered sites into AI data centers
+CIFR | Bitcoin miner leasing its power capacity to AI tenants
+EQIX | Data centers where networks and clouds connect to each other
+DLR | Leases large data center space to cloud and enterprise tenants
+ORCL | Database software and a cloud that hosts large AI workloads
+P | Flash storage systems for data centers
+
+## Semiconductors | 🔬 | Specialized processors, chip design and manufacturing
+> why: Every product in the other fourteen industries runs on chips. AI, electric vehicles and factory automation each need more silicon per unit than what they replace.
+> money: Designing chips and paying a foundry to make them, manufacturing chips for others, or selling the machines and software used to make them.
+> metric: Gross margin. A chip company with pricing power keeps 60% or more of each sales dollar after manufacturing costs.
+> risk: The industry runs in cycles. Customers over-order in shortages and then stop ordering for a year while they use up inventory.
+> search: "custom silicon"; "advanced packaging"; "silicon carbide"; "fabless semiconductor"
+> news: semiconductor chip demand
+AMD | Processors and AI accelerators for PCs and data centers
+AVGO | Custom AI chips and networking chips, plus enterprise software
+TSM | Manufactures the most advanced chips for other companies
+ASML | The only maker of the lithography machines needed for leading-edge chips
+MRVL | Custom chips and optical connectivity chips for data centers
+ARM | Licenses the processor designs used in nearly every phone
+MU | Memory chips, including the fast memory used next to AI processors
+LRCX | Machines that etch and deposit layers on silicon wafers
+AMAT | Broad range of chip manufacturing equipment
+KLAC | Inspection machines that find defects during chip manufacturing
+ALAB | Connectivity chips that move data between AI processors
+CRDO | High-speed cables and chips linking servers in AI clusters
+MPWR | Power management chips
+ONTO | Inspection and measurement tools for advanced chip packaging
+CAMT | Inspection equipment for advanced chip packaging
+ACLS | Ion implantation machines, used heavily for power chips
+SITM | Silicon timing chips that replace quartz crystals
+RMBS | Memory interface chips and licensed chip designs
+LSCC | Small low-power programmable chips
+NVTS | Gallium nitride and silicon carbide power chips
+
+## Robotics | 🤖 | Industrial automation and autonomous robots
+> why: Labor shortages and rising wages make automation cheaper than hiring in warehouses, factories and hospitals. AI is making robots useful for tasks that could not be programmed by hand.
+> money: Selling robots and systems, then earning recurring revenue from software, service and consumables used on each installed machine.
+> metric: Installed base and recurring revenue per machine. The razor-and-blade model is what makes robot makers profitable.
+> risk: Long sales cycles and expensive hardware. Many robot startups run out of money before reaching the volume that makes each unit profitable.
+> search: "humanoid robot"; "autonomous mobile robots"; "warehouse automation"; "surgical robot"
+> news: robotics automation deployment
+ISRG | Surgical robots, with recurring sales of instruments per procedure
+SYM | Robotic warehouse systems for large retailers
+TER | Chip test equipment and collaborative factory robots
+ROK | Factory automation hardware and control software
+SERV | Sidewalk delivery robots
+RR | Robots for restaurants, cleaning and delivery
+PRCT | Robotic system for prostate surgery
+ZBRA | Barcode scanners, machine vision and warehouse robots
+CGNX | Machine vision cameras that guide and inspect on production lines
+KSCP | Security patrol robots rented by subscription
+PATH | Software robots that automate office tasks
+OUST | Lidar sensors for robots, vehicles and industry
+AVAV | Military drones and unmanned systems
+
+## Space technology | 🚀 | Satellites, communications and space infrastructure
+> why: Launch costs have fallen by about 90% in fifteen years, which makes satellite networks for internet, imaging and defense affordable. Governments are raising space budgets.
+> money: Charging for launches, building satellites under contract, or selling subscriptions to connectivity and satellite data.
+> metric: Contract backlog and launch cadence. A growing backlog with on-time launches shows execution.
+> risk: A single launch failure can cost a year of revenue. Most space companies burn cash and depend on raising more.
+> search: "low Earth orbit"; "satellite constellation"; "launch services"; "direct-to-device"
+> news: satellite launch contract award
+RKLB | Small rocket launches and satellite components
+ASTS | Satellites that connect directly to ordinary phones
+PL | Daily satellite imagery of the whole Earth, sold by subscription
+LUNR | Moon landers and lunar services, mostly for NASA
+RDW | Space infrastructure parts such as solar arrays and antennas
+IRDM | Global satellite network for voice and tracking devices
+VSAT | Satellite broadband for aircraft, ships and governments
+BKSY | High-resolution satellite imagery and analysis for defense
+SPIR | Weather and tracking data from small satellites
+FLY | Rockets and lunar landers
+VOYG | Defense technology and a commercial space station
+KRMN | Components for missiles, rockets and spacecraft
+GSAT | Satellite network used for phone emergency messaging
+
+## Nuclear energy | ⚛️ | Small modular reactors and energy supply
+> why: Data centers and electrification are raising electricity demand for the first time in decades. Nuclear is the main carbon-free source that runs around the clock.
+> money: Selling electricity under long contracts, building reactors and their components, or mining and enriching uranium fuel.
+> metric: Signed power purchase agreements and regulatory milestones. A design approval or a customer contract matters more than revenue today.
+> risk: Reactors take a decade and often cost twice the estimate. Several reactor developers have no revenue, so their share prices rest on expectations alone.
+> search: "small modular reactor"; "microreactor"; "HALEU"; "uranium enrichment"
+> news: small modular reactor nuclear power agreement
+OKLO | Designs small fast reactors and plans to sell their power
+SMR | Small modular reactor design approved by the US regulator
+CEG | Largest US operator of nuclear power plants
+CCJ | Uranium mining and nuclear fuel services
+BWXT | Reactors for the US Navy and components for commercial plants
+LEU | Enriched uranium fuel, including the type needed by new reactors
+NNE | Developing portable microreactors
+VST | Power producer with nuclear, gas and battery plants
+UEC | US uranium mining
+GEV | Gas turbines, grid equipment and a small modular reactor design
+TLN | Power producer selling nuclear power directly to data centers
+LTBR | Developing a new nuclear fuel design
+DNN | Uranium mine developer in Canada
+UUUU | Uranium and rare earth processing in the US
+
+## Energy storage | 🔋 | Next-generation batteries and grid storage
+> why: Solar and wind produce power when the weather allows, so grids need storage to use it later. Battery prices have fallen about 90% since 2010, and data centers want backup power.
+> money: Selling battery systems and the software that operates them, supplying battery materials, or licensing new cell designs.
+> metric: Gross margin and backlog. Storage is a hardware business where many sellers earn almost nothing per unit.
+> risk: Cheap batteries from China set the price. New chemistries often work in the lab and then fail to reach factory scale.
+> search: "grid-scale energy storage"; "solid-state battery"; "long-duration energy storage"; "silicon anode"
+> news: grid battery storage project
+FLNC | Grid-scale battery systems and the software that runs them
+EOSE | Zinc-based batteries for long-duration grid storage
+ENVX | Silicon-anode batteries for phones and wearables
+QS | Developing solid-state batteries for electric vehicles
+ALB | Lithium producer
+AMPX | High-energy silicon-anode batteries for drones and aircraft
+SLDP | Solid-state battery materials
+MVST | Fast-charging batteries for commercial vehicles
+ENS | Industrial batteries for data centers, forklifts and defense
+BE | Fuel cells that generate power on site for data centers
+NRGV | Gravity and battery energy storage projects
+SES | Lithium-metal batteries and AI software for battery materials
+STEM | Software that operates storage and solar assets
+
+## Biotechnology | 🧬 | Gene editing and AI-driven drug discovery
+> why: Gene editing can correct the cause of inherited diseases, and the first treatments are now approved. AI is shortening the search for new drug candidates.
+> money: Selling approved drugs, or collecting upfront payments, milestones and royalties from large drug makers that license a program.
+> metric: Cash runway and clinical trial stage. Most have no product revenue, so what matters is how many years of cash they have and what trial results are due.
+> risk: Around nine in ten drugs that enter human trials fail. A single trial result can remove most of a company's value in a day.
+> search: "base editing"; "CRISPR"; "AI-driven drug discovery"; "in vivo gene editing"
+> news: gene editing clinical trial results
+CRSP | Gene editing medicines, including the first approved CRISPR therapy
+NTLA | Gene editing treatments delivered directly into the body
+BEAM | Base editing, which changes single letters of DNA
+RXRX | Uses AI and automated labs to find drug candidates
+SDGR | Physics-based software for drug design, plus its own drug programs
+VRTX | Cystic fibrosis drugs and partner on the first CRISPR therapy
+REGN | Antibody drugs for eye disease, allergy and cancer
+ABCL | Antibody discovery platform for drug developers
+TWST | Makes synthetic DNA for researchers and drug developers
+EDIT | Gene editing medicines
+ABSI | Designs antibody drugs with generative AI
+PRME | Prime editing, a newer form of gene editing
+ARWR | RNA medicines that silence disease-causing genes
+ALNY | Approved RNA-silencing drugs for rare and heart diseases
+IONS | RNA-targeted drugs for neurological and heart diseases
+
+## Healthcare technology | 🩺 | Personalized medicine and molecular diagnostics
+> why: Sequencing a genome now costs a few hundred dollars. That makes it practical to choose treatments from a patient's own DNA and to find cancer from a blood sample.
+> money: Charging per test, paid mostly by insurers, or selling sequencing machines and the chemicals they consume.
+> metric: Test volume and revenue per test. Volume shows adoption, and revenue per test shows whether insurers are paying.
+> risk: Insurers decide what is paid. A test can be medically useful and still lose money for years while waiting for coverage.
+> search: "liquid biopsy"; "molecular diagnostics"; "precision oncology"; "minimal residual disease"
+> news: molecular diagnostics liquid biopsy coverage
+NTRA | Genetic tests for pregnancy, cancer recurrence and transplants
+GH | Blood tests that detect and profile cancer
+TEM | AI-driven diagnostics and clinical data for cancer care
+ILMN | DNA sequencing machines and supplies
+VCYT | Genomic tests for thyroid, prostate and other cancers
+TXG | Instruments that analyze single cells
+PACB | Long-read DNA sequencing machines
+CDNA | Tests that monitor transplanted organs
+GRAL | Blood test that screens for many cancers at once
+DOCS | Professional network and telehealth tools for doctors
+MYGN | Hereditary cancer and other genetic tests
+NEO | Cancer testing laboratory services
+ADPT | Immune-system sequencing used to track blood cancers
+QGEN | Sample preparation and testing kits for labs
+
+## Cybersecurity | 🔐 | Cloud security and digital identity
+> why: Every company that moves to the cloud or adopts AI has more to protect, and attacks keep growing. Security is among the last budgets to be cut.
+> money: Annual software subscriptions. Customers who stay tend to add more products each year.
+> metric: Annual recurring revenue growth and net revenue retention. Retention above 120% means existing customers spend 20% more each year.
+> risk: Crowded market with heavy stock-based pay. Large platforms bundle security features and squeeze single-product companies.
+> search: "zero trust"; "identity security"; "cloud security platform"; "extended detection and response"
+> news: cybersecurity platform breach identity security
+CRWD | Cloud-based security for laptops, servers and cloud workloads
+ZS | Secures connections between users and applications in the cloud
+PANW | Broad security platform covering networks, cloud and operations
+OKTA | Login and identity management
+NET | Network that speeds up and protects websites and applications
+S | AI-based security for devices and cloud workloads
+FTNT | Firewalls and network security
+RBRK | Data backup and recovery after cyberattacks
+SAIL | Controls who can access which systems inside a company
+TENB | Finds security weaknesses across a company's systems
+QLYS | Cloud-based vulnerability scanning and compliance
+VRNS | Protects sensitive data and detects unusual access
+RPD | Security monitoring and vulnerability management
+NTSK | Cloud security for users, data and applications
+CHKP | Firewalls and security software
+
+## Quantum computing | ⚛️ | Quantum hardware and software
+> why: Quantum computers could solve some chemistry, materials and optimization problems that ordinary computers cannot. Error rates are falling and governments are funding national programs.
+> money: Today mostly government contracts and cloud access fees for research. Commercial revenue is still very small.
+> metric: Technical milestones (qubit quality and error correction) and cash runway. Revenue is too small to judge the business yet.
+> risk: Useful machines may be ten or more years away. Valuations are many times revenue, and the companies fund themselves by issuing shares.
+> search: "quantum computing"; "trapped ion"; "superconducting qubits"; "post-quantum cryptography"
+> news: quantum computing milestone error correction
+IONQ | Trapped-ion quantum computers, sold through the cloud
+RGTI | Superconducting quantum processors
+QBTS | Quantum annealing computers for optimization problems
+QUBT | Photonic quantum machines and thin-film photonic chips
+IBM | Enterprise software and consulting, and a large quantum program
+ARQQ | Encryption software designed to resist quantum attacks
+INFQ | Neutral-atom quantum computers and quantum sensors
+LAES | Chips with encryption designed to resist quantum attacks
+HON | Industrial conglomerate, majority owner of Quantinuum
+
+## Water technology | 💧 | Water treatment, purification and conservation
+> why: Pipes in rich countries are decades past replacement, droughts are more frequent, and chip plants and data centers use very large amounts of clean water.
+> money: Selling pumps, meters, filters and treatment chemicals to utilities and industry, or operating regulated water utilities.
+> metric: Organic growth and operating margin. These are steady businesses, so small margin gains each year add up.
+> risk: Slow growth, and customers are city utilities with tight budgets. The stocks often trade at high prices for their growth rate.
+> search: "water treatment"; "desalination"; "water reuse"; "PFAS"
+> news: water treatment technology PFAS desalination
+XYL | Pumps, meters and treatment systems for water utilities
+VLTO | Water quality testing and product marking equipment
+WTS | Valves and plumbing products for buildings
+ECL | Water treatment and cleaning chemicals for industry
+AWK | Largest regulated US water utility
+BMI | Smart water meters and the software that reads them
+ERII | Devices that recover energy in desalination plants
+MWA | Hydrants, valves and leak detection for water networks
+FELE | Pumps for wells and water systems
+PNR | Pool equipment and water filtration
+CWCO | Desalination plants and water supply
+ZWS | Drinking water and plumbing products for buildings
+AOS | Water heaters and treatment products
+WMS | Plastic pipe for stormwater drainage
+TTEK | Water and environmental engineering consulting
+
+## Photonics | 💡 | Optical computing and high-speed data transmission
+> why: AI clusters move so much data that copper wiring cannot keep up, so links between chips are switching to light. Each new generation of AI hardware needs more optical parts.
+> money: Selling lasers, optical transceivers and components to data center and telecom equipment makers.
+> metric: Data center revenue growth and gross margin. Volume is rising quickly, and the question is who keeps pricing power.
+> risk: A few very large buyers push prices down every year. Suppliers are often replaced when the technology moves to the next speed.
+> search: "silicon photonics"; "co-packaged optics"; "optical transceivers"; "indium phosphide"
+> news: silicon photonics co-packaged optics
+COHR | Lasers and optical transceivers for data centers
+LITE | Lasers and optical components for cloud and telecom networks
+FN | Contract manufacturer of precision optical products
+AAOI | Optical transceivers for data centers and cable networks
+POET | Optical chips that combine lasers and electronics
+CIEN | Optical networking systems for telecom and cloud
+LWLG | Developing polymers for faster optical modulators
+GLW | Optical fiber and specialty glass
+IPGP | High-power fiber lasers for cutting and welding
+AXTI | Indium phosphide wafers used to make lasers
+MTSI | Analog and optical chips for data centers and defense
+SMTC | Chips for data center cabling and low-power wireless
+NOVT | Lasers and precision motion parts for medical and industrial machines
+VIAV | Test equipment for optical networks
+LASR | High-power lasers for defense and industry
+LPTH | Infrared optics and cameras
+
+## Autonomous transportation | 🚗 | Self-driving vehicles and transportation systems
+> why: Driverless taxis now carry paying passengers in several cities. Removing the driver removes the largest cost of moving people and freight.
+> money: Charging per ride or per mile, licensing driving software to carmakers, or selling sensors and chips.
+> metric: Paid driverless miles and cost per mile. Scale in real service counts for more than demonstrations.
+> risk: Building fleets costs billions, regulators decide city by city, and one serious accident can halt a program.
+> search: "robotaxi"; "autonomous trucking"; "autonomous driving"; "eVTOL"
+> news: robotaxi autonomous driving launch
+GOOGL | Search and cloud, and owner of the Waymo driverless taxi service
+TSLA | Electric vehicles, energy storage and a driver-assistance system
+MBLY | Cameras, chips and software for driver assistance
+AUR | Self-driving system for long-haul trucks
+PONY | Driverless taxis operating in Chinese cities
+WRD | Driverless taxis, buses and vans in China and the Middle East
+UBER | Ride-hailing network that also dispatches partners' driverless cars
+LYFT | Ride-hailing network in North America and Europe
+INVZ | Lidar sensors for vehicles
+HSAI | Largest maker of lidar sensors, based in China
+KDK | Self-driving system for trucks
+JOBY | Electric air taxis
+ACHR | Electric air taxis
+
+## Financial technology | 💳 | Digital banking and payment infrastructure
+> why: Payments keep moving from cash to digital, and hundreds of millions of people in emerging markets are opening their first accounts on a phone.
+> money: Taking a small fee on each payment, earning interest on loans and deposits, or charging software subscriptions.
+> metric: Customer growth, revenue per customer and credit losses. For lenders, loan losses decide whether growth is real.
+> risk: Lending looks very profitable until a downturn. Regulation can change fee income quickly.
+> search: "digital bank"; "payment infrastructure"; "stablecoin"; "embedded finance"
+> news: fintech digital bank payments growth
+SOFI | Online bank with lending, investing and a banking software platform
+NU | Digital bank with over 100 million customers in Latin America
+AFRM | Buy-now-pay-later loans at checkout
+TOST | Payment and management software for restaurants
+XYZ | Square payment terminals and the Cash App
+PYPL | Online payments and Venmo
+HOOD | Trading app for stocks, options and crypto
+COIN | Largest US crypto exchange
+UPST | AI-based loan approval platform for banks
+MQ | Card issuing platform for other fintech companies
+FOUR | Payment processing for restaurants, hotels and stadiums
+CRCL | Issuer of the USDC stablecoin
+CHYM | Mobile banking app for everyday consumers
+KLAR | Buy-now-pay-later payments and shopping app
+DLO | Payment processing in emerging markets for global merchants
+STNE | Payments and banking for Brazilian merchants
+PAYO | Cross-border payments for small businesses
+FLYW | Payment software for education, healthcare and travel
+RELY | App for sending money abroad
+BILL | Bill payment software for small businesses
+DAVE | Banking app with small cash advances
+
+## Agricultural technology | 🌾 | Automation and precision agriculture
+> why: Farms must feed more people with fewer workers and less water. Sensors, satellite guidance and autonomous machines raise yields while using less seed and fertilizer.
+> money: Selling machinery, then software subscriptions and data services on each machine. Others sell seeds, crop chemicals and irrigation systems.
+> metric: Share of revenue from software and precision technology. That part is recurring and more profitable than selling machines.
+> risk: Farm income follows crop prices, so equipment sales rise and fall in multi-year cycles regardless of technology.
+> search: "precision agriculture"; "autonomous tractor"; "agricultural biologicals"; "vertical farming"
+> news: precision agriculture autonomous farming technology
+DE | Tractors and combines with autonomous and precision software
+CNH | Farm and construction machinery
+AGCO | Farm machinery and precision planting technology
+TRMB | Positioning and guidance technology for farming and construction
+LNN | Irrigation systems
+CTVA | Seeds and crop protection products
+FMC | Crop protection chemicals
+BIOX | Biological crop inputs and drought-tolerant seeds
+LOCL | Greenhouse-grown produce
+TITN | Dealer network for farm equipment
+VMI | Irrigation equipment and infrastructure structures
+NTR | Fertilizer producer and farm retailer

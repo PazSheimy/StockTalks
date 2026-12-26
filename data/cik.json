@@ -1,0 +1,938 @@
+{
+ "NVDA": {
+  "cik": 1045810,
+  "name": "NVIDIA CORP"
+ },
+ "ANET": {
+  "cik": 1596532,
+  "name": "Arista Networks, Inc."
+ },
+ "VRT": {
+  "cik": 1674101,
+  "name": "Vertiv Holdings Co"
+ },
+ "SMCI": {
+  "cik": 1375365,
+  "name": "Super Micro Computer, Inc."
+ },
+ "CRWV": {
+  "cik": 1769628,
+  "name": "CoreWeave, Inc."
+ },
+ "NBIS": {
+  "cik": 1513845,
+  "name": "Nebius Group N.V."
+ },
+ "DELL": {
+  "cik": 1571996,
+  "name": "Dell Technologies Inc."
+ },
+ "CLS": {
+  "cik": 1030894,
+  "name": "CELESTICA INC"
+ },
+ "APLD": {
+  "cik": 1144879,
+  "name": "Applied Digital Corp."
+ },
+ "IREN": {
+  "cik": 1878848,
+  "name": "IREN Ltd"
+ },
+ "CIFR": {
+  "cik": 1819989,
+  "name": "Cipher Digital Inc."
+ },
+ "EQIX": {
+  "cik": 1101239,
+  "name": "EQUINIX INC"
+ },
+ "DLR": {
+  "cik": 1297996,
+  "name": "DIGITAL REALTY TRUST, INC."
+ },
+ "ORCL": {
+  "cik": 1341439,
+  "name": "ORACLE CORP"
+ },
+ "AMD": {
+  "cik": 2488,
+  "name": "ADVANCED MICRO DEVICES INC"
+ },
+ "AVGO": {
+  "cik": 1730168,
+  "name": "Broadcom Inc."
+ },
+ "TSM": {
+  "cik": 1046179,
+  "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD"
+ },
+ "ASML": {
+  "cik": 937966,
+  "name": "ASML HOLDING NV"
+ },
+ "MRVL": {
+  "cik": 1835632,
+  "name": "Marvell Technology, Inc."
+ },
+ "ARM": {
+  "cik": 1973239,
+  "name": "ARM HOLDINGS PLC /UK"
+ },
+ "MU": {
+  "cik": 723125,
+  "name": "MICRON TECHNOLOGY INC"
+ },
+ "LRCX": {
+  "cik": 707549,
+  "name": "LAM RESEARCH CORP"
+ },
+ "AMAT": {
+  "cik": 6951,
+  "name": "APPLIED MATERIALS INC /DE"
+ },
+ "KLAC": {
+  "cik": 319201,
+  "name": "KLA CORP"
+ },
+ "ALAB": {
+  "cik": 1736297,
+  "name": "Astera Labs, Inc."
+ },
+ "CRDO": {
+  "cik": 1807794,
+  "name": "Credo Technology Group Holding Ltd"
+ },
+ "MPWR": {
+  "cik": 1280452,
+  "name": "MONOLITHIC POWER SYSTEMS, INC."
+ },
+ "ONTO": {
+  "cik": 704532,
+  "name": "ONTO INNOVATION INC."
+ },
+ "CAMT": {
+  "cik": 1109138,
+  "name": "CAMTEK LTD"
+ },
+ "ACLS": {
+  "cik": 1113232,
+  "name": "AXCELIS TECHNOLOGIES INC"
+ },
+ "SITM": {
+  "cik": 1451809,
+  "name": "SITIME Corp"
+ },
+ "RMBS": {
+  "cik": 917273,
+  "name": "RAMBUS INC"
+ },
+ "LSCC": {
+  "cik": 855658,
+  "name": "LATTICE SEMICONDUCTOR CORP"
+ },
+ "NVTS": {
+  "cik": 1821769,
+  "name": "Navitas Semiconductor Corp"
+ },
+ "ISRG": {
+  "cik": 1035267,
+  "name": "INTUITIVE SURGICAL INC"
+ },
+ "SYM": {
+  "cik": 1837240,
+  "name": "Symbotic Inc."
+ },
+ "TER": {
+  "cik": 97210,
+  "name": "TERADYNE, INC"
+ },
+ "ROK": {
+  "cik": 1024478,
+  "name": "ROCKWELL AUTOMATION, INC"
+ },
+ "SERV": {
+  "cik": 1832483,
+  "name": "Serve Robotics Inc. /DE/"
+ },
+ "RR": {
+  "cik": 1963685,
+  "name": "RICHTECH ROBOTICS INC."
+ },
+ "PRCT": {
+  "cik": 1588978,
+  "name": "PROCEPT BioRobotics Corp"
+ },
+ "ZBRA": {
+  "cik": 877212,
+  "name": "ZEBRA TECHNOLOGIES CORP"
+ },
+ "CGNX": {
+  "cik": 851205,
+  "name": "COGNEX CORP"
+ },
+ "KSCP": {
+  "cik": 1600983,
+  "name": "Knightscope, Inc."
+ },
+ "PATH": {
+  "cik": 1734722,
+  "name": "UiPath, Inc."
+ },
+ "OUST": {
+  "cik": 1816581,
+  "name": "Ouster, Inc."
+ },
+ "AVAV": {
+  "cik": 1368622,
+  "name": "AeroVironment Inc"
+ },
+ "RKLB": {
+  "cik": 1819994,
+  "name": "Rocket Lab Corp"
+ },
+ "ASTS": {
+  "cik": 1780312,
+  "name": "AST SpaceMobile, Inc."
+ },
+ "PL": {
+  "cik": 1836833,
+  "name": "Planet Labs PBC"
+ },
+ "LUNR": {
+  "cik": 1844452,
+  "name": "Intuitive Machines, Inc."
+ },
+ "RDW": {
+  "cik": 1819810,
+  "name": "Redwire Corp"
+ },
+ "IRDM": {
+  "cik": 1418819,
+  "name": "Iridium Communications Inc."
+ },
+ "VSAT": {
+  "cik": 797721,
+  "name": "VIASAT INC"
+ },
+ "BKSY": {
+  "cik": 1753539,
+  "name": "BlackSky Technology Inc."
+ },
+ "SPIR": {
+  "cik": 1816017,
+  "name": "Spire Global, Inc."
+ },
+ "FLY": {
+  "cik": 1860160,
+  "name": "Firefly Aerospace Inc."
+ },
+ "VOYG": {
+  "cik": 1788060,
+  "name": "Voyager Technologies, Inc./TX"
+ },
+ "KRMN": {
+  "cik": 2040127,
+  "name": "Karman Holdings Inc."
+ },
+ "GSAT": {
+  "cik": 1366868,
+  "name": "Globalstar, Inc."
+ },
+ "OKLO": {
+  "cik": 1849056,
+  "name": "Oklo Inc."
+ },
+ "SMR": {
+  "cik": 1822966,
+  "name": "NUSCALE POWER Corp"
+ },
+ "CEG": {
+  "cik": 1868275,
+  "name": "Constellation Energy Corp"
+ },
+ "CCJ": {
+  "cik": 1009001,
+  "name": "CAMECO CORP"
+ },
+ "BWXT": {
+  "cik": 1486957,
+  "name": "BWX Technologies, Inc."
+ },
+ "LEU": {
+  "cik": 1065059,
+  "name": "CENTRUS ENERGY CORP"
+ },
+ "NNE": {
+  "cik": 1923891,
+  "name": "Nano Nuclear Energy Inc."
+ },
+ "VST": {
+  "cik": 1692819,
+  "name": "Vistra Corp."
+ },
+ "UEC": {
+  "cik": 1334933,
+  "name": "URANIUM ENERGY CORP"
+ },
+ "GEV": {
+  "cik": 1996810,
+  "name": "GE Vernova Inc."
+ },
+ "TLN": {
+  "cik": 1622536,
+  "name": "Talen Energy Corp"
+ },
+ "LTBR": {
+  "cik": 1084554,
+  "name": "LIGHTBRIDGE Corp"
+ },
+ "DNN": {
+  "cik": 1063259,
+  "name": "DENISON MINES CORP."
+ },
+ "UUUU": {
+  "cik": 1385849,
+  "name": "ENERGY FUELS INC"
+ },
+ "FLNC": {
+  "cik": 1868941,
+  "name": "Fluence Energy, Inc."
+ },
+ "EOSE": {
+  "cik": 1805077,
+  "name": "Eos Energy Enterprises, Inc."
+ },
+ "ENVX": {
+  "cik": 1828318,
+  "name": "Enovix Corp"
+ },
+ "QS": {
+  "cik": 1811414,
+  "name": "QuantumScape Corp"
+ },
+ "ALB": {
+  "cik": 915913,
+  "name": "ALBEMARLE CORP"
+ },
+ "AMPX": {
+  "cik": 1899287,
+  "name": "Amprius Technologies, Inc."
+ },
+ "SLDP": {
+  "cik": 1844862,
+  "name": "Solid Power, Inc."
+ },
+ "MVST": {
+  "cik": 1760689,
+  "name": "Microvast Holdings, Inc."
+ },
+ "ENS": {
+  "cik": 1289308,
+  "name": "EnerSys"
+ },
+ "BE": {
+  "cik": 1664703,
+  "name": "Bloom Energy Corp"
+ },
+ "NRGV": {
+  "cik": 1828536,
+  "name": "Energy Vault Holdings, Inc."
+ },
+ "SES": {
+  "cik": 1819142,
+  "name": "SES AI Corp"
+ },
+ "STEM": {
+  "cik": 1758766,
+  "name": "STEM, INC."
+ },
+ "CRSP": {
+  "cik": 1674416,
+  "name": "CRISPR Therapeutics AG"
+ },
+ "NTLA": {
+  "cik": 1652130,
+  "name": "Intellia Therapeutics, Inc."
+ },
+ "BEAM": {
+  "cik": 1745999,
+  "name": "Beam Therapeutics Inc."
+ },
+ "RXRX": {
+  "cik": 1601830,
+  "name": "RECURSION PHARMACEUTICALS, INC."
+ },
+ "SDGR": {
+  "cik": 1490978,
+  "name": "Schrodinger, Inc."
+ },
+ "VRTX": {
+  "cik": 875320,
+  "name": "VERTEX PHARMACEUTICALS INC / MA"
+ },
+ "REGN": {
+  "cik": 872589,
+  "name": "REGENERON PHARMACEUTICALS, INC."
+ },
+ "ABCL": {
+  "cik": 1703057,
+  "name": "AbCellera Biologics Inc."
+ },
+ "TWST": {
+  "cik": 1581280,
+  "name": "Twist Bioscience Corp"
+ },
+ "EDIT": {
+  "cik": 1650664,
+  "name": "Editas Medicine, Inc."
+ },
+ "ABSI": {
+  "cik": 1672688,
+  "name": "Absci Corp"
+ },
+ "PRME": {
+  "cik": 1894562,
+  "name": "Prime Medicine, Inc."
+ },
+ "ARWR": {
+  "cik": 879407,
+  "name": "ARROWHEAD PHARMACEUTICALS, INC."
+ },
+ "ALNY": {
+  "cik": 1178670,
+  "name": "ALNYLAM PHARMACEUTICALS, INC."
+ },
+ "IONS": {
+  "cik": 874015,
+  "name": "IONIS PHARMACEUTICALS INC"
+ },
+ "NTRA": {
+  "cik": 1604821,
+  "name": "Natera, Inc."
+ },
+ "GH": {
+  "cik": 1576280,
+  "name": "Guardant Health, Inc."
+ },
+ "TEM": {
+  "cik": 1717115,
+  "name": "Tempus AI, Inc."
+ },
+ "ILMN": {
+  "cik": 1110803,
+  "name": "ILLUMINA, INC."
+ },
+ "VCYT": {
+  "cik": 1384101,
+  "name": "VERACYTE, INC."
+ },
+ "TXG": {
+  "cik": 1770787,
+  "name": "10x Genomics, Inc."
+ },
+ "PACB": {
+  "cik": 1299130,
+  "name": "PACIFIC BIOSCIENCES OF CALIFORNIA, INC."
+ },
+ "CDNA": {
+  "cik": 1217234,
+  "name": "CareDx, Inc."
+ },
+ "GRAL": {
+  "cik": 1699031,
+  "name": "GRAIL, Inc."
+ },
+ "DOCS": {
+  "cik": 1516513,
+  "name": "Doximity, Inc."
+ },
+ "MYGN": {
+  "cik": 899923,
+  "name": "MYRIAD GENETICS INC"
+ },
+ "NEO": {
+  "cik": 1077183,
+  "name": "NEOGENOMICS INC"
+ },
+ "ADPT": {
+  "cik": 1478320,
+  "name": "Adaptive Biotechnologies Corp"
+ },
+ "QGEN": {
+  "cik": 1015820,
+  "name": "QIAGEN N.V."
+ },
+ "CRWD": {
+  "cik": 1535527,
+  "name": "CrowdStrike Holdings, Inc."
+ },
+ "ZS": {
+  "cik": 1713683,
+  "name": "Zscaler, Inc."
+ },
+ "PANW": {
+  "cik": 1327567,
+  "name": "Palo Alto Networks Inc"
+ },
+ "OKTA": {
+  "cik": 1660134,
+  "name": "Okta, Inc."
+ },
+ "NET": {
+  "cik": 1477333,
+  "name": "Cloudflare, Inc."
+ },
+ "S": {
+  "cik": 1583708,
+  "name": "SentinelOne, Inc."
+ },
+ "FTNT": {
+  "cik": 1262039,
+  "name": "Fortinet, Inc."
+ },
+ "RBRK": {
+  "cik": 1943896,
+  "name": "Rubrik, Inc."
+ },
+ "SAIL": {
+  "cik": 2030781,
+  "name": "SailPoint, Inc."
+ },
+ "TENB": {
+  "cik": 1660280,
+  "name": "Tenable Holdings, Inc."
+ },
+ "QLYS": {
+  "cik": 1107843,
+  "name": "QUALYS, INC."
+ },
+ "VRNS": {
+  "cik": 1361113,
+  "name": "VARONIS SYSTEMS INC"
+ },
+ "RPD": {
+  "cik": 1560327,
+  "name": "Rapid7, Inc."
+ },
+ "NTSK": {
+  "cik": 2063196,
+  "name": "Netskope Inc"
+ },
+ "CHKP": {
+  "cik": 1015922,
+  "name": "CHECK POINT SOFTWARE TECHNOLOGIES LTD"
+ },
+ "IONQ": {
+  "cik": 1824920,
+  "name": "IonQ, Inc."
+ },
+ "RGTI": {
+  "cik": 1838359,
+  "name": "Rigetti Computing, Inc."
+ },
+ "QBTS": {
+  "cik": 1907982,
+  "name": "D-Wave Quantum Inc."
+ },
+ "QUBT": {
+  "cik": 1758009,
+  "name": "Quantum Computing Inc."
+ },
+ "IBM": {
+  "cik": 51143,
+  "name": "INTERNATIONAL BUSINESS MACHINES CORP"
+ },
+ "ARQQ": {
+  "cik": 1859690,
+  "name": "Arqit Quantum Inc."
+ },
+ "INFQ": {
+  "cik": 2007825,
+  "name": "Infleqtion, Inc."
+ },
+ "LAES": {
+  "cik": 1951222,
+  "name": "SEALSQ Corp"
+ },
+ "HON": {
+  "cik": 773840,
+  "name": "HONEYWELL INTERNATIONAL INC"
+ },
+ "XYL": {
+  "cik": 1524472,
+  "name": "Xylem Inc."
+ },
+ "VLTO": {
+  "cik": 1967680,
+  "name": "Veralto Corp"
+ },
+ "WTS": {
+  "cik": 795403,
+  "name": "WATTS WATER TECHNOLOGIES INC"
+ },
+ "ECL": {
+  "cik": 31462,
+  "name": "ECOLAB INC."
+ },
+ "AWK": {
+  "cik": 1410636,
+  "name": "American Water Works Company, Inc."
+ },
+ "BMI": {
+  "cik": 9092,
+  "name": "BADGER METER INC"
+ },
+ "ERII": {
+  "cik": 1421517,
+  "name": "Energy Recovery, Inc."
+ },
+ "MWA": {
+  "cik": 1350593,
+  "name": "Mueller Water Products, Inc."
+ },
+ "FELE": {
+  "cik": 38725,
+  "name": "FRANKLIN ELECTRIC CO INC"
+ },
+ "PNR": {
+  "cik": 77360,
+  "name": "PENTAIR plc"
+ },
+ "CWCO": {
+  "cik": 928340,
+  "name": "Consolidated Water Co. Ltd."
+ },
+ "ZWS": {
+  "cik": 1439288,
+  "name": "Zurn Elkay Water Solutions Corp"
+ },
+ "AOS": {
+  "cik": 91142,
+  "name": "SMITH A O CORP"
+ },
+ "WMS": {
+  "cik": 1604028,
+  "name": "ADVANCED DRAINAGE SYSTEMS, INC."
+ },
+ "TTEK": {
+  "cik": 831641,
+  "name": "TETRA TECH INC"
+ },
+ "COHR": {
+  "cik": 820318,
+  "name": "COHERENT CORP."
+ },
+ "LITE": {
+  "cik": 1633978,
+  "name": "Lumentum Holdings Inc."
+ },
+ "FN": {
+  "cik": 1408710,
+  "name": "Fabrinet"
+ },
+ "AAOI": {
+  "cik": 1158114,
+  "name": "APPLIED OPTOELECTRONICS, INC."
+ },
+ "POET": {
+  "cik": 1437424,
+  "name": "POET TECHNOLOGIES INC."
+ },
+ "CIEN": {
+  "cik": 936395,
+  "name": "CIENA CORP"
+ },
+ "LWLG": {
+  "cik": 1325964,
+  "name": "Lightwave Logic, Inc."
+ },
+ "GLW": {
+  "cik": 24741,
+  "name": "CORNING INC /NY"
+ },
+ "IPGP": {
+  "cik": 1111928,
+  "name": "IPG PHOTONICS CORP"
+ },
+ "AXTI": {
+  "cik": 1051627,
+  "name": "AXT INC"
+ },
+ "MTSI": {
+  "cik": 1493594,
+  "name": "MACOM Technology Solutions Holdings, Inc."
+ },
+ "SMTC": {
+  "cik": 88941,
+  "name": "SEMTECH CORP"
+ },
+ "NOVT": {
+  "cik": 1076930,
+  "name": "NOVANTA INC"
+ },
+ "VIAV": {
+  "cik": 912093,
+  "name": "VIAVI SOLUTIONS INC."
+ },
+ "LASR": {
+  "cik": 1124796,
+  "name": "NLIGHT, INC."
+ },
+ "LPTH": {
+  "cik": 889971,
+  "name": "LIGHTPATH TECHNOLOGIES INC"
+ },
+ "GOOGL": {
+  "cik": 1652044,
+  "name": "Alphabet Inc."
+ },
+ "TSLA": {
+  "cik": 1318605,
+  "name": "Tesla, Inc."
+ },
+ "MBLY": {
+  "cik": 1910139,
+  "name": "Mobileye Global Inc."
+ },
+ "AUR": {
+  "cik": 1828108,
+  "name": "Aurora Innovation, Inc."
+ },
+ "PONY": {
+  "cik": 1969302,
+  "name": "Pony AI Inc."
+ },
+ "WRD": {
+  "cik": 1867729,
+  "name": "WeRide Inc."
+ },
+ "UBER": {
+  "cik": 1543151,
+  "name": "Uber Technologies, Inc"
+ },
+ "LYFT": {
+  "cik": 1759509,
+  "name": "Lyft, Inc."
+ },
+ "INVZ": {
+  "cik": 1835654,
+  "name": "Innoviz Technologies Ltd."
+ },
+ "HSAI": {
+  "cik": 1861737,
+  "name": "Hesai Group"
+ },
+ "KDK": {
+  "cik": 1853138,
+  "name": "Kodiak AI, Inc."
+ },
+ "JOBY": {
+  "cik": 1819848,
+  "name": "Joby Aviation, Inc."
+ },
+ "ACHR": {
+  "cik": 1824502,
+  "name": "Archer Aviation Inc."
+ },
+ "SOFI": {
+  "cik": 1818874,
+  "name": "SoFi Technologies, Inc."
+ },
+ "NU": {
+  "cik": 1691493,
+  "name": "Nu Holdings Ltd."
+ },
+ "AFRM": {
+  "cik": 1820953,
+  "name": "Affirm Holdings, Inc."
+ },
+ "TOST": {
+  "cik": 1650164,
+  "name": "Toast, Inc."
+ },
+ "XYZ": {
+  "cik": 1512673,
+  "name": "Block, Inc."
+ },
+ "PYPL": {
+  "cik": 1633917,
+  "name": "PayPal Holdings, Inc."
+ },
+ "HOOD": {
+  "cik": 1783879,
+  "name": "Robinhood Markets, Inc."
+ },
+ "COIN": {
+  "cik": 1679788,
+  "name": "Coinbase Global, Inc."
+ },
+ "UPST": {
+  "cik": 1647639,
+  "name": "Upstart Holdings, Inc."
+ },
+ "MQ": {
+  "cik": 1522540,
+  "name": "Marqeta, Inc."
+ },
+ "FOUR": {
+  "cik": 1794669,
+  "name": "Shift4 Payments, Inc."
+ },
+ "CRCL": {
+  "cik": 1876042,
+  "name": "Circle Internet Group, Inc."
+ },
+ "CHYM": {
+  "cik": 1795586,
+  "name": "Chime Financial, Inc."
+ },
+ "KLAR": {
+  "cik": 2003292,
+  "name": "Klarna Group plc"
+ },
+ "DLO": {
+  "cik": 1846832,
+  "name": "dLocal Ltd"
+ },
+ "STNE": {
+  "cik": 1745431,
+  "name": "StoneCo Ltd."
+ },
+ "PAYO": {
+  "cik": 1845815,
+  "name": "Payoneer Global Inc."
+ },
+ "FLYW": {
+  "cik": 1580560,
+  "name": "Flywire Corp"
+ },
+ "RELY": {
+  "cik": 1782170,
+  "name": "Remitly Global, Inc."
+ },
+ "BILL": {
+  "cik": 1786352,
+  "name": "BILL Holdings, Inc."
+ },
+ "DAVE": {
+  "cik": 1841408,
+  "name": "Dave Inc./DE"
+ },
+ "DE": {
+  "cik": 315189,
+  "name": "DEERE & CO"
+ },
+ "CNH": {
+  "cik": 1567094,
+  "name": "CNH Industrial N.V."
+ },
+ "AGCO": {
+  "cik": 880266,
+  "name": "AGCO CORP /DE"
+ },
+ "TRMB": {
+  "cik": 864749,
+  "name": "TRIMBLE INC."
+ },
+ "LNN": {
+  "cik": 836157,
+  "name": "LINDSAY CORP"
+ },
+ "CTVA": {
+  "cik": 1755672,
+  "name": "Corteva, Inc."
+ },
+ "FMC": {
+  "cik": 37785,
+  "name": "FMC CORP"
+ },
+ "BIOX": {
+  "cik": 1769484,
+  "name": "Bioceres Crop Solutions Corp."
+ },
+ "LOCL": {
+  "cik": 1840780,
+  "name": "Local Bounti Corporation/DE"
+ },
+ "TITN": {
+  "cik": 1409171,
+  "name": "Titan Machinery Inc."
+ },
+ "VMI": {
+  "cik": 102729,
+  "name": "VALMONT INDUSTRIES INC"
+ },
+ "NTR": {
+  "cik": 1725964,
+  "name": "Nutrien Ltd."
+ },
+ "P": {
+  "cik": 1474432,
+  "name": "Everpure, Inc."
+ },
+ "SDEV": {
+  "cik": 1389545,
+  "name": "Stablecoin Development"
+ },
+ "NIMU": {
+  "cik": 720762,
+  "name": "Non Invasive Monitoring Systems Inc /Fl/"
+ },
+ "SHAZ": {
+  "cik": 2068385,
+  "name": "SharonAI"
+ },
+ "NCLA": {
+  "cik": 2101996,
+  "name": "Nuclea Energy"
+ },
+ "VUECF": {
+  "cik": 2111453,
+  "name": "Verdera Energy"
+ },
+ "IMDX": {
+  "cik": 1642380,
+  "name": "Insight Molecular Diagnostics"
+ },
+ "SEQC": {
+  "cik": 1779977,
+  "name": "SeeQC"
+ },
+ "AGLT": {
+  "cik": 2074973,
+  "name": "Agility Robotics"
+ },
+ "FJET": {
+  "cik": 1947016,
+  "name": "Starfighters Space"
+ },
+ "STI": {
+  "cik": 1881551,
+  "name": "Solidion Technology"
+ },
+ "HAWK": {
+  "cik": 1750704,
+  "name": "HawkEye 360"
+ },
+ "BLGO": {
+  "cik": 880242,
+  "name": "Biolargo Inc"
+ },
+ "LIS": {
+  "cik": 1973276,
+  "name": "LIS Technologies"
+ },
+ "ASPI": {
+  "cik": 1921865,
+  "name": "ASP Isotopes"
+ },
+ "BGLC": {
+  "cik": 1737523,
+  "name": "BioNexus Gene Lab"
+ },
+ "MSEX": {
+  "cik": 66004,
+  "name": "Middlesex Water Co"
+ }
+}

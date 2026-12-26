@@ -198,7 +198,7 @@ function companyHead(c) {
 
 function companyCard(c) {
   return h("article", { class: "card" }, companyHead(c),
-    h("p", {}, c.desc + (c.new ? L(` · Mentions “${c.new}” in its SEC filings.`, ` · Menciona “${c.new}” en sus documentos ante la SEC.`) : "")),
+    h("p", {}, c.desc + (c.new || c.found ? L(` · Mentions “${c.new || c.found}” in its SEC filings.`, ` · Menciona “${c.new || c.found}” en sus documentos ante la SEC.`) : "")),
     statRow(c), flagList(c, 3),
     h("div", { class: "actions" }, h("button", { class: "pill primary", onclick: () => openCompany(c.t) }, L("Open study sheet", "Abrir ficha de estudio")), followButton(c)));
 }

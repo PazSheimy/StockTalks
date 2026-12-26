@@ -220,8 +220,9 @@ def build_company(seed, cik_cache, caps):
     usd = lambda v: None if v is None or fx is None else v * fx
     c = {"t": t, "name": short_name(sub.get("name") or cik_cache[t]["name"]), "ind": seed["ind"], "desc": seed["desc"], "desc_es": seed.get("desc_es"),
          "cik": cik, "sic": sub.get("sicDescription") or "", "cur": m["currency"], "asof": m["asof"]}
-    if seed.get("new"):
-        c["new"] = seed["new"]
+    for key in ("new", "found"):
+        if seed.get(key):
+            c[key] = seed[key]
 
     for key in ("rev_ttm", "ni_ttm", "op_ttm", "fcf_ttm", "cash", "debt"):
         c[key] = None if usd(m[key]) is None else round(usd(m[key]))
@@ -319,6 +320,7 @@ def plan_week(companies, discovered, state, cik_cache, caps):
             picks.append(d["t"])
             extra.append(d["t"])
             used_inds.add(d["ind"])
+            state.setdefault("kept", {})[d["t"]] = {"ind": d["ind"], "phrase": d["phrase"], "cik": d["cik"], "name": d["name"], "week": week}
     small = sorted((c for c in companies if c["mcap"] and c["mcap"] < 5e9 and c["score"]["total"] is not None
                     and c["t"] not in shown and c["t"] not in focus and c["t"] not in picks),
                    key=lambda c: -c["score"]["total"])
@@ -338,7 +340,17 @@ def main():
     state = load_json(os.path.join(DATA, "state.json"), {})
     print(f"{len(seeds)} companies in {len(industries)} industries")
 
-    caps = sources.market_caps([s["t"] for s in seeds])
+    # Companies found in SEC filings in earlier weeks stay in the screener for good.
+    known = {s["t"] for s in seeds}
+    kept = state.setdefault("kept", {})
+    for w in state.get("weeks", {}).values():  # finds made before this list existed
+        for t in w.get("extra", []):
+            d = next((d for d in state.get("discovered", []) if d["t"] == t), None)
+            if d and t not in kept:
+                kept[t] = {"ind": d["ind"], "phrase": d["phrase"], "cik": d["cik"], "name": d["name"], "week": next(k for k, v in state["weeks"].items() if v is w)}
+    for t in [t for t in kept if t in known]:  # since added to universe.txt by hand
+        del kept[t]
+    caps = sources.market_caps([s["t"] for s in seeds] + list(kept))
     print(f"market values: {len(caps)} from Yahoo" + ("" if caps else " (unavailable, using price x shares)"))
     companies = []
     for i, seed in enumerate(seeds, 1):
@@ -349,7 +361,13 @@ def main():
             print(f"  {i}/{len(seeds)} analyzed")
             save_json(os.path.join(DATA, "cik.json"), cik_cache, pretty=True)
 
-    known = {s["t"] for s in seeds}
+    for t, k in kept.items():
+        cik_cache.setdefault(t, {"cik": k["cik"], "name": k["name"]})
+        company = build_company({"t": t, "ind": k["ind"], "desc": "", "found": k["phrase"]}, cik_cache, caps)
+        if company:
+            company["desc"] = company["sic"].title() or "Found in SEC filings"
+            companies.append(company)
+    known |= set(kept)
     discovered = state.get("discovered", [])
     if not QUICK:
         print("searching SEC filings for new companies")
@@ -358,16 +376,9 @@ def main():
 
     week, plan = plan_week(companies, discovered, state, cik_cache, caps)
     by_t = {c["t"]: c for c in companies}
-    for t in plan.get("extra", []):  # discoveries picked earlier this week
-        if t not in by_t:
-            d = next((d for d in discovered if d["t"] == t), None)
-            if d:
-                cik_cache.setdefault(t, {"cik": d["cik"], "name": d["name"]})
-                c = build_company({"t": t, "ind": d["ind"], "desc": "", "new": d["phrase"]}, cik_cache, caps)
-                if c:
-                    c["desc"] = c["sic"].title() or "Recently found in SEC filings"
-                    companies.append(c)
-                    by_t[t] = c
+    for t in plan.get("extra", []):  # this week's finds carry the "new" badge
+        if t in by_t and "new" not in by_t[t]:
+            by_t[t]["new"] = by_t[t].get("found") or kept.get(t, {}).get("phrase", "")
 
     if not QUICK:
         print("counting funds that hold each company (13F filings)")

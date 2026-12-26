@@ -86,3 +86,7 @@ The app runs in English or Spanish; the button at the top right switches between
 - Industry and company descriptions: `content/universe.es.txt`, keyed by the English industry name and the ticker. A company without a Spanish line is shown in English.
 - Research notes: `content/research/TICKER.md` (English) and `content/research/TICKER.es.md` (Spanish).
 - SEC filings and news headlines stay in English.
+
+## Companies found by the SEC search
+
+Each week up to three companies found by searching SEC filings are added to the screener, and they stay there. They are recorded in `data/state.json` under `kept`. To give one a proper description, add it to `content/universe.txt` (and `content/universe.es.txt`); to drop one, delete its entry from `kept`.

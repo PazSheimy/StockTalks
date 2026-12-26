@@ -1221,5 +1221,28 @@
    ],
    "n": 0
   }
+ },
+ "kept": {
+  "SHAZ": {
+   "ind": "ai-infrastructure",
+   "phrase": "GPU cloud",
+   "cik": 2068385,
+   "name": "SharonAI",
+   "week": "2026-W52"
+  },
+  "ASPI": {
+   "ind": "nuclear-energy",
+   "phrase": "HALEU",
+   "cik": 1921865,
+   "name": "ASP Isotopes",
+   "week": "2026-W52"
+  },
+  "MSEX": {
+   "ind": "water-technology",
+   "phrase": "water treatment",
+   "cik": 66004,
+   "name": "Middlesex Water Co",
+   "week": "2026-W52"
+  }
  }
 }

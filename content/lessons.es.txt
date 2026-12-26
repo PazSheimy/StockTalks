@@ -1,0 +1,355 @@
+# El plan de estudios: 12 módulos de tarjetas cortas. Formato (línea en blanco entre tarjetas):
+#
+#   ## Título del módulo | emoji | lo que vas a aprender
+#   @ Título de la tarjeta
+#   Un párrafo corto.
+#   > Ejemplo opcional.
+#   ! Idea clave opcional.
+#   ? Pregunta de quiz opcional | respuesta correcta | respuesta incorrecta | respuesta incorrecta
+#
+#   @vs Título de la tarjeta
+#   A | emoji Nombre | texto          (dos o tres lados)
+#   = Resumen de una línea.
+#
+# Después de editar ejecuta: python tools/build_cards.py
+
+## Modelos de negocio | 🏪 | Cómo ganan dinero las empresas
+
+@ Empieza por el negocio, no por el gráfico
+Una acción es un pedacito de una empresa. Con los años, su precio sigue lo que gana el negocio. Por eso, antes de mirar un gráfico de precios deberías poder decir en dos frases qué vende la empresa, quién le paga y por qué le sigue pagando.
+! Si no puedes explicar cómo gana dinero, no estás listo para opinar sobre su precio.
+
+@ Las diez preguntas
+Cada estudio de empresa en esta app empieza con las mismas diez preguntas: qué vende, qué problema resuelve, quiénes son sus clientes, cómo genera ingresos, con quién compite, por qué la eligen los clientes, qué tan grande es su mercado, si puede crecer sin que sus costos crezcan igual de rápido, qué podría hacerla fracasar y dónde podría estar en cinco años.
+! La tarjeta del martes te guía por estas diez preguntas con la empresa de la semana.
+
+@ Ventas únicas e ingresos recurrentes
+Una empresa que vende una máquina una sola vez tiene que encontrar un comprador nuevo cada año. Una empresa que vende una suscripción empieza cada año con los clientes del año anterior ya pagando. Los ingresos recurrentes (recurring revenue) son más fáciles de predecir, así que los inversionistas pagan más por cada dólar de ellos.
+> Intuitive Surgical vende un robot quirúrgico una vez y después vende instrumentos y servicio por cada operación que se hace con él. Hoy la mayor parte de sus ingresos viene de esa parte recurrente.
+? ¿Qué ingresos suelen valer más para los inversionistas? | Los que se repiten cada año | Un pedido grande de una sola vez | Los que vienen de un solo cliente grande
+
+@ Economía unitaria
+La economía unitaria (unit economics) pregunta si la empresa gana dinero con una unidad: un cliente, un viaje, una batería. Compara lo que un cliente deja a lo largo de los años con lo que costó conseguirlo. Si cada unidad pierde dinero, vender más unidades hace más grande la pérdida.
+! Crecer solo ayuda cuando cada venta es rentable por sí sola.
+
+@ ¿Puede escalar?
+Algunos costos se pagan una sola vez (escribir software, diseñar un chip) y otros se pagan por cada unidad (materiales, repartidores). Cuando la mayoría de los costos se paga una sola vez, cada venta adicional es casi pura ganancia, y la ganancia crece más rápido que los ingresos. A esto se le llama apalancamiento operativo (operating leverage).
+> Una empresa de software con 80% de margen bruto (gross margin) se queda con 80 centavos de cada dólar nuevo. Una ensambladora de baterías con 10% se queda con 10 centavos.
+? Una empresa duplica sus ventas y sus costos también se duplican. ¿Tiene apalancamiento operativo? | No, los márgenes de ganancia siguen igual | Sí, porque las ventas se duplicaron | Sí, porque los costos crecieron
+
+@ Quién paga y cuántos son
+Pregunta quiénes son los clientes y cuánto pesa cada uno. Una empresa con diez mil clientes pequeños puede perder algunos. Una empresa que recibe la mitad de sus ingresos de dos clientes depende de decisiones que se toman en la junta directiva de otros.
+! El informe anual debe nombrar a todo cliente que represente 10% o más de los ingresos. Búscalo.
+
+@vs Tecnología, negocio, inversión
+A | 🔬 Gran tecnología | Funciona y resuelve un problema difícil. Eso todavía no dice nada sobre quién va a ganar dinero con ella.
+B | 🏢 Gran negocio | Obtiene ganancias altas con lo que vende y sus competidores no pueden copiarlo fácilmente.
+C | 📈 Gran inversión | Un gran negocio comprado a un precio que no da por hecho todo su éxito futuro.
+= Son tres pruebas distintas. Una empresa debe pasar las tres, en este orden.
+
+## Estados financieros | 📑 | Cómo leer los informes financieros de una empresa
+
+@ Tres estados, tres preguntas
+Toda empresa que cotiza en bolsa publica tres estados financieros. El estado de resultados (income statement) responde: ¿tuvo ganancias en este periodo? El balance (balance sheet) responde: ¿qué tiene y qué debe hoy? El estado de flujo de caja (cash flow statement) responde: ¿cuánto efectivo real entró y salió?
+! Lee los tres. Cada uno esconde cosas que los otros muestran.
+
+@ El estado de resultados, de arriba abajo
+Empieza con los ingresos (revenue), el total de las ventas. Resta el costo directo de hacer el producto y obtienes la ganancia bruta (gross profit). Resta investigación, personal de ventas y administración y obtienes la ganancia operativa (operating income). Resta intereses e impuestos y obtienes la ganancia neta (net income), la "última línea".
+> Ingresos 100 − costo del producto 40 = ganancia bruta 60. − gastos operativos 45 = ganancia operativa 15. − intereses e impuestos 4 = ganancia neta 11.
+
+@ El balance
+Es una fotografía tomada en una fecha. Los activos (assets) son lo que la empresa tiene: efectivo, inventario, fábricas. Los pasivos (liabilities) son lo que debe: deuda y cuentas por pagar. La diferencia es el patrimonio de los accionistas (shareholders' equity). En las empresas jóvenes, las dos líneas que hay que leer primero son el efectivo y la deuda.
+? ¿Qué muestra el balance? | Lo que la empresa tiene y debe en una fecha | Las ventas del último año | El efectivo recibido de los clientes
+
+@ El estado de flujo de caja
+La ganancia es una opinión construida con reglas contables. El efectivo es un hecho. Este estado muestra el efectivo de las operaciones (manejar el negocio), el efectivo gastado en inversiones (fábricas, equipos) y el efectivo del financiamiento (emitir acciones, pedir préstamos). Una empresa puede reportar ganancias y aun así quedarse sin efectivo.
+! Flujo de caja libre (free cash flow) = efectivo de las operaciones − gasto en equipos y edificios.
+
+@vs Ingresos, ganancia, flujo de caja
+A | 🧾 Ingresos | Todo lo que se les facturó a los clientes. No dice nada sobre los costos.
+B | 💰 Ganancia | Ingresos menos todos los costos, según las reglas contables. Incluye partidas que no son efectivo, como la depreciación.
+C | 🏦 Flujo de caja libre | El efectivo que de verdad llegó, menos el efectivo gastado para mantener el negocio funcionando y creciendo.
+= Los ingresos muestran la demanda, la ganancia muestra la eficiencia, el flujo de caja muestra la supervivencia.
+
+@ Dónde están los informes
+Las empresas de Estados Unidos presentan sus informes ante la SEC, y todo está gratis en SEC EDGAR. El 10-K es el informe anual, con una descripción completa del negocio y sus riesgos. El 10-Q es la actualización trimestral. Un 8-K anuncia un evento importante en un plazo de cuatro días hábiles: resultados, un contrato grande, un nuevo director ejecutivo.
+! Esta app lee estos documentos todos los días y los convierte en los eventos que ves en cada empresa.
+
+@ Compensación en acciones
+Muchas empresas de tecnología les pagan a sus empleados una parte en acciones (stock-based compensation). No usa efectivo, así que algunas empresas la dejan fuera de su ganancia "ajustada". Igual es un costo real: se crean acciones nuevas y cada accionista actual queda con una parte un poco más pequeña de la empresa.
+? ¿Por qué pagarle al personal con acciones es un costo real para los accionistas? | Crea acciones nuevas y diluye a los dueños actuales | Gasta el efectivo de la empresa | Reduce los ingresos
+
+## Ratios financieros | 📐 | Cómo medir la calidad del negocio y su salud financiera
+
+@ Por qué usar ratios
+Una ganancia de $50 millones es impresionante para una empresa pequeña y pobre para un gigante. Los ratios dividen un número entre otro para poder comparar empresas de cualquier tamaño, y para comparar una empresa consigo misma a lo largo del tiempo.
+! Un ratio solo dice poco. Su dirección durante varios años dice mucho.
+
+@ Margen bruto
+Margen bruto = ganancia bruta ÷ ingresos. Muestra cuánto queda de cada dólar de ventas después del costo directo del producto. Las empresas de software suelen quedarse con 70–85%, las diseñadoras de chips con 50–70%, las ensambladoras de hardware y los fabricantes de baterías con 10–25%.
+> Un margen bruto alto suele significar que los clientes pagan por algo que no consiguen fácilmente en otro lado.
+? Una empresa tiene ingresos de 200 y costos del producto de 120. ¿Cuál es su margen bruto? | 40% | 60% | 80%
+
+@ Margen operativo
+Margen operativo (operating margin) = ganancia operativa ÷ ingresos. Incluye investigación, ventas y administración, así que muestra si el negocio completo gana dinero, antes de intereses e impuestos. En las empresas jóvenes suele ser negativo. Lo que importa es si el margen mejora a medida que crecen los ingresos.
+! Una pérdida que se achica cada año como porcentaje de las ventas es un camino hacia la ganancia. Una pérdida que crece con las ventas no lo es.
+
+@ Margen de flujo de caja libre
+Flujo de caja libre ÷ ingresos muestra cuánto de cada dólar de ventas termina como efectivo disponible. Es más difícil de maquillar que la ganancia. Los negocios maduros y sólidos suelen convertir 20% o más de sus ingresos en flujo de caja libre.
+
+@ Retorno sobre el capital invertido
+ROIC (return on invested capital) = ganancia operativa después de impuestos ÷ el dinero invertido en el negocio (patrimonio más deuda). Mide cuánta ganancia produce cada dólar invertido. Una empresa que gana 25% sobre sus inversiones nuevas crea valor rápido. Una que gana 5% apenas cubre el costo de su dinero.
+! Crecer mucho solo vale cuando el retorno sobre el dinero invertido es alto.
+
+@ Deuda y efectivo
+Deuda neta (net debt) = deuda − efectivo. Una deuda neta negativa significa más efectivo que deuda, una posición segura. En empresas con ganancias, compara la deuda neta con la ganancia operativa anual: más de tres o cuatro veces es pesado. En empresas sin ganancias, cualquier deuda grande es peligrosa porque los intereses se pagan en efectivo.
+? ¿Qué empresa está en la posición más segura? | Efectivo 500, deuda 100 | Efectivo 100, deuda 500 | Efectivo 0, deuda 0 y perdiendo dinero
+
+@ La regla del 40
+Una prueba rápida para empresas de software: crecimiento de ingresos % + margen de flujo de caja libre % debería dar 40 o más. Una empresa que crece 50% puede perder dinero y aun así pasar. Una empresa que crece 10% necesita un margen de 30%. Equilibra crecimiento y rentabilidad en un solo número.
+
+@vs Margen bruto, operativo y neto
+A | 🏭 Margen bruto | Después del costo directo del producto. Muestra el poder de fijar precios.
+B | ⚙️ Margen operativo | Después de investigación, ventas y administración también. Muestra si el negocio funciona.
+C | 🧮 Margen neto | Después de intereses e impuestos. Lo que queda para los accionistas.
+= Cada margen quita una capa más de costos.
+
+## Análisis de crecimiento | 📈 | Cómo identificar un crecimiento de negocio sostenible
+
+@ Cómo medir el crecimiento
+Compara un trimestre con el mismo trimestre del año anterior, porque muchos negocios tienen temporadas. Para periodos más largos usa la tasa de crecimiento anual compuesta (CAGR), la tasa anual constante que une el primer año con el último.
+> Si los ingresos pasan de 100 a 200 en tres años, la CAGR es de alrededor de 26% al año.
+? Los ingresos fueron 80 en este trimestre del año pasado y ahora son 100. ¿Cuál es el crecimiento? | 25% | 20% | 80%
+
+@ De dónde viene el crecimiento
+Los ingresos pueden crecer de tres maneras: más clientes, más gasto por cliente o precios más altos. El crecimiento también se puede comprar adquiriendo otras empresas. El crecimiento que viene del negocio existente se llama orgánico y es el que muestra demanda real.
+! Cuando los ingresos den un salto, revisa si la empresa compró otra empresa ese año.
+
+@ Acelerando o frenando
+Una empresa que crece 40%, después 35%, después 28% sigue creciendo rápido, pero cada trimestre un poco menos, y el precio de su acción muchas veces cae. Una empresa que pasa de 15% a 22% a 30% está ganando impulso. La dirección de la tasa de crecimiento suele mover la acción más que el nivel.
+! El filtro marca las empresas cuyo crecimiento cambió varios puntos de un trimestre al siguiente.
+
+@ Retención neta de ingresos
+Toma los clientes que una empresa tenía hace un año y compara lo que pagan hoy con lo que pagaban entonces: eso es la retención neta de ingresos (net revenue retention). Más de 100% significa que los clientes existentes gastan más cada año, incluso contando a los que se fueron. Más de 120% es excelente: la empresa crece antes de conseguir un solo cliente nuevo.
+
+@ Cartera de pedidos
+La cartera de pedidos (backlog) es el trabajo que los clientes ya encargaron y todavía no reciben. Las empresas de software reportan algo parecido llamado obligaciones de desempeño pendientes (remaining performance obligations). Son ingresos que todavía no ocurren. Una cartera que crece más rápido que los ingresos sugiere que el crecimiento va a continuar.
+> Las empresas espaciales, nucleares y de centros de datos suelen reportar su cartera de pedidos en cada anuncio de resultados. Compárala con un año de ingresos.
+
+@ El costo de crecer
+Pregunta cuánto cuesta el crecimiento. Si una empresa gasta dos dólares en vendedores y descuentos para ganar un dólar de ingresos anuales, el crecimiento destruye efectivo. El crecimiento eficiente se ve cuando los ingresos suben más rápido que los gastos, de modo que los márgenes mejoran a medida que la empresa crece.
+? ¿Qué crecimiento es el más sano? | Ingresos suben 30%, gastos suben 15% | Ingresos suben 60%, gastos suben 90% | Ingresos suben 30% tras comprar un competidor
+
+## Análisis de industrias | 🏭 | Cómo identificar mercados en expansión
+
+@ Empieza por la industria
+Una buena empresa en una industria que se encoge nada contra la corriente. Una empresa promedio en una industria que crece rápido es empujada hacia adelante. Por eso la app empieza con quince industrias que están viviendo grandes cambios y después busca las mejores empresas dentro de cada una.
+
+@ Tamaño del mercado
+El mercado total disponible (TAM, total addressable market) son los ingresos posibles si todos los clientes potenciales compraran. Las presentaciones de las empresas muestran cifras de TAM muy grandes. Arma la tuya de abajo hacia arriba: número de clientes realistas × lo que cada uno pagaría al año.
+> 5,000 hospitales × $300,000 al año = un mercado de $1.5 mil millones. Compáralo con lo que afirma la empresa.
+! Ten cuidado con cualquier diapositiva que diga "solo necesitamos el 1% de un mercado enorme".
+
+@ La curva en S
+Las tecnologías nuevas se extienden despacio al principio, después muy rápido y después despacio otra vez cuando el mercado se llena. El mejor momento para los inversionistas suele ser el inicio de la parte empinada, cuando ya está claro que el producto funciona y la mayoría de los clientes todavía no ha comprado.
+? En una curva en S, ¿cuándo crece más rápido la adopción? | En el medio, cuando el producto ya está probado | Justo al principio | Cuando casi todos ya lo tienen
+
+@ Quién se queda con la ganancia
+Toda industria es una cadena: materias primas, componentes, productos terminados, servicios. La ganancia no se reparte por igual a lo largo de ella. Se acumula donde hay pocos proveedores y muchos compradores. En la IA, la mayor parte de la ganancia hasta ahora ha ido al diseñador de chips, no a las empresas que ensamblan servidores.
+! Pregunta qué eslabón de la cadena no pueden reemplazar los clientes.
+
+@ Picos y palas
+En una fiebre del oro, venderles herramientas a todos los mineros es más seguro que buscar oro. En una industria nueva, quienes les venden a todos los competidores pueden ganar sin importar cuál competidor gane. Algunos ejemplos son los fabricantes de equipos para chips, los proveedores de componentes ópticos y la refrigeración de centros de datos.
+
+@vs Crecimiento cíclico y secular
+A | 🔄 Cíclico | La demanda sube y baja con la economía o con los ciclos de pedidos. Los chips de memoria y la maquinaria agrícola son ejemplos. Las ganancias récord muchas veces marcan el punto más alto.
+B | 📈 Secular | La demanda crece durante muchos años por un cambio duradero, como el paso a la computación en la nube.
+= Muchas industrias son las dos cosas: una tendencia larga hacia arriba con ciclos profundos en el camino.
+
+## Ventaja competitiva | 🏰 | Por qué algunas empresas superan a sus competidores
+
+@ Qué es un foso
+Las ganancias altas atraen competidores, que bajan los precios hasta que las ganancias desaparecen. Una ventaja competitiva, muchas veces llamada foso (moat), es cualquier cosa que impide que eso pase. Es la respuesta a la pregunta: ¿por qué otra empresa no puede hacer lo mismo más barato?
+! Sin foso no hay ganancia duradera, por muy bueno que sea el producto hoy.
+
+@ Costos de cambio
+Los clientes se quedan cuando irse es caro, arriesgado o lento: eso son los costos de cambio (switching costs). Un hospital que entrenó a sus cirujanos con un robot, o una empresa cuyo sistema de seguridad completo funciona sobre una sola plataforma, no va a cambiar por un pequeño descuento.
+? ¿Qué producto tiene los costos de cambio más altos? | El software con el que una empresa opera a diario | Una marca de papel de oficina | Un chip de memoria genérico
+
+@ Efectos de red
+Algunos productos se vuelven más útiles cuanta más gente los usa: son los efectos de red (network effects). Una red de pagos vale más para los compradores cuando más tiendas la aceptan, y más para las tiendas cuando más compradores la llevan. El líder se fortalece con cada usuario nuevo, así que el mercado tiende a terminar con uno o dos ganadores.
+
+@ Escala y ventaja en costos
+El productor más grande puede repartir sus costos fijos entre más unidades y vender a un precio que los rivales más pequeños no pueden igualar. Esto pesa más donde los costos fijos son muy grandes, como en las fábricas de chips, los cohetes de lanzamiento y las redes de centros de datos.
+> Una fábrica de chips de última generación cuesta más de $20 mil millones. Muy pocas empresas pueden darse el lujo de competir.
+
+@ Patentes, licencias y marcas
+Algunas ventajas son legales o están en la mente del cliente. La patente de un medicamento bloquea las copias durante años. El diseño de un reactor aprobado por el regulador tardó una década en conseguirse. Una marca de confianza le permite a una empresa cobrar más por un producto parecido.
+! Revisa cuándo vencen las patentes clave y si la aprobación es difícil de conseguir para otros.
+
+@ Probar un foso con números
+Un foso real se ve en las cifras. El margen bruto se mantiene alto o sube durante años. La empresa sube precios sin perder clientes. El retorno sobre el capital invertido se mantiene muy por encima del promedio. Si los márgenes caen cada vez que aparece un competidor, el foso no existía.
+
+@vs Foso y ventaja inicial
+A | 🏰 Foso | Una barrera estructural, como los costos de cambio o la escala, que dura incluso cuando los rivales tienen la misma tecnología.
+B | 🏃 Ventaja inicial | Ser el primero o el mejor por ahora. Los rivales con suficiente dinero pueden alcanzarlo en pocos años.
+= Muchos líderes tecnológicos solo tienen una ventaja inicial. Pregunta qué queda cuando los competidores igualan el producto.
+
+## Análisis de la gerencia | 👔 | Cómo evaluar a los ejecutivos y sus decisiones
+
+@ Por qué importa la gerencia
+En una empresa joven el plan cambia muchas veces. Estás confiando en que las personas se adapten, gasten con cuidado y digan la verdad. En un negocio grande y estable la gerencia importa menos. En una empresa pequeña en crecimiento puede decidirlo todo.
+
+@ Jugarse su propio dinero
+Revisa cuántas acciones tienen el director ejecutivo y los directores, y si las compraron con su propio dinero. Los fundadores que siguen dirigiendo la empresa y tienen una participación grande ganan o pierden junto con los accionistas.
+! El proxy statement anual (formulario DEF 14A en SEC EDGAR) detalla lo que cada ejecutivo tiene y gana.
+
+@ Asignación de capital
+Una empresa puede hacer cinco cosas con su efectivo: invertir en el negocio, comprar otras empresas, pagar deuda, pagar dividendos o recomprar sus propias acciones. En diez años, estas decisiones de asignación de capital (capital allocation) pesan en el resultado tanto como el producto.
+? Una empresa con grandes proyectos de crecimiento que rinden 30% debería sobre todo… | Reinvertir en el negocio | Repartir todo el efectivo en dividendos | Guardar el efectivo en el banco
+
+@ ¿Hacen lo que dicen?
+Lee lo que la gerencia prometió hace uno y dos años en sus cartas y llamadas de resultados, y compáralo con lo que pasó. Los líderes que fijan metas realistas y las cumplen merecen confianza. Los líderes que anuncian una gran historia nueva cada año, olvidando las metas anteriores, no la merecen.
+! El diario del viernes en esta app aplica la misma prueba a tus propias predicciones.
+
+@ Cómo les pagan
+La paga moldea la conducta. Los bonos atados solo a los ingresos premian el crecimiento a cualquier costo. Los bonos atados a la ganancia "ajustada" premian los ajustes creativos. Busca una paga ligada a la ganancia por acción, al retorno sobre el capital o al desempeño de la acción a largo plazo.
+
+@ Señales de alerta
+Ten cuidado cuando el director financiero o el auditor se va de repente, cuando se corrigen resultados pasados, cuando los ejecutivos venden acciones de forma constante mientras elogian a la empresa, o cuando hay más comunicados de prensa que productos. Una señal sola puede ser inocente. Varias juntas casi nunca lo son.
+? ¿Cuál es la señal de alerta más grave? | El auditor renuncia y se corrigen los resultados | El CEO da una charla en una conferencia | La empresa contrata más ingenieros
+
+## Valoración de empresas | ⚖️ | Cómo estimar cuánto vale una empresa
+
+@ Precio no es valor
+El precio de la acción por sí solo no dice nada: una acción de $5 puede ser cara y una de $500 barata. Lo que cuenta es el precio de la empresa completa, la capitalización de mercado (market cap): precio de la acción × número de acciones. Compara esa cifra con lo que gana el negocio.
+? Empresa A: 10 millones de acciones a $100. Empresa B: 1,000 millones de acciones a $5. ¿Cuál vale más? | B, con $5 mil millones | A, con $100 por acción | Valen lo mismo
+
+@vs Capitalización de mercado y valor de empresa
+A | 🏷️ Capitalización de mercado | Precio de la acción × acciones. El precio de todas las acciones.
+B | 🏢 Valor de empresa (enterprise value) | Capitalización de mercado + deuda − efectivo. El precio del negocio completo, como si lo compraras y te quedaras con sus deudas y su efectivo.
+= Dos empresas con la misma capitalización de mercado son muy distintas si una tiene un montón de efectivo y la otra un montón de deuda.
+
+@ Múltiplos
+Un múltiplo compara el precio con una cifra del negocio. Precio ÷ ganancias (P/E) muestra cuántos años de la ganancia actual estás pagando. Para empresas sin ganancias, los inversionistas usan precio ÷ ventas (P/S). Un múltiplo más alto significa que el mercado espera más crecimiento.
+> Un P/S de 30 significa pagar 30 años de las ventas de hoy. Las ventas tienen que multiplicarse muchas veces para justificarlo.
+
+@ El crecimiento cambia el múltiplo
+Un P/S de 10 es caro para una empresa que crece 5% y puede ser razonable para una que crece 60% con márgenes altos. Divide el múltiplo entre la tasa de crecimiento para comparar empresas. El puntaje de valoración del filtro hace esto.
+! Lee siempre un múltiplo junto a la tasa de crecimiento y el margen.
+
+@ Flujo de caja descontado, la idea
+Un negocio vale todo el efectivo que va a producir en el futuro, y el efectivo más lejano cuenta menos porque un dólar dentro de diez años vale menos que un dólar hoy: esa es la idea del flujo de caja descontado (discounted cash flow, DCF). Nadie puede pronosticar con precisión, así que el método se usa para ver qué tiene que pasar para que el precio tenga sentido.
+
+@ Lo que el precio ya espera
+Dale la vuelta a la pregunta. No preguntes "¿cuánto vale?". Pregunta "¿qué crecimiento da por hecho el precio de hoy?". Si el precio solo tiene sentido con 40% de crecimiento durante diez años, cualquier cosa menor va a decepcionar, aunque a la empresa le vaya bien.
+! Una gran empresa puede ser una mala inversión cuando el precio ya da por hecha la perfección.
+
+@ Optimista, base y pesimista
+El futuro es un rango. Escribe tres escenarios: las cosas salen bien (optimista, bull), salen como se espera (base), salen mal (pesimista, bear). Dale a cada uno una cifra de ingresos dentro de cinco años y un múltiplo, y calcula cuánto valdría la empresa. La tarjeta del viernes tiene una calculadora para esto.
+? ¿Por qué escribir tres escenarios y no un solo precio objetivo? | El futuro es incierto y un rango muestra el riesgo | Tres números se ven más profesionales | El más alto siempre es el correcto
+
+## Análisis de riesgo | ⚠️ | Cómo identificar empresas que podrían fracasar
+
+@ Primero, sobrevivir
+Una acción que cae 50% tiene que subir 100% para volver a donde estaba. Una empresa que quiebra no se recupera nunca. Antes de preguntar cuánto podrías ganar, pregunta qué podría llevar a la empresa a cero.
+? Una acción cae 80%. ¿Cuánto tiene que subir para recuperarse? | 400% | 80% | 160%
+
+@ Meses de efectivo
+En una empresa que pierde dinero, divide su efectivo entre el efectivo que quema cada mes. Eso es la pista de efectivo (cash runway), el número de meses antes de que se acabe el dinero. Menos de 12 meses significa que pronto tendrá que conseguir dinero, normalmente vendiendo acciones nuevas a un precio bajo.
+! Cada empresa del filtro muestra sus meses de efectivo cuando está quemando caja.
+
+@ Dilución
+Cuando una empresa vende acciones nuevas para conseguir dinero, el negocio se divide en más pedazos y cada acción existente es dueña de menos: eso es la dilución (dilution). Si el número de acciones crece 20% al año, la empresa tiene que crecer 20% al año solo para que tu parte siga valiendo lo mismo.
+> Fíjate en los documentos llamados S-3 y 424B5, que anuncian ventas de acciones. La app los marca como eventos de dilución.
+
+@ Deuda
+La deuda hace mejores los años buenos y fatales los años malos. Revisa cuánto vence en los próximos dos años y si el efectivo y el flujo de caja lo cubren. Refinanciar en un mal mercado, o no lograr refinanciar, es como empieza la mayoría de las quiebras.
+
+@ Dependencia
+Haz una lista de aquello de lo que depende la empresa: un cliente, un proveedor, un producto, la decisión de un regulador, el resultado de un ensayo. Cada dependencia que pueda fallar por sí sola es una forma de perder la mayor parte de la inversión de un golpe.
+! La sección "Risk Factors" (factores de riesgo) del 10-K las enumera. La mayor parte es texto genérico. Busca lo que es específico de la empresa.
+
+@ Señales de alerta contables
+Compara el crecimiento de los ingresos con el de las cuentas por cobrar (receivables), el dinero que los clientes todavía deben. Si las cuentas por cobrar crecen mucho más rápido, puede que las ventas se estén registrando antes de que los clientes paguen de verdad. Fíjate también en ganancias que suben año tras año mientras el efectivo de las operaciones no sube.
+? Los ingresos crecen 20% y las facturas sin cobrar crecen 70%. ¿Qué sugiere? | Puede que las ventas se registren demasiado pronto | A los clientes les encanta el producto | La empresa está ahorrando efectivo
+
+@ El riesgo del precio
+Una empresa sana igual puede hacerte perder dinero durante una década si pagas demasiado por ella. El riesgo viene del negocio, del balance y del precio pagado.
+
+## Análisis de multibaggers | 🚀 | Características de las acciones que multiplican su valor
+
+@ La aritmética
+El precio de una acción es la ganancia por acción × el múltiplo que pagan los inversionistas. Una acción se multiplica cuando las ganancias crecen muchas veces, y más todavía cuando el múltiplo también sube. Diez veces la ganancia con el mismo múltiplo es diez veces el precio.
+> Una empresa cuyas ganancias crecen 26% al año las multiplica por diez en diez años.
+
+@ Empezar pequeño en un mercado grande
+Una empresa con $200 millones de ventas en un mercado de $50 mil millones puede crecer diez veces y seguir teniendo una parte pequeña. Una empresa con $200 mil millones de ventas no puede. La mayoría de las acciones que se multiplicaron empezaron pequeñas en mercados mucho más grandes que ellas.
+? ¿Qué empresa tiene más espacio para crecer diez veces? | $100 millones de ventas en un mercado de $30 mil millones | $100 mil millones de ventas en un mercado de $150 mil millones | $1,000 millones de ventas en un mercado de $2 mil millones
+
+@ Reinversión
+Las empresas que mejor componen su crecimiento (compounders) obtienen retornos altos y pueden volver a meter las ganancias en el mismo negocio con los mismos retornos altos, año tras año. Busca un retorno sobre el capital invertido alto junto con muchos lugares donde todavía invertir: países nuevos, productos nuevos, clientes nuevos.
+
+@ Tardan años, con caídas profundas
+Casi todas las acciones que subieron cien veces cayeron a la mitad varias veces en el camino. Amazon perdió más del 90% de su valor entre 1999 y 2001. Aguantar esas caídas exige conocer el negocio lo bastante bien como para distinguir un precio más bajo de una empresa rota.
+! Los casos de estudio del sábado muestran estas caídas en detalle.
+
+@ La mayoría de las acciones no gana
+Un estudio de las acciones de Estados Unidos desde 1926 (de Hendrik Bessembinder) encontró que alrededor del 4% de las empresas produjo toda la ganancia de la bolsa por encima de las letras del Tesoro. Más de la mitad de todas las acciones rindió menos que las letras del Tesoro a lo largo de su vida.
+! Buscar al próximo gran ganador exige filtros estrictos y posiciones pequeñas.
+
+@ Rasgos en común
+Los grandes ganadores del pasado solían compartir esto: ingresos creciendo más de 20% durante muchos años, márgenes en aumento, un fundador al mando con muchas acciones, poca deuda, un producto que los clientes no podían reemplazar fácilmente y un precio inicial que no era extremo.
+? ¿Qué rasgo es el menos típico de los multibaggers del pasado? | Mucha deuda desde el inicio | Fundador con una participación grande | Márgenes que subieron con la escala
+
+## Descubrimiento de acciones | 🔎 | Cómo filtrar miles de empresas
+
+@ Un embudo
+Hay varios miles de empresas que cotizan en Estados Unidos. Nadie puede estudiarlas todas. Usa un embudo: primero las industrias, después un filtro de acciones para recortar la lista con números, después la lectura para evaluar las pocas que quedan. Aquí los pasos van de 15 industrias a unas 200 empresas y a 30 que vale la pena seguir.
+
+@ Filtros de acciones
+Un filtro de acciones (screener) selecciona empresas según las cifras que tú eliges. Un filtro sencillo de crecimiento: crecimiento de ingresos mayor a 25%, margen bruto mayor a 40%, más efectivo que deuda, número de acciones subiendo menos de 5% al año. Entre las herramientas gratuitas están Finviz, Stock Analysis y TradingView.
+! La pestaña Filtro aplica estas ideas a la lista de la app todos los días.
+
+@ Buscar en los documentos oficiales
+SEC EDGAR tiene una búsqueda de texto completo en todos los documentos presentados desde 2001. Buscar una frase como "small modular reactor" o "co-packaged optics" muestra todas las empresas que la mencionan, incluidas las pequeñas que ningún sitio de noticias cubre todavía.
+> Esta app hace esas búsquedas cada semana para las quince industrias. Los descubrimientos del lunes salen de ahí.
+
+@ Seguir a los inversionistas profesionales
+Los fondos que manejan más de $100 millones deben reportar cada trimestre sus posiciones en acciones de Estados Unidos en el formulario 13F. Puedes ver qué compraron inversionistas respetados. El reporte llega hasta 45 días después del cierre del trimestre y no muestra posiciones en corto.
+? ¿Cuál es la principal debilidad de los reportes 13F? | Tienen hasta 45 días de atraso y están incompletos | Cuesta dinero leerlos | Solo incluyen bonos
+
+@ Seguir la cadena de suministro
+Cuando una empresa crece rápido, pregunta quién le vende y quiénes son sus clientes. Los informes anuales nombran a los proveedores clave y a los clientes grandes. El proveedor poco famoso de un ganador famoso es muchas veces un mejor descubrimiento que el ganador.
+
+@ Patentes, artículos científicos y conferencias
+Las tecnologías nuevas aparecen en patentes y artículos científicos años antes de generar ingresos. Las conferencias de la industria y las presentaciones para inversionistas muestran qué productos están cerca de llegar al mercado. Google Patents y las páginas para inversionistas de las empresas son gratis.
+! Una patente o un artículo prueba una idea, y nada sobre el negocio. Vuelve a las tres pruebas: tecnología, negocio, inversión.
+
+## Construcción de portafolio | 🧺 | Cómo manejar inversiones de largo plazo y la incertidumbre
+
+@ Te vas a equivocar seguido
+Hasta los inversionistas hábiles se equivocan en cuatro de cada diez acciones. Los resultados vienen de mantener pequeñas las pérdidas y dejar crecer las ideas correctas. Un portafolio es una forma de equivocarse con regularidad sin daños graves.
+
+@ Tamaño de la posición
+Decide cuánto poner en cada acción antes de comprar. Un enfoque común para empresas de crecimiento riesgosas: posiciones pequeñas de 1–3% cada una, de modo que una pérdida total cueste poco y una ganancia de diez veces igual se note.
+? Pones 2% de tus ahorros en una acción y se va a cero. ¿Cuánto perdiste? | 2% de tus ahorros | La mitad de tus ahorros | Todo
+
+@ Diversificación
+Tener de 15 a 25 empresas de industrias distintas elimina la mayor parte del daño que puede hacer una sola empresa. Diez acciones de la misma industria son casi una sola apuesta, porque tienden a caer juntas.
+
+@ Tiempo
+El dinero que vas a necesitar dentro de pocos años no debe estar en acciones. Las empresas de crecimiento pueden caer a la mitad en un año sin que nada ande mal. Muchos inversionistas compran en montos pequeños en fechas regulares y mantienen un fondo de emergencia fuera del mercado.
+
+@ Cuándo vender
+Al comprar, anota las razones de la compra. Vende cuando esas razones dejen de ser ciertas: el crecimiento se detuvo, el foso se rompió, la gerencia engañó. Un precio más bajo por sí solo no es razón para vender, y un precio más alto por sí solo no es razón para quedarse.
+! El diario de esta app guarda tus razones y la fecha, para que puedas revisarlas después.
+
+@ Revisa tus predicciones
+Registra lo que esperabas de cada empresa. Cada pocos meses compáralo con lo que pasó. Vas a encontrar patrones en tus propios errores, por ejemplo confiar demasiado en historias emocionantes o vender demasiado pronto.
+? ¿Cuál es el propósito principal de un diario de inversión? | Encontrar patrones en tus propios errores | Mostrarles tus aciertos a otros | Copiar a otros inversionistas
+
+@vs Invertir y especular
+A | 🌱 Invertir | Comprar parte de un negocio por lo que va a ganar, después de estudiarlo, con dinero que puedes dejar durante años.
+B | 🎲 Especular | Comprar porque el precio está subiendo o porque alguien dijo que va a subir, esperando venderle a otro a un precio más alto.
+= La misma acción puede ser cualquiera de las dos. La diferencia está en lo que sabes y en por qué compraste.

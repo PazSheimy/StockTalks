@@ -73,11 +73,30 @@ def parse(name, head_fields):
 
 modules = parse("lessons.txt", ["title", "emoji", "goal"])
 cases = parse("cases.txt", ["title", "emoji", "kind", "years"])
+out = os.path.join(ROOT, "public", "data")
+os.makedirs(out, exist_ok=True)
+
+
+def save(name, modules, cases):
+    with open(os.path.join(out, name), "w", encoding="utf-8") as fh:
+        json.dump({"modules": modules, "cases": cases}, fh, ensure_ascii=False, separators=(",", ":"))
+
+
+# Spanish: lessons.es.txt and cases.es.txt hold the same cards in the same order.
+if os.path.isfile(os.path.join(ROOT, "content", "lessons.es.txt")):
+    modules_es = parse("lessons.es.txt", ["title", "emoji", "goal"])
+    cases_es = parse("cases.es.txt", ["title", "emoji", "kind", "years"])
+    for label, en, es in (("lessons", modules, modules_es), ("cases", cases, cases_es)):
+        if [len(g["cards"]) for g in en] != [len(g["cards"]) for g in es]:
+            errors.append(f"content/{label}.es.txt: not the same number of cards per section as content/{label}.txt")
+        for g_en, g_es in zip(en, es):
+            for c_en, c_es in zip(g_en["cards"], g_es["cards"]):
+                if ("quiz" in c_en) != ("quiz" in c_es) or ("sides" in c_en) != ("sides" in c_es):
+                    errors.append(f"content/{label}.es.txt: card '{c_es['title']}' does not match '{c_en['title']}'")
+    if not errors:
+        save("lessons.es.json", modules_es, cases_es)
 if errors:
     sys.exit("\n".join(errors))
 
-out = os.path.join(ROOT, "public", "data")
-os.makedirs(out, exist_ok=True)
-with open(os.path.join(out, "lessons.json"), "w", encoding="utf-8") as fh:
-    json.dump({"modules": modules, "cases": cases}, fh, ensure_ascii=False, separators=(",", ":"))
+save("lessons.json", modules, cases)
 print(f"{len(modules)} modules, {sum(len(m['cards']) for m in modules)} lesson cards, {len(cases)} case studies")

@@ -175,3 +175,9 @@ dialog.sheet { width: min(100vw, var(--col)); max-width: none; height: 100dvh; m
   .lrow > :nth-child(6) { display: none; }
   .parts { grid-template-columns: 104px 1fr 30px; }
 }
+
+/* language switch */
+.icon.lang { font-size: .8rem; font-weight: 700; color: inherit; border: 1px solid currentColor; border-radius: 99px; padding: 3px 9px; opacity: .85; cursor: pointer; }
+[data-l="es"] { display: none; }
+html[lang="es"] [data-l="es"] { display: revert; }
+html[lang="es"] [data-l="en"] { display: none; }

@@ -1,7 +1,7 @@
 // Offline support: the app and the last data you loaded keep working without internet.
-const CACHE = "stocktalks-v1";
+const CACHE = "stocktalks-v2";
 const SHELL = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "icon.svg",
-  "data/lessons.json", "data/companies.json", "data/week.json"];
+  "data/lessons.json", "data/lessons.es.json", "data/companies.json", "data/week.json"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(SHELL)).then(() => self.skipWaiting()));

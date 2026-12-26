@@ -33,26 +33,26 @@ TODAY = date.today()
 QUICK = "--quick" in sys.argv
 
 EVENT_ITEMS = {
-    "1.01": ("contract", "Signed a material agreement (contract, partnership or financing)"),
-    "1.02": ("alert", "A material agreement was terminated"),
-    "1.05": ("alert", "Reported a cybersecurity incident"),
-    "2.01": ("deal", "Completed an acquisition or a sale of assets"),
-    "2.02": ("results", "Reported financial results"),
-    "2.05": ("alert", "Announced a restructuring"),
-    "2.06": ("alert", "Wrote down the value of assets"),
-    "3.01": ("alert", "Received a stock exchange listing warning"),
-    "3.02": ("dilution", "Sold new shares in a private sale"),
-    "4.02": ("alert", "Said earlier financial statements cannot be relied on"),
-    "5.02": ("people", "Executive or director change"),
+    "1.01": ("contract", "Signed a material agreement (contract, partnership or financing)", "Firmó un acuerdo importante (contrato, alianza o financiamiento)"),
+    "1.02": ("alert", "A material agreement was terminated", "Se canceló un acuerdo importante"),
+    "1.05": ("alert", "Reported a cybersecurity incident", "Informó de un incidente de ciberseguridad"),
+    "2.01": ("deal", "Completed an acquisition or a sale of assets", "Completó una adquisición o una venta de activos"),
+    "2.02": ("results", "Reported financial results", "Publicó resultados financieros"),
+    "2.05": ("alert", "Announced a restructuring", "Anunció una reestructuración"),
+    "2.06": ("alert", "Wrote down the value of assets", "Redujo el valor contable de sus activos"),
+    "3.01": ("alert", "Received a stock exchange listing warning", "Recibió una advertencia de la bolsa sobre su cotización"),
+    "3.02": ("dilution", "Sold new shares in a private sale", "Vendió acciones nuevas en una venta privada"),
+    "4.02": ("alert", "Said earlier financial statements cannot be relied on", "Dijo que sus estados financieros anteriores no son confiables"),
+    "5.02": ("people", "Executive or director change", "Cambio de ejecutivo o director"),
 }
 EVENT_FORMS = {
-    "10-Q": ("report", "Quarterly report"), "10-K": ("report", "Annual report"),
-    "20-F": ("report", "Annual report"), "40-F": ("report", "Annual report"),
-    "S-3": ("dilution", "Registered to sell new securities"), "S-3ASR": ("dilution", "Registered to sell new securities"),
-    "S-1": ("dilution", "Registered to sell new shares"), "F-3": ("dilution", "Registered to sell new securities"),
-    "424B5": ("dilution", "Offering of new shares or debt"),
-    "SC 13D": ("holder", "An investor reported owning more than 5%"),
-    "SCHEDULE 13D": ("holder", "An investor reported owning more than 5%"),
+    "10-Q": ("report", "Quarterly report", "Informe trimestral"), "10-K": ("report", "Annual report", "Informe anual"),
+    "20-F": ("report", "Annual report", "Informe anual"), "40-F": ("report", "Annual report", "Informe anual"),
+    "S-3": ("dilution", "Registered to sell new securities", "Se registró para vender nuevos valores"), "S-3ASR": ("dilution", "Registered to sell new securities", "Se registró para vender nuevos valores"),
+    "S-1": ("dilution", "Registered to sell new shares", "Se registró para vender acciones nuevas"), "F-3": ("dilution", "Registered to sell new securities", "Se registró para vender nuevos valores"),
+    "424B5": ("dilution", "Offering of new shares or debt", "Oferta de acciones nuevas o deuda"),
+    "SC 13D": ("holder", "An investor reported owning more than 5%", "Un inversionista informó que posee más del 5%"),
+    "SCHEDULE 13D": ("holder", "An investor reported owning more than 5%", "Un inversionista informó que posee más del 5%"),
 }
 NAME_STOP = {"INC", "CORP", "CORPORATION", "CO", "LTD", "PLC", "HOLDINGS", "HOLDING", "GROUP", "NV", "SA", "AG", "SE",
              "LIMITED", "COMPANY", "TECHNOLOGIES", "TECHNOLOGY", "INTERNATIONAL", "THE", "CLASS", "COM", "DE", "NEW"}
@@ -94,7 +94,36 @@ def parse_universe():
                 if not desc:
                     sys.exit(f"content/universe.txt line {n}: expected 'TICKER | what it sells'")
                 companies.append({"t": ticker.strip().upper(), "ind": industries[-1]["id"], "desc": desc.strip()})
+    spanish(industries, companies)
     return industries, companies
+
+
+def spanish(industries, companies):
+    """Add the Spanish text from content/universe.es.txt (same layout, keyed by English industry name and ticker)."""
+    path = os.path.join(ROOT, "content", "universe.es.txt")
+    if not os.path.isfile(path):
+        return
+    by_name = {i["name"]: i for i in industries}
+    by_ticker = {c["t"]: c for c in companies}
+    ind = None
+    with open(path, encoding="utf-8") as fh:
+        for raw in fh:
+            line = raw.strip()
+            if line.startswith("## "):
+                parts = [p.strip() for p in line[3:].split("|")]
+                ind = by_name.get(parts[0])
+                if ind is not None and len(parts) == 3:
+                    ind["es"] = {"name": parts[1], "what": parts[2]}
+            elif not line or line.startswith("#"):
+                continue
+            elif line.startswith(">"):
+                key, _, value = line[1:].partition(":")
+                if ind is not None and "es" in ind and key.strip() in ("why", "money", "metric", "risk"):
+                    ind["es"][key.strip()] = value.strip()
+            else:
+                ticker, _, desc = line.partition("|")
+                if ticker.strip().upper() in by_ticker and desc.strip():
+                    by_ticker[ticker.strip().upper()]["desc_es"] = desc.strip()
 
 
 def rounded(value, digits=1):
@@ -120,11 +149,11 @@ def events_from(sub, cik):
         if form == "8-K":
             for item in (recent["items"][i] or "").split(","):
                 if item in EVENT_ITEMS:
-                    kind, text = EVENT_ITEMS[item]
-                    out.append({"d": day, "k": kind, "x": text, "u": url})
+                    kind, text, text_es = EVENT_ITEMS[item]
+                    out.append({"d": day, "k": kind, "x": text, "xe": text_es, "u": url})
         elif form in EVENT_FORMS:
-            kind, text = EVENT_FORMS[form]
-            out.append({"d": day, "k": kind, "x": text, "u": url})
+            kind, text, text_es = EVENT_FORMS[form]
+            out.append({"d": day, "k": kind, "x": text, "xe": text_es, "u": url})
     seen, unique = set(), []
     for e in out:
         if (e["d"], e["x"]) not in seen:
@@ -189,7 +218,7 @@ def build_company(seed, cik_cache, caps):
     hist = sources.price_history(t)
     fx = sources.fx_to_usd(m["currency"])
     usd = lambda v: None if v is None or fx is None else v * fx
-    c = {"t": t, "name": short_name(sub.get("name") or cik_cache[t]["name"]), "ind": seed["ind"], "desc": seed["desc"],
+    c = {"t": t, "name": short_name(sub.get("name") or cik_cache[t]["name"]), "ind": seed["ind"], "desc": seed["desc"], "desc_es": seed.get("desc_es"),
          "cik": cik, "sic": sub.get("sicDescription") or "", "cur": m["currency"], "asof": m["asof"]}
     if seed.get("new"):
         c["new"] = seed["new"]
@@ -365,6 +394,10 @@ def main():
         if os.path.isfile(path):
             with open(path, encoding="utf-8") as fh:
                 c["research"] = fh.read()
+        path = os.path.join(notes_dir, c["t"] + ".es.md")
+        if os.path.isfile(path):
+            with open(path, encoding="utf-8") as fh:
+                c["research_es"] = fh.read()
 
     stamp = TODAY.isoformat()
     save_json(os.path.join(OUT, "companies.json"), {"updated": stamp, "industries": industries, "companies": companies})

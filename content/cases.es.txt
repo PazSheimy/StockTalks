@@ -1,0 +1,152 @@
+# Casos de estudio del sábado: una inversión histórica por semana, alternando éxitos y fracasos.
+#
+#   ## Company | emoji | success or failure | years
+#   @ Título de la tarjeta
+#   Párrafo.
+#   ! Conclusión opcional.
+#
+# Las cifras están redondeadas y provienen de los informes de las empresas y de hechos ampliamente documentados.
+
+## Amazon | 📦 | success | 1997–2010
+
+@ La historia
+Amazon empezó a cotizar en bolsa en 1997 como una librería en línea. Para fines de 1999 el precio se había multiplicado unas cincuenta veces. Luego estalló la burbuja de internet, y entre diciembre de 1999 y septiembre de 2001 las acciones perdieron más del 90% de su valor. Muchos periódicos pronosticaron la quiebra.
+
+@ Lo que mostraban los números
+Durante el desplome, los ingresos siguieron creciendo: unos $1.6 mil millones en 1999, $2.8 mil millones en 2000 y $3.1 mil millones en 2001. Los clientes seguían regresando. A fines de 2001 Amazon reportó su primera ganancia trimestral. El precio de la acción contaba una historia y el negocio contaba otra.
+
+@ La lección
+Las acciones tardaron unos ocho años en volver a su máximo de 1999, y después subieron varios cientos de veces por encima de él. Los inversionistas que miraban los ingresos, los clientes y el efectivo podían ver que el negocio seguía vivo.
+! Un precio que cae te dice algo sobre el ánimo del mercado. Revisa las cifras del negocio antes de decidir qué significa.
+
+## Cisco | 🌐 | failure | 2000–2020
+
+@ La historia
+En marzo de 2000 Cisco, que fabrica los equipos que hacen funcionar internet, se convirtió en la empresa más valiosa del mundo, con más de $500 mil millones. Era rentable, crecía cerca de 50% al año y era líder en su mercado. Casi todos los analistas la recomendaban.
+
+@ Lo que mostraban los números
+El precio era bastante más de 100 veces la ganancia anual. Eso daba por hecho un crecimiento rápido durante décadas. Cuando los clientes recortaron su gasto en 2001, los ingresos cayeron y las acciones perdieron más del 80%. El negocio se recuperó y los ingresos más tarde se triplicaron.
+
+@ La lección
+Las acciones se mantuvieron por debajo de su máximo de 2000 durante más de veinte años. La empresa no tenía nada malo. El precio que se pagó en 2000 ya incluía todo el crecimiento que vino después.
+! Un gran negocio comprado a un precio extremo puede ser una mala inversión durante toda una generación.
+
+## Nvidia | 🎮 | success | 1999–2024
+
+@ La historia
+Nvidia empezó fabricando chips gráficos para videojuegos. En 2006 lanzó CUDA, un software que permitía a los científicos usar esos chips para cálculos generales. Durante años esto costó dinero y generó poco. Cuando la investigación en IA despegó después de 2012, los investigadores ya usaban los chips de Nvidia y su software.
+
+@ Lo que mostraban los números
+Las acciones cayeron cerca de 85% en 2002, cerca de 80% en 2008 y cerca de 65% en 2022. Cada vez, la empresa siguió invirtiendo en investigación. Los ingresos de centros de datos pasaron de menos de $1 mil millones en 2016 a decenas de miles de millones al año en 2024, con márgenes brutos superiores al 70%.
+
+@ La lección
+La ventaja competitiva era el software y los desarrolladores formados en él, algo que se construyó durante quince años antes de dar frutos.
+! Busca empresas que invierten con paciencia en algo que a los clientes les costará abandonar. Espera caídas muy profundas en el camino.
+
+## Enron | 🧨 | failure | 1996–2001
+
+@ La historia
+Enron era una empresa de energía que se transformó en un intermediario de contratos de gas, electricidad y otros productos. En 2000 reportó más de $100 mil millones en ingresos y fue nombrada la empresa más innovadora de Estados Unidos seis años seguidos. En diciembre de 2001 se declaró en quiebra.
+
+@ Lo que mostraban los números
+Las ganancias reportadas subían cada año, pero el efectivo generado por las operaciones no las acompañaba. Enron registraba de inmediato la ganancia futura esperada de contratos largos, y trasladaba deuda a sociedades dirigidas por su propio director financiero. El informe anual mencionaba esas sociedades en notas al pie que casi nadie leía.
+
+@ La lección
+Los accionistas lo perdieron todo, igual que los empleados que tenían sus pensiones en acciones de Enron.
+! Cuando la ganancia sube y el efectivo no, y no puedes explicar cómo gana dinero la empresa, mantente fuera.
+
+## Monster Beverage | 🥤 | success | 2002–2015
+
+@ La historia
+Hansen Natural era un pequeño fabricante californiano de jugos y refrescos. En 2002 lanzó Monster, una bebida energética en lata grande. No tenía tecnología ni patentes. Fue una de las acciones con mejor desempeño de Estados Unidos en la década siguiente.
+
+@ Lo que mostraban los números
+Las ventas pasaron de menos de $100 millones en 2002 a más de $2 mil millones en 2012. La empresa no tenía fábricas propias y les pagaba a otros para producir y distribuir las bebidas, así que necesitaba poco capital y obtenía sobre él rendimientos muy altos. Casi no tenía deuda.
+
+@ La lección
+Las acciones se multiplicaron varios cientos de veces. Pocos analistas seguían a la empresa en los primeros años.
+! Las acciones que se multiplican muchas veces no siempre son de tecnología. Busca crecimiento rápido, altos rendimientos sobre el capital y un tamaño inicial pequeño.
+
+## Zoom | 🎥 | failure | 2020–2023
+
+@ La historia
+Cuando las oficinas cerraron en 2020, Zoom se convirtió en la forma en que el mundo hacía sus reuniones. Los ingresos pasaron de $623 millones a $2.65 mil millones en un año. El producto funcionaba bien y la empresa era rentable. Las acciones se multiplicaron por unas ocho veces en diez meses.
+
+@ Lo que mostraban los números
+En el máximo de octubre de 2020, la empresa estaba valorada en más de 100 veces sus ventas. Eso daba por hecho que el crecimiento de 2020 continuaría. Cuando las oficinas reabrieron, el crecimiento bajó a un solo dígito, y los grandes competidores incluyeron las videollamadas dentro de sus otros programas.
+
+@ La lección
+Las acciones perdieron cerca de 90% desde el máximo, mientras los ingresos seguían subiendo lentamente y la empresa seguía siendo rentable.
+! Pregúntate si un salto en la demanda es permanente o si solo se adelantó de años futuros, y qué está dando por hecho el precio.
+
+## Netflix | 🎬 | success | 2002–2021
+
+@ La historia
+Netflix empezó enviando DVD por correo. En 2007 comenzó a transmitir películas por internet, compitiendo contra su propio negocio de DVD. En 2011 intentó separar los dos servicios, perdió 800,000 suscriptores y las acciones cayeron cerca de 75%.
+
+@ Lo que mostraban los números
+Los suscriptores volvieron y siguieron creciendo, de unos 23 millones en 2011 a más de 200 millones en 2021. La empresa se endeudó mucho para producir sus propias series, así que el flujo de caja libre fue negativo durante años mientras la ganancia reportada era positiva.
+
+@ La lección
+La dirección estuvo dispuesta a dañar un producto rentable para construir su reemplazo, y en 2011 reconoció su error rápidamente.
+! Juzga a la dirección por cómo responde cuando una decisión sale mal. Observa si el crecimiento de suscriptores, la medida clave, se recupera.
+
+## Peloton | 🚴 | failure | 2019–2022
+
+@ La historia
+Peloton vendía bicicletas de ejercicio con pantalla y una suscripción mensual a clases en línea. En 2020 los gimnasios cerraron y la demanda se disparó. Los ingresos llegaron a $4 mil millones y la empresa fue valorada en unos $50 mil millones. La dirección encargó inventarios enormes y compró una fábrica.
+
+@ Lo que mostraban los números
+Cuando los gimnasios reabrieron, las ventas de bicicletas cayeron con fuerza. La empresa se quedó con mercancía sin vender, costos fijos altos y grandes pérdidas. Su crecimiento había dependido de vender un equipo caro una sola vez a cada hogar.
+
+@ La lección
+Las acciones perdieron cerca de 95% desde su máximo.
+! Ten cuidado cuando la dirección trata un año fuera de lo común como la nueva normalidad y amplía su capacidad para él.
+
+## Tesla | 🚘 | success | 2012–2021
+
+@ La historia
+En 2018 Tesla tenía dificultades para fabricar su primer auto para el mercado masivo, el Model 3. Perdía dinero, tenía miles de millones en deuda, y su director ejecutivo dijo después que estuvo a semanas de la quiebra. Era la acción contra la que más se apostaba en Estados Unidos.
+
+@ Lo que mostraban los números
+Las entregas pasaron de unos 100,000 autos en 2017 a casi 500,000 en 2020. Desde fines de 2019 la empresa reportó ganancias cada trimestre. En 2020 vendió más de $12 mil millones en acciones nuevas a precios altos, lo que eliminó el riesgo de quiebra.
+
+@ La lección
+Las acciones se multiplicaron por más de diez en dos años. Durante buena parte de la década anterior el resultado fue incierto, y la empresa pudo haber fracasado.
+! La supervivencia no estaba garantizada. El tamaño de tu posición es lo que te permite conservar una empresa durante un periodo así.
+
+## WeWork | 🏢 | failure | 2010–2023
+
+@ La historia
+WeWork alquilaba edificios de oficinas con contratos largos, los decoraba y alquilaba escritorios por mes. Se describía a sí misma como una empresa de tecnología. En 2019 inversionistas privados la valoraron en $47 mil millones y se preparó para vender acciones al público.
+
+@ Lo que mostraban los números
+El documento de salida a bolsa mostraba una pérdida de $1.9 mil millones sobre $1.8 mil millones de ingresos en 2018. Cada oficina nueva aumentaba la pérdida. La empresa debía decenas de miles de millones en alquileres de largo plazo, mientras que sus clientes podían irse en un mes. El fundador controlaba los votos y hacía negocios personales con la empresa.
+
+@ La lección
+La salida a bolsa se canceló. WeWork llegó después a la bolsa a una fracción de ese valor y se declaró en quiebra en 2023.
+! Lee el documento oficial. Revisa si cada unidad gana dinero y quién controla la empresa.
+
+## Nikola | 🚛 | failure | 2020–2025
+
+@ La historia
+Nikola prometía camiones eléctricos y de hidrógeno. Llegó a la bolsa en junio de 2020 mediante una fusión con una empresa sin operaciones, sin haber vendido un solo camión. En pocos días fue valorada en unos $30 mil millones, más que Ford en ese momento.
+
+@ Lo que mostraban los números
+No había ingresos por camiones. En septiembre de 2020 una firma de investigación reveló que un video promocional de un camión en movimiento se había filmado dejándolo rodar cuesta abajo. El fundador se fue, y en 2022 un tribunal lo declaró culpable de fraude.
+
+@ La lección
+La empresa se declaró en quiebra en 2025.
+! Sin ingresos, una empresa se valora por su historia. Revisa qué se ha construido y entregado, y trata con cautela a los fundadores que se dedican a promocionar.
+
+## Kodak | 📷 | failure | 1975–2012
+
+@ La historia
+Kodak dominó la película fotográfica durante un siglo. En 1975 uno de sus propios ingenieros construyó la primera cámara digital. La dirección decidió no desarrollarla, porque la película era extremadamente rentable y la fotografía digital la reemplazaría.
+
+@ Lo que mostraban los números
+La película dejaba márgenes brutos de alrededor de 70%. Las cámaras digitales dejaban mucho menos, y después los teléfonos hicieron que las cámaras fueran gratis. Los ingresos de Kodak llegaron a su máximo en los años 90 y luego bajaron cada año a medida que caían las ventas de película.
+
+@ La lección
+Kodak se declaró en quiebra en 2012.
+! Una nueva tecnología puede dejar sin valor una ventaja competitiva. Pregúntate qué podría reemplazar al producto, y si la dirección renunciaría a la ganancia de hoy para responder.

@@ -1,0 +1,311 @@
+# Este archivo contiene el texto en español de universe.txt.
+# Cada entrada se identifica por el nombre de la industria en inglés y por el ticker.
+# Las empresas se agregan o se quitan en universe.txt, no aquí.
+
+## AI infrastructure | Infraestructura de IA | Computación, redes y centros de datos
+> why: Entrenar y operar modelos de IA requiere muchos más chips, energía y enfriamiento que el software común. Las empresas de la nube gastan cientos de miles de millones de dólares al año para construir esa capacidad.
+> money: Venden equipos (servidores, conmutadores, enfriamiento), o alquilan poder de cómputo y espacio en centros de datos por mes con contratos de varios años.
+> metric: La cartera de pedidos y los planes de inversión de los grandes compradores de la nube. Cuando sus presupuestos crecen, los proveedores crecen.
+> risk: Un puñado de clientes compra casi todo. Si frenan su gasto, los pedidos caen rápido, y los equipos comprados con deuda siguen costando dinero.
+NVDA | Procesadores gráficos y software que entrenan y operan la mayoría de los modelos de IA
+ANET | Conmutadores de red de alta velocidad para centros de datos en la nube
+VRT | Equipos de energía y enfriamiento para centros de datos
+SMCI | Servidores y racks construidos alrededor de procesadores de IA
+CRWV | Alquila poder de cómputo para IA desde sus propios centros de datos con GPU
+NBIS | Proveedor de nube de IA que alquila capacidad de GPU, con sede en Europa
+DELL | Servidores, almacenamiento y computadoras, con una línea de servidores de IA que crece rápido
+CLS | Fabrica equipos de red y servidores para empresas de la nube
+APLD | Construye y alquila centros de datos diseñados para cómputo de IA
+IREN | Minera de bitcoin que convierte sus instalaciones con energía en centros de datos de IA
+CIFR | Minera de bitcoin que alquila su capacidad eléctrica a clientes de IA
+EQIX | Centros de datos donde las redes y las nubes se conectan entre sí
+DLR | Alquila grandes espacios de centros de datos a clientes de la nube y a empresas
+ORCL | Software de bases de datos y una nube que aloja grandes cargas de trabajo de IA
+P | Sistemas de almacenamiento flash para centros de datos
+
+## Semiconductors | Semiconductores | Procesadores especializados, diseño y fabricación de chips
+> why: Todos los productos de las otras catorce industrias funcionan con chips. La IA, los vehículos eléctricos y la automatización de fábricas necesitan más silicio por unidad que aquello que reemplazan.
+> money: Diseñan chips y le pagan a una fundición para fabricarlos, fabrican chips para otros, o venden las máquinas y el software que se usan para hacerlos.
+> metric: El margen bruto. Una empresa de chips con poder para fijar precios conserva 60% o más de cada dólar de ventas después de los costos de fabricación.
+> risk: La industria se mueve en ciclos. Los clientes piden de más cuando hay escasez y luego dejan de pedir durante un año mientras consumen su inventario.
+AMD | Procesadores y aceleradores de IA para computadoras y centros de datos
+AVGO | Chips de IA a la medida y chips de red, además de software empresarial
+TSM | Fabrica los chips más avanzados para otras empresas
+ASML | El único fabricante de las máquinas de litografía necesarias para los chips de última generación
+MRVL | Chips a la medida y chips de conectividad óptica para centros de datos
+ARM | Licencia los diseños de procesador que usan casi todos los teléfonos
+MU | Chips de memoria, incluida la memoria rápida que se usa junto a los procesadores de IA
+LRCX | Máquinas que graban y depositan capas sobre obleas de silicio
+AMAT | Amplia gama de equipos para fabricar chips
+KLAC | Máquinas de inspección que detectan defectos durante la fabricación de chips
+ALAB | Chips de conectividad que mueven datos entre procesadores de IA
+CRDO | Cables y chips de alta velocidad que conectan servidores en clústeres de IA
+MPWR | Chips de gestión de energía
+ONTO | Herramientas de inspección y medición para el empaquetado avanzado de chips
+CAMT | Equipos de inspección para el empaquetado avanzado de chips
+ACLS | Máquinas de implantación de iones, muy usadas en chips de potencia
+SITM | Chips de sincronización de silicio que reemplazan a los cristales de cuarzo
+RMBS | Chips de interfaz de memoria y diseños de chips bajo licencia
+LSCC | Chips programables pequeños y de bajo consumo
+NVTS | Chips de potencia de nitruro de galio y carburo de silicio
+
+## Robotics | Robótica | Automatización industrial y robots autónomos
+> why: La escasez de mano de obra y el aumento de los salarios hacen que automatizar sea más barato que contratar en almacenes, fábricas y hospitales. La IA está volviendo útiles a los robots en tareas que no se podían programar a mano.
+> money: Venden robots y sistemas, y luego obtienen ingresos recurrentes por el software, el servicio y los consumibles de cada máquina instalada.
+> metric: La base instalada y los ingresos recurrentes por máquina. El modelo de la navaja y las hojas de afeitar es lo que hace rentables a los fabricantes de robots.
+> risk: Ciclos de venta largos y equipos caros. Muchas empresas nuevas de robots se quedan sin dinero antes de llegar al volumen que hace rentable cada unidad.
+ISRG | Robots quirúrgicos, con ventas recurrentes de instrumentos por cada procedimiento
+SYM | Sistemas robóticos de almacén para grandes cadenas minoristas
+TER | Equipos para probar chips y robots colaborativos para fábricas
+ROK | Equipos de automatización de fábricas y software de control
+SERV | Robots de reparto que circulan por la acera
+RR | Robots para restaurantes, limpieza y reparto
+PRCT | Sistema robótico para cirugía de próstata
+ZBRA | Lectores de códigos de barras, visión artificial y robots de almacén
+CGNX | Cámaras de visión artificial que guían e inspeccionan en líneas de producción
+KSCP | Robots de vigilancia que se alquilan por suscripción
+PATH | Robots de software que automatizan tareas de oficina
+OUST | Sensores lidar para robots, vehículos e industria
+AVAV | Drones militares y sistemas no tripulados
+
+## Space technology | Tecnología espacial | Satélites, comunicaciones e infraestructura espacial
+> why: El costo de los lanzamientos ha bajado cerca de 90% en quince años, lo que hace accesibles las redes de satélites para internet, imágenes y defensa. Los gobiernos están aumentando sus presupuestos espaciales.
+> money: Cobran por lanzamientos, construyen satélites por contrato, o venden suscripciones de conectividad y de datos satelitales.
+> metric: La cartera de contratos y el ritmo de lanzamientos. Una cartera que crece con lanzamientos a tiempo demuestra capacidad de ejecución.
+> risk: Un solo lanzamiento fallido puede costar un año de ingresos. La mayoría de las empresas espaciales gastan más efectivo del que generan y dependen de conseguir más financiamiento.
+RKLB | Lanzamientos con cohetes pequeños y componentes para satélites
+ASTS | Satélites que se conectan directamente a teléfonos comunes
+PL | Imágenes satelitales diarias de toda la Tierra, vendidas por suscripción
+LUNR | Módulos de alunizaje y servicios lunares, sobre todo para la NASA
+RDW | Piezas de infraestructura espacial, como paneles solares y antenas
+IRDM | Red satelital global para voz y dispositivos de rastreo
+VSAT | Banda ancha satelital para aviones, barcos y gobiernos
+BKSY | Imágenes satelitales de alta resolución y análisis para defensa
+SPIR | Datos del clima y de rastreo obtenidos con satélites pequeños
+FLY | Cohetes y módulos de alunizaje
+VOYG | Tecnología de defensa y una estación espacial comercial
+KRMN | Componentes para misiles, cohetes y naves espaciales
+GSAT | Red satelital que se usa para mensajes de emergencia en teléfonos
+
+## Nuclear energy | Energía nuclear | Reactores modulares pequeños y suministro de energía
+> why: Los centros de datos y la electrificación están elevando la demanda de electricidad por primera vez en décadas. La nuclear es la principal fuente sin emisiones de carbono que funciona las 24 horas.
+> money: Venden electricidad con contratos largos, construyen reactores y sus componentes, o extraen y enriquecen uranio para combustible.
+> metric: Los contratos de compra de energía firmados y los avances regulatorios. La aprobación de un diseño o un contrato con un cliente importa más que los ingresos de hoy.
+> risk: Los reactores tardan una década y suelen costar el doble de lo estimado. Varias empresas que desarrollan reactores no tienen ingresos, así que el precio de sus acciones se apoya solo en expectativas.
+OKLO | Diseña reactores rápidos pequeños y planea vender la energía que produzcan
+SMR | Diseño de reactor modular pequeño aprobado por el regulador de Estados Unidos
+CEG | El mayor operador de plantas nucleares de Estados Unidos
+CCJ | Minería de uranio y servicios de combustible nuclear
+BWXT | Reactores para la Marina de Estados Unidos y componentes para plantas comerciales
+LEU | Combustible de uranio enriquecido, incluido el tipo que necesitan los reactores nuevos
+NNE | Desarrolla microrreactores portátiles
+VST | Productor de electricidad con plantas nucleares, de gas y de baterías
+UEC | Minería de uranio en Estados Unidos
+GEV | Turbinas de gas, equipos para la red eléctrica y un diseño de reactor modular pequeño
+TLN | Productor de electricidad que vende energía nuclear directamente a centros de datos
+LTBR | Desarrolla un nuevo diseño de combustible nuclear
+DNN | Desarrolla una mina de uranio en Canadá
+UUUU | Procesamiento de uranio y tierras raras en Estados Unidos
+
+## Energy storage | Almacenamiento de energía | Baterías de nueva generación y almacenamiento para la red eléctrica
+> why: La energía solar y la eólica producen electricidad cuando el clima lo permite, así que las redes necesitan almacenarla para usarla después. El precio de las baterías ha bajado cerca de 90% desde 2010, y los centros de datos quieren energía de respaldo.
+> money: Venden sistemas de baterías y el software que los opera, suministran materiales para baterías, o licencian nuevos diseños de celdas.
+> metric: El margen bruto y la cartera de pedidos. El almacenamiento es un negocio de equipos donde muchos vendedores casi no ganan nada por unidad.
+> risk: Las baterías baratas de China marcan el precio. Las nuevas químicas muchas veces funcionan en el laboratorio y luego no logran llegar a escala de fábrica.
+FLNC | Sistemas de baterías a escala de red y el software que los opera
+EOSE | Baterías de zinc para almacenamiento de larga duración en la red
+ENVX | Baterías con ánodo de silicio para teléfonos y dispositivos portátiles
+QS | Desarrolla baterías de estado sólido para vehículos eléctricos
+ALB | Productor de litio
+AMPX | Baterías de alta energía con ánodo de silicio para drones y aeronaves
+SLDP | Materiales para baterías de estado sólido
+MVST | Baterías de carga rápida para vehículos comerciales
+ENS | Baterías industriales para centros de datos, montacargas y defensa
+BE | Celdas de combustible que generan electricidad en el sitio para centros de datos
+NRGV | Proyectos de almacenamiento de energía por gravedad y con baterías
+SES | Baterías de litio-metal y software de IA para materiales de baterías
+STEM | Software que opera instalaciones de almacenamiento y de energía solar
+
+## Biotechnology | Biotecnología | Edición genética y descubrimiento de fármacos con IA
+> why: La edición genética puede corregir la causa de enfermedades hereditarias, y los primeros tratamientos ya están aprobados. La IA está acortando la búsqueda de nuevos candidatos a fármacos.
+> money: Venden medicamentos aprobados, o reciben pagos iniciales, pagos por metas cumplidas y regalías de grandes farmacéuticas que licencian un programa.
+> metric: Los años de efectivo disponible y la etapa de los ensayos clínicos. La mayoría no tiene ingresos por productos, así que lo que importa es para cuántos años les alcanza el efectivo y qué resultados de ensayos están por salir.
+> risk: Cerca de nueve de cada diez fármacos que entran a ensayos en humanos fracasan. Un solo resultado puede borrar la mayor parte del valor de una empresa en un día.
+CRSP | Medicamentos de edición genética, incluida la primera terapia CRISPR aprobada
+NTLA | Tratamientos de edición genética que se aplican directamente en el cuerpo
+BEAM | Edición de bases, que cambia letras individuales del ADN
+RXRX | Usa IA y laboratorios automatizados para encontrar candidatos a fármacos
+SDGR | Software basado en física para diseñar fármacos, además de sus propios programas de fármacos
+VRTX | Medicamentos para la fibrosis quística y socio en la primera terapia CRISPR
+REGN | Medicamentos de anticuerpos para enfermedades de los ojos, alergias y cáncer
+ABCL | Plataforma de descubrimiento de anticuerpos para desarrolladores de fármacos
+TWST | Fabrica ADN sintético para investigadores y desarrolladores de fármacos
+EDIT | Medicamentos de edición genética
+ABSI | Diseña medicamentos de anticuerpos con IA generativa
+PRME | Edición prime, una forma más nueva de edición genética
+ARWR | Medicamentos de ARN que silencian genes causantes de enfermedades
+ALNY | Medicamentos aprobados que silencian el ARN para enfermedades raras y del corazón
+IONS | Medicamentos dirigidos al ARN para enfermedades neurológicas y del corazón
+
+## Healthcare technology | Tecnología para la salud | Medicina personalizada y diagnóstico molecular
+> why: Secuenciar un genoma ahora cuesta unos cientos de dólares. Eso hace práctico elegir tratamientos según el ADN del propio paciente y detectar el cáncer con una muestra de sangre.
+> money: Cobran por cada prueba, que pagan sobre todo las aseguradoras, o venden máquinas de secuenciación y los reactivos que consumen.
+> metric: El volumen de pruebas y los ingresos por prueba. El volumen muestra la adopción, y los ingresos por prueba muestran si las aseguradoras están pagando.
+> risk: Las aseguradoras deciden qué se paga. Una prueba puede ser útil para los médicos y aun así perder dinero durante años mientras espera cobertura.
+NTRA | Pruebas genéticas para el embarazo, la reaparición del cáncer y los trasplantes
+GH | Análisis de sangre que detectan y caracterizan el cáncer
+TEM | Diagnósticos con IA y datos clínicos para la atención del cáncer
+ILMN | Máquinas de secuenciación de ADN e insumos
+VCYT | Pruebas genómicas para cáncer de tiroides, de próstata y otros
+TXG | Instrumentos que analizan células individuales
+PACB | Máquinas de secuenciación de ADN de lectura larga
+CDNA | Pruebas que vigilan los órganos trasplantados
+GRAL | Análisis de sangre que busca muchos tipos de cáncer a la vez
+DOCS | Red profesional y herramientas de telemedicina para médicos
+MYGN | Pruebas de cáncer hereditario y otras pruebas genéticas
+NEO | Servicios de laboratorio para pruebas de cáncer
+ADPT | Secuenciación del sistema inmune que se usa para dar seguimiento a cánceres de la sangre
+QGEN | Kits de preparación de muestras y de pruebas para laboratorios
+
+## Cybersecurity | Ciberseguridad | Seguridad en la nube e identidad digital
+> why: Toda empresa que se muda a la nube o adopta IA tiene más que proteger, y los ataques siguen aumentando. La seguridad es de los últimos presupuestos que se recortan.
+> money: Suscripciones anuales de software. Los clientes que se quedan suelen agregar más productos cada año.
+> metric: El crecimiento de los ingresos recurrentes anuales y la retención neta de ingresos. Una retención superior a 120% significa que los clientes actuales gastan 20% más cada año.
+> risk: Un mercado saturado donde se paga mucho a los empleados con acciones. Las grandes plataformas incluyen funciones de seguridad en sus paquetes y presionan a las empresas de un solo producto.
+CRWD | Seguridad desde la nube para laptops, servidores y cargas de trabajo en la nube
+ZS | Protege las conexiones entre los usuarios y las aplicaciones en la nube
+PANW | Plataforma amplia de seguridad que cubre redes, nube y operaciones
+OKTA | Inicio de sesión y gestión de identidades
+NET | Red que acelera y protege sitios web y aplicaciones
+S | Seguridad con IA para dispositivos y cargas de trabajo en la nube
+FTNT | Cortafuegos y seguridad de redes
+RBRK | Respaldo de datos y recuperación después de ciberataques
+SAIL | Controla quién puede acceder a qué sistemas dentro de una empresa
+TENB | Encuentra puntos débiles de seguridad en los sistemas de una empresa
+QLYS | Detección de vulnerabilidades y cumplimiento normativo desde la nube
+VRNS | Protege datos sensibles y detecta accesos inusuales
+RPD | Monitoreo de seguridad y gestión de vulnerabilidades
+NTSK | Seguridad en la nube para usuarios, datos y aplicaciones
+CHKP | Cortafuegos y software de seguridad
+
+## Quantum computing | Computación cuántica | Hardware y software cuánticos
+> why: Las computadoras cuánticas podrían resolver algunos problemas de química, materiales y optimización que las computadoras comunes no pueden. Las tasas de error están bajando y los gobiernos financian programas nacionales.
+> money: Hoy, sobre todo contratos con gobiernos y tarifas de acceso por la nube para investigación. Los ingresos comerciales todavía son muy pequeños.
+> metric: Los avances técnicos (calidad de los cúbits y corrección de errores) y los años de efectivo disponible. Los ingresos son demasiado pequeños para juzgar el negocio por ahora.
+> risk: Las máquinas útiles podrían tardar diez años o más. Las valoraciones son muchas veces los ingresos, y las empresas se financian emitiendo acciones.
+IONQ | Computadoras cuánticas de iones atrapados, vendidas a través de la nube
+RGTI | Procesadores cuánticos superconductores
+QBTS | Computadoras de recocido cuántico para problemas de optimización
+QUBT | Máquinas cuánticas fotónicas y chips fotónicos de película delgada
+IBM | Software empresarial y consultoría, y un gran programa cuántico
+ARQQ | Software de cifrado diseñado para resistir ataques cuánticos
+INFQ | Computadoras cuánticas de átomos neutros y sensores cuánticos
+LAES | Chips con cifrado diseñado para resistir ataques cuánticos
+HON | Conglomerado industrial, dueño mayoritario de Quantinuum
+
+## Water technology | Tecnología del agua | Tratamiento, purificación y conservación del agua
+> why: Las tuberías de los países ricos llevan décadas esperando ser reemplazadas, las sequías son más frecuentes, y las plantas de chips y los centros de datos usan cantidades muy grandes de agua limpia.
+> money: Venden bombas, medidores, filtros y químicos de tratamiento a empresas de servicios públicos y a la industria, u operan servicios de agua regulados.
+> metric: El crecimiento orgánico y el margen operativo. Son negocios estables, así que las pequeñas mejoras de margen de cada año se van sumando.
+> risk: Crecimiento lento, y los clientes son servicios públicos municipales con presupuestos ajustados. Las acciones suelen cotizar a precios altos para su ritmo de crecimiento.
+XYL | Bombas, medidores y sistemas de tratamiento para servicios públicos de agua
+VLTO | Equipos para analizar la calidad del agua y para marcar productos
+WTS | Válvulas y productos de plomería para edificios
+ECL | Químicos de tratamiento de agua y de limpieza para la industria
+AWK | El mayor servicio público de agua regulado de Estados Unidos
+BMI | Medidores de agua inteligentes y el software que los lee
+ERII | Dispositivos que recuperan energía en plantas desalinizadoras
+MWA | Hidrantes, válvulas y detección de fugas para redes de agua
+FELE | Bombas para pozos y sistemas de agua
+PNR | Equipos para piscinas y filtración de agua
+CWCO | Plantas desalinizadoras y suministro de agua
+ZWS | Productos de agua potable y de plomería para edificios
+AOS | Calentadores de agua y productos de tratamiento
+WMS | Tubería de plástico para drenaje de aguas pluviales
+TTEK | Consultoría de ingeniería ambiental y del agua
+
+## Photonics | Fotónica | Computación óptica y transmisión de datos de alta velocidad
+> why: Los clústeres de IA mueven tantos datos que el cableado de cobre ya no da abasto, así que las conexiones entre chips están pasando a la luz. Cada nueva generación de equipos de IA necesita más piezas ópticas.
+> money: Venden láseres, transceptores ópticos y componentes a fabricantes de equipos para centros de datos y telecomunicaciones.
+> metric: El crecimiento de los ingresos de centros de datos y el margen bruto. El volumen sube rápido, y la pregunta es quién conserva el poder de fijar precios.
+> risk: Unos pocos compradores muy grandes presionan los precios a la baja cada año. Los proveedores suelen ser reemplazados cuando la tecnología pasa a la siguiente velocidad.
+COHR | Láseres y transceptores ópticos para centros de datos
+LITE | Láseres y componentes ópticos para redes de la nube y de telecomunicaciones
+FN | Fabricante por contrato de productos ópticos de precisión
+AAOI | Transceptores ópticos para centros de datos y redes de cable
+POET | Chips ópticos que combinan láseres y electrónica
+CIEN | Sistemas de redes ópticas para telecomunicaciones y la nube
+LWLG | Desarrolla polímeros para moduladores ópticos más rápidos
+GLW | Fibra óptica y vidrio especializado
+IPGP | Láseres de fibra de alta potencia para corte y soldadura
+AXTI | Obleas de fosfuro de indio que se usan para fabricar láseres
+MTSI | Chips analógicos y ópticos para centros de datos y defensa
+SMTC | Chips para el cableado de centros de datos y para comunicación inalámbrica de bajo consumo
+NOVT | Láseres y piezas de movimiento de precisión para máquinas médicas e industriales
+VIAV | Equipos de prueba para redes ópticas
+LASR | Láseres de alta potencia para defensa e industria
+LPTH | Óptica y cámaras infrarrojas
+
+## Autonomous transportation | Transporte autónomo | Vehículos sin conductor y sistemas de transporte
+> why: Los taxis sin conductor ya llevan pasajeros de pago en varias ciudades. Quitar al conductor elimina el mayor costo de mover personas y carga.
+> money: Cobran por viaje o por milla, licencian software de conducción a fabricantes de autos, o venden sensores y chips.
+> metric: Las millas pagadas sin conductor y el costo por milla. La escala en servicio real cuenta más que las demostraciones.
+> risk: Construir flotas cuesta miles de millones, los reguladores deciden ciudad por ciudad, y un solo accidente grave puede detener un programa.
+GOOGL | Buscador y nube, y dueña del servicio de taxis sin conductor Waymo
+TSLA | Vehículos eléctricos, almacenamiento de energía y un sistema de asistencia al conductor
+MBLY | Cámaras, chips y software de asistencia al conductor
+AUR | Sistema de conducción autónoma para camiones de larga distancia
+PONY | Taxis sin conductor que operan en ciudades chinas
+WRD | Taxis, autobuses y camionetas sin conductor en China y Medio Oriente
+UBER | Red de viajes por aplicación que también despacha autos sin conductor de sus socios
+LYFT | Red de viajes por aplicación en Norteamérica y Europa
+INVZ | Sensores lidar para vehículos
+HSAI | El mayor fabricante de sensores lidar, con sede en China
+KDK | Sistema de conducción autónoma para camiones
+JOBY | Taxis aéreos eléctricos
+ACHR | Taxis aéreos eléctricos
+
+## Financial technology | Tecnología financiera | Banca digital e infraestructura de pagos
+> why: Los pagos siguen pasando del efectivo a lo digital, y cientos de millones de personas en mercados emergentes están abriendo su primera cuenta desde un teléfono.
+> money: Cobran una pequeña comisión por cada pago, ganan intereses sobre préstamos y depósitos, o cobran suscripciones de software.
+> metric: El crecimiento de clientes, los ingresos por cliente y las pérdidas por créditos. Para quienes prestan, las pérdidas en préstamos deciden si el crecimiento es real.
+> risk: Prestar parece muy rentable hasta que llega una mala racha económica. La regulación puede cambiar rápidamente los ingresos por comisiones.
+SOFI | Banco en línea con préstamos, inversiones y una plataforma de software bancario
+NU | Banco digital con más de 100 millones de clientes en América Latina
+AFRM | Préstamos de compra ahora y paga después al momento de pagar
+TOST | Software de pagos y gestión para restaurantes
+XYZ | Terminales de pago Square y la aplicación Cash App
+PYPL | Pagos en línea y Venmo
+HOOD | Aplicación para operar acciones, opciones y criptomonedas
+COIN | La mayor plataforma de intercambio de criptomonedas de Estados Unidos
+UPST | Plataforma de aprobación de préstamos con IA para bancos
+MQ | Plataforma de emisión de tarjetas para otras empresas de tecnología financiera
+FOUR | Procesamiento de pagos para restaurantes, hoteles y estadios
+CRCL | Emisor de la moneda estable USDC
+CHYM | Aplicación de banca móvil para el consumidor común
+KLAR | Pagos de compra ahora y paga después y aplicación de compras
+DLO | Procesamiento de pagos en mercados emergentes para comercios globales
+STNE | Pagos y banca para comercios brasileños
+PAYO | Pagos internacionales para pequeñas empresas
+FLYW | Software de pagos para educación, salud y viajes
+RELY | Aplicación para enviar dinero al extranjero
+BILL | Software de pago de facturas para pequeñas empresas
+DAVE | Aplicación bancaria con pequeños adelantos de efectivo
+
+## Agricultural technology | Tecnología agrícola | Automatización y agricultura de precisión
+> why: El campo debe alimentar a más personas con menos trabajadores y menos agua. Los sensores, la guía por satélite y las máquinas autónomas aumentan el rendimiento usando menos semilla y fertilizante.
+> money: Venden maquinaria, y luego suscripciones de software y servicios de datos en cada máquina. Otros venden semillas, agroquímicos y sistemas de riego.
+> metric: La parte de los ingresos que viene del software y la tecnología de precisión. Esa parte es recurrente y más rentable que vender máquinas.
+> risk: El ingreso de los agricultores sigue los precios de las cosechas, así que las ventas de equipos suben y bajan en ciclos de varios años sin importar la tecnología.
+DE | Tractores y cosechadoras con software autónomo y de precisión
+CNH | Maquinaria agrícola y de construcción
+AGCO | Maquinaria agrícola y tecnología de siembra de precisión
+TRMB | Tecnología de posicionamiento y guía para la agricultura y la construcción
+LNN | Sistemas de riego
+CTVA | Semillas y productos para proteger cultivos
+FMC | Químicos para proteger cultivos
+BIOX | Insumos biológicos para cultivos y semillas tolerantes a la sequía
+LOCL | Frutas y verduras cultivadas en invernadero
+TITN | Red de concesionarios de maquinaria agrícola
+VMI | Equipos de riego y estructuras para infraestructura
+NTR | Productor de fertilizantes y distribuidor de insumos agrícolas

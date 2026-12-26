@@ -76,3 +76,13 @@ lines between paragraphs and `## Heading` lines; it appears in the company's stu
 
 SEC EDGAR (company filings, public domain), Yahoo Finance (prices), Google News (headlines,
 linked to the publisher). The curriculum and case studies are original text.
+
+## English and Spanish
+
+The app runs in English or Spanish; the button at the top right switches between them, and the first visit follows the browser's language.
+
+- Interface text lives in `public/app.js` as `L("English", "Español")`.
+- Lesson cards and case studies: `content/lessons.es.txt` and `content/cases.es.txt` hold the same cards in the same order as the English files. `python tools/build_cards.py` stops with an error if they drift apart.
+- Industry and company descriptions: `content/universe.es.txt`, keyed by the English industry name and the ticker. A company without a Spanish line is shown in English.
+- Research notes: `content/research/TICKER.md` (English) and `content/research/TICKER.es.md` (Spanish).
+- SEC filings and news headlines stay in English.

@@ -259,17 +259,17 @@ def score(m):
     # 1. revenue growth
     s["growth"] = None if pre_revenue else lerp(growth, [(-20, 0), (0, 2), (10, 4), (20, 6), (30, 7.5), (50, 9), (80, 10)])
     if pre_revenue:
-        bad.append("Almost no revenue yet: the price rests on expectations, and the score cannot judge it")
+        bad.append(("Almost no revenue yet: the price rests on expectations, and the score cannot judge it", "Casi no tiene ingresos todavía: el precio se apoya en expectativas y la puntuación no puede juzgarlo"))
     elif growth is not None:
         if growth >= 30:
-            good.append(f"Revenue is growing {growth:.0f}% a year")
+            good.append((f"Revenue is growing {growth:.0f}% a year", f"Los ingresos crecen {growth:.0f}% al año"))
         elif growth < 0:
-            bad.append(f"Revenue is shrinking ({growth:.0f}%)")
+            bad.append((f"Revenue is shrinking ({growth:.0f}%)", f"Los ingresos están cayendo ({growth:.0f}%)"))
         if m["g_q"] is not None and m["g_q_prev"] is not None:
             if m["g_q"] - m["g_q_prev"] >= 5:
-                good.append(f"Growth is speeding up ({m['g_q_prev']:.0f}% → {m['g_q']:.0f}%)")
+                good.append((f"Growth is speeding up ({m['g_q_prev']:.0f}% → {m['g_q']:.0f}%)", f"El crecimiento se acelera ({m['g_q_prev']:.0f}% → {m['g_q']:.0f}%)"))
             elif m["g_q_prev"] - m["g_q"] >= 10:
-                bad.append(f"Growth is slowing down ({m['g_q_prev']:.0f}% → {m['g_q']:.0f}%)")
+                bad.append((f"Growth is slowing down ({m['g_q_prev']:.0f}% → {m['g_q']:.0f}%)", f"El crecimiento se frena ({m['g_q_prev']:.0f}% → {m['g_q']:.0f}%)"))
 
     # 2. profitability: margin level and direction
     parts = [(lerp(m["gm"], [(0, 0), (20, 3), (40, 6), (60, 8.5), (80, 10)]), 0.4),
@@ -279,11 +279,11 @@ def score(m):
     s["profit"] = None if pre_revenue or not parts else sum(v * w for v, w in parts) / sum(w for _, w in parts)
     if not pre_revenue:
         if m["opm"] is not None and m["opm"] > 15:
-            good.append(f"Keeps {m['opm']:.0f}% of sales as operating profit")
+            good.append((f"Keeps {m['opm']:.0f}% of sales as operating profit", f"Conserva {m['opm']:.0f}% de las ventas como ganancia operativa"))
         if m["gm"] is not None and m["gm"] < 20:
-            bad.append(f"Thin gross margin ({m['gm']:.0f}%): little is left after the cost of the product")
+            bad.append((f"Thin gross margin ({m['gm']:.0f}%): little is left after the cost of the product", f"Margen bruto bajo ({m['gm']:.0f}%): queda poco después del costo del producto"))
         if m["opm"] is not None and m["opm"] < 0 and m["opm_change"] is not None and m["opm_change"] > 5:
-            good.append("Still losing money, but losses are shrinking relative to sales")
+            good.append(("Still losing money, but losses are shrinking relative to sales", "Todavía pierde dinero, pero las pérdidas se reducen en relación con las ventas"))
 
     # 3. financial health: can it survive and fund its plans?
     fcf, cash, debt = m["fcf_ttm"], m["cash"], m["debt"] or 0
@@ -291,25 +291,25 @@ def score(m):
         s["health"] = None
     elif fcf >= 0:
         s["health"] = 10 if cash >= debt else 8.5 if debt - cash < 3 * fcf else 6.5
-        good.append("Generates cash: it funds itself without outside money")
+        good.append(("Generates cash: it funds itself without outside money", "Genera efectivo: se financia sola, sin dinero externo"))
         if debt - cash > 5 * max(fcf, 1):
-            bad.append("Debt is large compared with the cash it generates")
+            bad.append(("Debt is large compared with the cash it generates", "La deuda es grande comparada con el efectivo que genera"))
     else:
         s["health"] = lerp(m["runway"], [(0, 0), (6, 1), (12, 3), (24, 6), (48, 9), (72, 10)])
         if m["runway"] < 12:
-            bad.append(f"Cash covers only about {m['runway']:.0f} months at the current burn rate")
+            bad.append((f"Cash covers only about {m['runway']:.0f} months at the current burn rate", f"El efectivo alcanza solo para unos {m['runway']:.0f} meses al ritmo de gasto actual"))
         elif m["runway"] < 24:
-            bad.append(f"About {m['runway']:.0f} months of cash left: it will probably need to raise money")
+            bad.append((f"About {m['runway']:.0f} months of cash left: it will probably need to raise money", f"Le quedan unos {m['runway']:.0f} meses de efectivo: probablemente tendrá que conseguir más dinero"))
         else:
-            good.append(f"Burning cash, but has about {min(m['runway'] / 12, 10):.0f} years of it")
+            good.append((f"Burning cash, but has about {min(m['runway'] / 12, 10):.0f} years of it", f"Gasta más efectivo del que genera, pero tiene para unos {min(m['runway'] / 12, 10):.0f} años"))
 
     # 4. dilution
     s["dilution"] = lerp(m["dilution"], [(-3, 10), (0, 9), (2, 7.5), (5, 6), (10, 4), (20, 1.5), (35, 0)])
     if m["dilution"] is not None:
         if m["dilution"] >= 10:
-            bad.append(f"Share count rose {m['dilution']:.0f}% in a year: each share owns a smaller piece")
+            bad.append((f"Share count rose {m['dilution']:.0f}% in a year: each share owns a smaller piece", f"El número de acciones subió {m['dilution']:.0f}% en un año: cada acción representa una parte más pequeña"))
         elif m["dilution"] <= -1:
-            good.append(f"Share count fell {-m['dilution']:.0f}% in a year (buybacks)")
+            good.append((f"Share count fell {-m['dilution']:.0f}% in a year (buybacks)", f"El número de acciones bajó {-m['dilution']:.0f}% en un año (recompras)"))
 
     # 5. valuation: price compared with sales and growth
     ps = m.get("ps")
@@ -321,7 +321,7 @@ def score(m):
     else:
         s["value"] = lerp(ps, [(1, 6), (3, 4), (8, 2), (20, 0)])
     if ps is not None and ps > 30 and not pre_revenue:
-        bad.append(f"Priced at {ps:.0f} times its yearly sales: years of growth are already in the price")
+        bad.append((f"Priced at {ps:.0f} times its yearly sales: years of growth are already in the price", f"Cotiza a {ps:.0f} veces sus ventas anuales: el precio ya incluye años de crecimiento"))
 
     weights = {"growth": 30, "profit": 20, "health": 20, "dilution": 10, "value": 20}
     have = {k: v for k, v in s.items() if v is not None}
@@ -330,7 +330,8 @@ def score(m):
         total = min(total, 40)
     elif rev < 25e6 and total is not None:
         total = min(total, 55)
-        bad.append("Sales are still very small, so growth percentages say little")
+        bad.append(("Sales are still very small, so growth percentages say little", "Las ventas todavía son muy pequeñas, así que los porcentajes de crecimiento dicen poco"))
     return {"total": None if total is None else round(total),
             "parts": {k: None if v is None else round(v, 1) for k, v in s.items()},
-            "good": good, "bad": bad}
+            "good": [en for en, _ in good], "bad": [en for en, _ in bad],
+            "good_es": [es for _, es in good], "bad_es": [es for _, es in bad]}

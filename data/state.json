@@ -113,14 +113,6 @@
    "hits": 9
   },
   {
-   "t": "DGXX",
-   "name": "Digi Power X",
-   "cik": 1854368,
-   "ind": "ai-infrastructure",
-   "phrase": "AI data center",
-   "hits": 8
-  },
-  {
    "t": "BIAI",
    "name": "Bitari",
    "cik": 2091680,
@@ -132,14 +124,6 @@
    "t": "FISN",
    "name": "Deep Fission Inc",
    "cik": 1918102,
-   "ind": "nuclear-energy",
-   "phrase": "small modular reactor",
-   "hits": 8
-  },
-  {
-   "t": "EU",
-   "name": "enCore Energy",
-   "cik": 1500881,
    "ind": "nuclear-energy",
    "phrase": "small modular reactor",
    "hits": 8
@@ -158,14 +142,6 @@
    "cik": 2088256,
    "ind": "quantum-computing",
    "phrase": "quantum computing",
-   "hits": 8
-  },
-  {
-   "t": "BCHT",
-   "name": "Birchtech",
-   "cik": 728385,
-   "ind": "water-technology",
-   "phrase": "water treatment",
    "hits": 8
   },
   {
@@ -233,17 +209,17 @@
    "hits": 7
   },
   {
-   "t": "GRDX",
-   "name": "GridAI Technologies",
-   "cik": 1604191,
+   "t": "DGXX",
+   "name": "Digi Power X",
+   "cik": 1854368,
    "ind": "ai-infrastructure",
    "phrase": "AI data center",
    "hits": 6
   },
   {
-   "t": "AIB",
-   "name": "BlockchAIn Digital Infrastructure",
-   "cik": 2070542,
+   "t": "GRDX",
+   "name": "GridAI Technologies",
+   "cik": 1604191,
    "ind": "ai-infrastructure",
    "phrase": "AI data center",
    "hits": 6
@@ -286,14 +262,6 @@
    "cik": 895419,
    "ind": "semiconductors",
    "phrase": "silicon carbide",
-   "hits": 6
-  },
-  {
-   "t": "MNTS",
-   "name": "Momentus",
-   "cik": 1781162,
-   "ind": "space-technology",
-   "phrase": "low Earth orbit",
    "hits": 6
   },
   {
@@ -361,14 +329,6 @@
    "hits": 6
   },
   {
-   "t": "VNRX",
-   "name": "Volitionrx Ltd",
-   "cik": 93314,
-   "ind": "healthcare-technology",
-   "phrase": "liquid biopsy",
-   "hits": 6
-  },
-  {
    "t": "PSNL",
    "name": "Personalis",
    "cik": 1527753,
@@ -401,11 +361,11 @@
    "hits": 6
   },
   {
-   "t": "ZPTA",
-   "name": "Zapata Quantum",
-   "cik": 1843714,
-   "ind": "quantum-computing",
-   "phrase": "quantum computing",
+   "t": "BCHT",
+   "name": "Birchtech",
+   "cik": 728385,
+   "ind": "water-technology",
+   "phrase": "water treatment",
    "hits": 6
   },
   {
@@ -553,11 +513,11 @@
    "hits": 5
   },
   {
-   "t": "INIS",
-   "name": "Radnostix Inc",
-   "cik": 1038277,
+   "t": "EU",
+   "name": "enCore Energy",
+   "cik": 1500881,
    "ind": "nuclear-energy",
-   "phrase": "HALEU",
+   "phrase": "small modular reactor",
    "hits": 5
   },
   {
@@ -577,17 +537,25 @@
    "hits": 5
   },
   {
-   "t": "IMNN",
-   "name": "Imunon",
-   "cik": 749647,
-   "ind": "healthcare-technology",
-   "phrase": "minimal residual disease",
+   "t": "ZPTA",
+   "name": "Zapata Quantum",
+   "cik": 1843714,
+   "ind": "quantum-computing",
+   "phrase": "quantum computing",
    "hits": 5
   },
   {
    "t": "ARQ",
    "name": "Arq",
    "cik": 1515156,
+   "ind": "water-technology",
+   "phrase": "water treatment",
+   "hits": 5
+  },
+  {
+   "t": "WTTR",
+   "name": "Select Water Solutions",
+   "cik": 1693256,
    "ind": "water-technology",
    "phrase": "water treatment",
    "hits": 5
@@ -665,9 +633,25 @@
    "hits": 4
   },
   {
+   "t": "SPCX",
+   "name": "Space Exploration Technologies Corp",
+   "cik": 1181412,
+   "ind": "ai-infrastructure",
+   "phrase": "AI data center",
+   "hits": 4
+  },
+  {
    "t": "XLAB",
    "name": "Exascale Labs",
    "cik": 2109869,
+   "ind": "ai-infrastructure",
+   "phrase": "GPU cloud",
+   "hits": 4
+  },
+  {
+   "t": "AIB",
+   "name": "BlockchAIn Digital Infrastructure",
+   "cik": 2070542,
    "ind": "ai-infrastructure",
    "phrase": "GPU cloud",
    "hits": 4
@@ -745,6 +729,14 @@
    "hits": 4
   },
   {
+   "t": "MNTS",
+   "name": "Momentus",
+   "cik": 1781162,
+   "ind": "space-technology",
+   "phrase": "low Earth orbit",
+   "hits": 4
+  },
+  {
    "t": "YSS",
    "name": "York Space Systems",
    "cik": 2086587,
@@ -777,19 +769,19 @@
    "hits": 4
   },
   {
+   "t": "INIS",
+   "name": "Radnostix Inc",
+   "cik": 1038277,
+   "ind": "nuclear-energy",
+   "phrase": "HALEU",
+   "hits": 4
+  },
+  {
    "t": "ZEO",
    "name": "Zeo Energy",
    "cik": 1865506,
    "ind": "energy-storage",
    "phrase": "long-duration energy storage",
-   "hits": 4
-  },
-  {
-   "t": "NIVF",
-   "name": "NewGenIvf Group",
-   "cik": 1981662,
-   "ind": "biotechnology",
-   "phrase": "CRISPR",
    "hits": 4
   },
   {
@@ -801,17 +793,17 @@
    "hits": 4
   },
   {
-   "t": "ISPC",
-   "name": "iSpecimen",
-   "cik": 1558569,
+   "t": "VNRX",
+   "name": "Volitionrx Ltd",
+   "cik": 93314,
    "ind": "healthcare-technology",
    "phrase": "liquid biopsy",
    "hits": 4
   },
   {
-   "t": "AIDX",
-   "name": "20/20 Biolabs",
-   "cik": 1139685,
+   "t": "ISPC",
+   "name": "iSpecimen",
+   "cik": 1558569,
    "ind": "healthcare-technology",
    "phrase": "liquid biopsy",
    "hits": 4
@@ -822,14 +814,6 @@
    "cik": 2079272,
    "ind": "healthcare-technology",
    "phrase": "liquid biopsy",
-   "hits": 4
-  },
-  {
-   "t": "CODX",
-   "name": "Co-Diagnostics",
-   "cik": 1692415,
-   "ind": "healthcare-technology",
-   "phrase": "molecular diagnostics",
    "hits": 4
   },
   {
@@ -849,19 +833,11 @@
    "hits": 4
   },
   {
-   "t": "ROC",
-   "name": "Rank One Computing",
-   "cik": 2077709,
-   "ind": "cybersecurity",
-   "phrase": "identity security",
-   "hits": 4
-  },
-  {
-   "t": "KOD",
-   "name": "Kodiak Sciences",
-   "cik": 1468748,
-   "ind": "cybersecurity",
-   "phrase": "identity security",
+   "t": "IMNN",
+   "name": "Imunon",
+   "cik": 749647,
+   "ind": "healthcare-technology",
+   "phrase": "minimal residual disease",
    "hits": 4
   },
   {
@@ -873,14 +849,6 @@
    "hits": 4
   },
   {
-   "t": "FCCN",
-   "name": "Spectral Capital",
-   "cik": 1131903,
-   "ind": "quantum-computing",
-   "phrase": "quantum computing",
-   "hits": 4
-  },
-  {
    "t": "PSQL",
    "name": "Pasqal Holding",
    "cik": 2119292,
@@ -889,35 +857,11 @@
    "hits": 4
   },
   {
-   "t": "CDZI",
-   "name": "Cadiz Inc",
-   "cik": 727273,
-   "ind": "water-technology",
-   "phrase": "water treatment",
-   "hits": 4
-  },
-  {
-   "t": "WTTR",
-   "name": "Select Water Solutions",
-   "cik": 1693256,
-   "ind": "water-technology",
-   "phrase": "water treatment",
-   "hits": 4
-  },
-  {
    "t": "AWR",
    "name": "American States Water Co",
    "cik": 1056903,
    "ind": "water-technology",
    "phrase": "water treatment",
-   "hits": 4
-  },
-  {
-   "t": "QIND",
-   "name": "Quality Industrial",
-   "cik": 1393781,
-   "ind": "water-technology",
-   "phrase": "desalination",
    "hits": 4
   },
   {
@@ -945,14 +889,6 @@
    "hits": 4
   },
   {
-   "t": "AIRO",
-   "name": "AIRO Group",
-   "cik": 1927958,
-   "ind": "autonomous-transportation",
-   "phrase": "eVTOL",
-   "hits": 4
-  },
-  {
    "t": "TKNZ",
    "name": "T Rowe Price Active Crypto ETF",
    "cik": 2089855,
@@ -972,6 +908,14 @@
    "t": "TRSO",
    "name": "Transuiteorg Inc",
    "cik": 1758699,
+   "ind": "financial-technology",
+   "phrase": "payment infrastructure",
+   "hits": 4
+  },
+  {
+   "t": "BCRD",
+   "name": "BlueOne Technologies",
+   "cik": 1496690,
    "ind": "financial-technology",
    "phrase": "payment infrastructure",
    "hits": 4
@@ -1129,6 +1073,14 @@
    "hits": 3
   },
   {
+   "t": "JBL",
+   "name": "Jabil Inc",
+   "cik": 898293,
+   "ind": "ai-infrastructure",
+   "phrase": "liquid cooling",
+   "hits": 3
+  },
+  {
    "t": "ALP",
    "name": "Alpha Compute",
    "cik": 1095435,
@@ -1198,6 +1150,54 @@
    "cik": 1590714,
    "ind": "semiconductors",
    "phrase": "advanced packaging",
+   "hits": 3
+  },
+  {
+   "t": "CVV",
+   "name": "Cvd Equipment Corp",
+   "cik": 766792,
+   "ind": "semiconductors",
+   "phrase": "silicon carbide",
+   "hits": 3
+  },
+  {
+   "t": "AEHR",
+   "name": "Aehr Test Systems",
+   "cik": 1040470,
+   "ind": "semiconductors",
+   "phrase": "silicon carbide",
+   "hits": 3
+  },
+  {
+   "t": "LFUS",
+   "name": "Littelfuse Inc",
+   "cik": 889331,
+   "ind": "semiconductors",
+   "phrase": "silicon carbide",
+   "hits": 3
+  },
+  {
+   "t": "GCTS",
+   "name": "GCT Semiconductor Holding",
+   "cik": 1851961,
+   "ind": "semiconductors",
+   "phrase": "fabless semiconductor",
+   "hits": 3
+  },
+  {
+   "t": "ATOM",
+   "name": "Atomera",
+   "cik": 1420520,
+   "ind": "semiconductors",
+   "phrase": "fabless semiconductor",
+   "hits": 3
+  },
+  {
+   "t": "TRT",
+   "name": "Trio-Tech International",
+   "cik": 732026,
+   "ind": "semiconductors",
+   "phrase": "fabless semiconductor",
    "hits": 3
   }
  ],

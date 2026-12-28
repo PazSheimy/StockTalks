@@ -193,14 +193,6 @@
    "hits": 7
   },
   {
-   "t": "XNDU",
-   "name": "Xanadu Quantum Technologies",
-   "cik": 2097163,
-   "ind": "quantum-computing",
-   "phrase": "quantum computing",
-   "hits": 7
-  },
-  {
    "t": "IQMX",
    "name": "IQM Quantum Computers Oyj",
    "cik": 2113060,
@@ -262,14 +254,6 @@
    "cik": 895419,
    "ind": "semiconductors",
    "phrase": "silicon carbide",
-   "hits": 6
-  },
-  {
-   "t": "SIDU",
-   "name": "Sidus Space",
-   "cik": 1879726,
-   "ind": "space-technology",
-   "phrase": "low Earth orbit",
    "hits": 6
   },
   {
@@ -358,6 +342,14 @@
    "cik": 1876431,
    "ind": "healthcare-technology",
    "phrase": "precision oncology",
+   "hits": 6
+  },
+  {
+   "t": "XNDU",
+   "name": "Xanadu Quantum Technologies",
+   "cik": 2097163,
+   "ind": "quantum-computing",
+   "phrase": "quantum computing",
    "hits": 6
   },
   {
@@ -473,6 +465,14 @@
    "hits": 5
   },
   {
+   "t": "QCOM",
+   "name": "Qualcomm Inc/De",
+   "cik": 804328,
+   "ind": "semiconductors",
+   "phrase": "custom silicon",
+   "hits": 5
+  },
+  {
    "t": "CBRS",
    "name": "Cerebras Systems",
    "cik": 2021728,
@@ -484,6 +484,14 @@
    "t": "DIOD",
    "name": "Diodes Inc /Del/",
    "cik": 29002,
+   "ind": "semiconductors",
+   "phrase": "advanced packaging",
+   "hits": 5
+  },
+  {
+   "t": "PALX",
+   "name": "Palomino Laboratories",
+   "cik": 1938569,
    "ind": "semiconductors",
    "phrase": "advanced packaging",
    "hits": 5
@@ -665,14 +673,6 @@
    "hits": 4
   },
   {
-   "t": "QCOM",
-   "name": "Qualcomm Inc/De",
-   "cik": 804328,
-   "ind": "semiconductors",
-   "phrase": "custom silicon",
-   "hits": 4
-  },
-  {
    "t": "SHMD",
    "name": "SCHMID Group",
    "cik": 1987240,
@@ -686,14 +686,6 @@
    "cik": 810136,
    "ind": "semiconductors",
    "phrase": "advanced packaging",
-   "hits": 4
-  },
-  {
-   "t": "PALX",
-   "name": "Palomino Laboratories",
-   "cik": 1938569,
-   "ind": "semiconductors",
-   "phrase": "fabless semiconductor",
    "hits": 4
   },
   {
@@ -737,17 +729,17 @@
    "hits": 4
   },
   {
-   "t": "YSS",
-   "name": "York Space Systems",
-   "cik": 2086587,
+   "t": "SIDU",
+   "name": "Sidus Space",
+   "cik": 1879726,
    "ind": "space-technology",
    "phrase": "low Earth orbit",
    "hits": 4
   },
   {
-   "t": "SGBAF",
-   "name": "Ses",
-   "cik": 1347408,
+   "t": "YSS",
+   "name": "York Space Systems",
+   "cik": 2086587,
    "ind": "space-technology",
    "phrase": "low Earth orbit",
    "hits": 4
@@ -777,14 +769,6 @@
    "hits": 4
   },
   {
-   "t": "ZEO",
-   "name": "Zeo Energy",
-   "cik": 1865506,
-   "ind": "energy-storage",
-   "phrase": "long-duration energy storage",
-   "hits": 4
-  },
-  {
    "t": "RNA",
    "name": "Atrium Therapeutics",
    "cik": 2093101,
@@ -796,22 +780,6 @@
    "t": "VNRX",
    "name": "Volitionrx Ltd",
    "cik": 93314,
-   "ind": "healthcare-technology",
-   "phrase": "liquid biopsy",
-   "hits": 4
-  },
-  {
-   "t": "ISPC",
-   "name": "iSpecimen",
-   "cik": 1558569,
-   "ind": "healthcare-technology",
-   "phrase": "liquid biopsy",
-   "hits": 4
-  },
-  {
-   "t": "LABT",
-   "name": "Lakewood-Amedex Biotherapeutics",
-   "cik": 2079272,
    "ind": "healthcare-technology",
    "phrase": "liquid biopsy",
    "hits": 4
@@ -1121,14 +1089,6 @@
    "hits": 3
   },
   {
-   "t": "ASX",
-   "name": "ASE Technology Holding",
-   "cik": 1122411,
-   "ind": "semiconductors",
-   "phrase": "advanced packaging",
-   "hits": 3
-  },
-  {
    "t": "ACMR",
    "name": "ACM Research",
    "cik": 1680062,
@@ -1199,6 +1159,46 @@
    "ind": "semiconductors",
    "phrase": "fabless semiconductor",
    "hits": 3
+  },
+  {
+   "t": "PDFS",
+   "name": "Pdf Solutions Inc",
+   "cik": 1120914,
+   "ind": "semiconductors",
+   "phrase": "fabless semiconductor",
+   "hits": 3
+  },
+  {
+   "t": "SLAB",
+   "name": "Silicon Laboratories Inc",
+   "cik": 1038074,
+   "ind": "semiconductors",
+   "phrase": "fabless semiconductor",
+   "hits": 3
+  },
+  {
+   "t": "SVCO",
+   "name": "Silvaco Group",
+   "cik": 1943289,
+   "ind": "semiconductors",
+   "phrase": "fabless semiconductor",
+   "hits": 3
+  },
+  {
+   "t": "ENT",
+   "name": "Entrata Inc",
+   "cik": 2028464,
+   "ind": "semiconductors",
+   "phrase": "fabless semiconductor",
+   "hits": 3
+  },
+  {
+   "t": "AMBA",
+   "name": "Ambarella Inc",
+   "cik": 1280263,
+   "ind": "robotics",
+   "phrase": "autonomous mobile robots",
+   "hits": 3
   }
  ],
  "weeks": {
@@ -1220,6 +1220,25 @@
     "MSEX"
    ],
    "n": 0
+  },
+  "2026-W53": {
+   "discover": [
+    "FISN",
+    "CAI",
+    "QUIK",
+    "UPST",
+    "HSAI"
+   ],
+   "focus": [
+    "MTSI",
+    "DLO"
+   ],
+   "extra": [
+    "FISN",
+    "CAI",
+    "QUIK"
+   ],
+   "n": 1
   }
  },
  "kept": {
@@ -1243,6 +1262,27 @@
    "cik": 66004,
    "name": "Middlesex Water Co",
    "week": "2026-W52"
+  },
+  "FISN": {
+   "ind": "nuclear-energy",
+   "phrase": "small modular reactor",
+   "cik": 1918102,
+   "name": "Deep Fission Inc",
+   "week": "2026-W53"
+  },
+  "CAI": {
+   "ind": "healthcare-technology",
+   "phrase": "molecular diagnostics",
+   "cik": 2019410,
+   "name": "Caris Life Sciences",
+   "week": "2026-W53"
+  },
+  "QUIK": {
+   "ind": "semiconductors",
+   "phrase": "custom silicon",
+   "cik": 882508,
+   "name": "Quicklogic",
+   "week": "2026-W53"
   }
  }
 }

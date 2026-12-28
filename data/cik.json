@@ -934,5 +934,61 @@
  "MSEX": {
   "cik": 66004,
   "name": "Middlesex Water Co"
+ },
+ "QMLS": {
+  "cik": 2084026,
+  "name": "QumulusAI"
+ },
+ "BIAI": {
+  "cik": 2091680,
+  "name": "Bitari"
+ },
+ "FISN": {
+  "cik": 1918102,
+  "name": "Deep Fission Inc"
+ },
+ "SCTX": {
+  "cik": 1853921,
+  "name": "Scribe Therapeutics"
+ },
+ "HQ": {
+  "cik": 2088256,
+  "name": "Horizon Quantum"
+ },
+ "BKKT": {
+  "cik": 1820302,
+  "name": "Bakkt"
+ },
+ "HIVE": {
+  "cik": 1720424,
+  "name": "HIVE Digital Technologies"
+ },
+ "XE": {
+  "cik": 2088896,
+  "name": "X-Energy"
+ },
+ "ALMR": {
+  "cik": 2104204,
+  "name": "Alamar Biosciences"
+ },
+ "CAI": {
+  "cik": 2019410,
+  "name": "Caris Life Sciences"
+ },
+ "IQMX": {
+  "cik": 2113060,
+  "name": "IQM Quantum Computers Oyj"
+ },
+ "DGXX": {
+  "cik": 1854368,
+  "name": "Digi Power X"
+ },
+ "GRDX": {
+  "cik": 1604191,
+  "name": "GridAI Technologies"
+ },
+ "QUIK": {
+  "cik": 882508,
+  "name": "Quicklogic"
  }
 }

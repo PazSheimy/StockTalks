@@ -121,14 +121,6 @@
    "hits": 8
   },
   {
-   "t": "FISN",
-   "name": "Deep Fission Inc",
-   "cik": 1918102,
-   "ind": "nuclear-energy",
-   "phrase": "small modular reactor",
-   "hits": 8
-  },
-  {
    "t": "SCTX",
    "name": "Scribe Therapeutics",
    "cik": 1853921,
@@ -185,14 +177,6 @@
    "hits": 7
   },
   {
-   "t": "CAI",
-   "name": "Caris Life Sciences",
-   "cik": 2019410,
-   "ind": "healthcare-technology",
-   "phrase": "molecular diagnostics",
-   "hits": 7
-  },
-  {
    "t": "IQMX",
    "name": "IQM Quantum Computers Oyj",
    "cik": 2113060,
@@ -214,14 +198,6 @@
    "cik": 1604191,
    "ind": "ai-infrastructure",
    "phrase": "AI data center",
-   "hits": 6
-  },
-  {
-   "t": "QUIK",
-   "name": "Quicklogic",
-   "cik": 882508,
-   "ind": "semiconductors",
-   "phrase": "custom silicon",
    "hits": 6
   },
   {
@@ -1198,6 +1174,30 @@
    "cik": 1280263,
    "ind": "robotics",
    "phrase": "autonomous mobile robots",
+   "hits": 3
+  },
+  {
+   "t": "MATW",
+   "name": "Matthews International Corp",
+   "cik": 63296,
+   "ind": "robotics",
+   "phrase": "warehouse automation",
+   "hits": 3
+  },
+  {
+   "t": "JBTM",
+   "name": "Jbt Marel",
+   "cik": 1433660,
+   "ind": "robotics",
+   "phrase": "warehouse automation",
+   "hits": 3
+  },
+  {
+   "t": "AENT",
+   "name": "Alliance Entertainment Holding Corp",
+   "cik": 1823584,
+   "ind": "robotics",
+   "phrase": "warehouse automation",
    "hits": 3
   }
  ],

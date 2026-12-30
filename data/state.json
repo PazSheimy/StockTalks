@@ -9,6 +9,14 @@
    "hits": 23
   },
   {
+   "t": "NIMU",
+   "name": "Non Invasive Monitoring Systems Inc /Fl/",
+   "cik": 720762,
+   "ind": "space-technology",
+   "phrase": "low Earth orbit",
+   "hits": 18
+  },
+  {
    "t": "NCLA",
    "name": "Nuclea Energy",
    "cik": 2101996,
@@ -25,6 +33,14 @@
    "hits": 15
   },
   {
+   "t": "IMDX",
+   "name": "Insight Molecular Diagnostics",
+   "cik": 1642380,
+   "ind": "healthcare-technology",
+   "phrase": "molecular diagnostics",
+   "hits": 13
+  },
+  {
    "t": "SEQC",
    "name": "SeeQC",
    "cik": 1779977,
@@ -38,6 +54,14 @@
    "cik": 2074973,
    "ind": "robotics",
    "phrase": "humanoid robot",
+   "hits": 12
+  },
+  {
+   "t": "FJET",
+   "name": "Starfighters Space",
+   "cik": 1947016,
+   "ind": "space-technology",
+   "phrase": "low Earth orbit",
    "hits": 12
   },
   {
@@ -57,6 +81,14 @@
    "hits": 11
   },
   {
+   "t": "HAWK",
+   "name": "HawkEye 360",
+   "cik": 1750704,
+   "ind": "space-technology",
+   "phrase": "satellite constellation",
+   "hits": 10
+  },
+  {
    "t": "BLGO",
    "name": "Biolargo Inc",
    "cik": 880242,
@@ -65,19 +97,19 @@
    "hits": 10
   },
   {
-   "t": "NIMU",
-   "name": "Non Invasive Monitoring Systems Inc /Fl/",
-   "cik": 720762,
-   "ind": "space-technology",
-   "phrase": "low Earth orbit",
-   "hits": 9
-  },
-  {
    "t": "LIS",
    "name": "LIS Technologies",
    "cik": 1973276,
    "ind": "nuclear-energy",
    "phrase": "microreactor",
+   "hits": 9
+  },
+  {
+   "t": "BGLC",
+   "name": "BioNexus Gene Lab",
+   "cik": 1737523,
+   "ind": "healthcare-technology",
+   "phrase": "liquid biopsy",
    "hits": 9
   },
   {
@@ -94,14 +126,6 @@
    "cik": 1853921,
    "ind": "biotechnology",
    "phrase": "base editing",
-   "hits": 8
-  },
-  {
-   "t": "BGLC",
-   "name": "BioNexus Gene Lab",
-   "cik": 1737523,
-   "ind": "healthcare-technology",
-   "phrase": "liquid biopsy",
    "hits": 8
   },
   {
@@ -129,14 +153,6 @@
    "hits": 7
   },
   {
-   "t": "XE",
-   "name": "X-Energy",
-   "cik": 2088896,
-   "ind": "semiconductors",
-   "phrase": "silicon carbide",
-   "hits": 7
-  },
-  {
    "t": "NUCL",
    "name": "Eagle Nuclear Energy",
    "cik": 2089283,
@@ -150,6 +166,14 @@
    "cik": 2104204,
    "ind": "healthcare-technology",
    "phrase": "liquid biopsy",
+   "hits": 7
+  },
+  {
+   "t": "PRE",
+   "name": "Prenetics Global",
+   "cik": 1876431,
+   "ind": "healthcare-technology",
+   "phrase": "precision oncology",
    "hits": 7
   },
   {
@@ -209,6 +233,22 @@
    "hits": 6
   },
   {
+   "t": "XE",
+   "name": "X-Energy",
+   "cik": 2088896,
+   "ind": "semiconductors",
+   "phrase": "silicon carbide",
+   "hits": 6
+  },
+  {
+   "t": "SATL",
+   "name": "Satellogic",
+   "cik": 1874315,
+   "ind": "space-technology",
+   "phrase": "satellite constellation",
+   "hits": 6
+  },
+  {
    "t": "LSTM",
    "name": "Libertystream Infrastructure Partners Inc",
    "cik": 2107904,
@@ -249,6 +289,14 @@
    "hits": 6
   },
   {
+   "t": "BLLN",
+   "name": "BillionToOne",
+   "cik": 2070849,
+   "ind": "healthcare-technology",
+   "phrase": "liquid biopsy",
+   "hits": 6
+  },
+  {
    "t": "PSNL",
    "name": "Personalis",
    "cik": 1527753,
@@ -257,11 +305,19 @@
    "hits": 6
   },
   {
-   "t": "PRE",
-   "name": "Prenetics Global",
-   "cik": 1876431,
+   "t": "RNAZ",
+   "name": "Transcode Therapeutics",
+   "cik": 1829635,
    "ind": "healthcare-technology",
-   "phrase": "precision oncology",
+   "phrase": "molecular diagnostics",
+   "hits": 6
+  },
+  {
+   "t": "RLAY",
+   "name": "Relay Therapeutics",
+   "cik": 1812364,
+   "ind": "healthcare-technology",
+   "phrase": "molecular diagnostics",
    "hits": 6
   },
   {
@@ -273,11 +329,35 @@
    "hits": 6
   },
   {
+   "t": "BCHT",
+   "name": "Birchtech",
+   "cik": 728385,
+   "ind": "water-technology",
+   "phrase": "water treatment",
+   "hits": 6
+  },
+  {
+   "t": "ARTNA",
+   "name": "Artesian Resources Corp",
+   "cik": 863110,
+   "ind": "water-technology",
+   "phrase": "water treatment",
+   "hits": 6
+  },
+  {
    "t": "EROK",
    "name": "EagleRock Land LLC",
    "cik": 2104882,
    "ind": "water-technology",
    "phrase": "water treatment",
+   "hits": 6
+  },
+  {
+   "t": "DD",
+   "name": "DuPont de Nemours",
+   "cik": 1666700,
+   "ind": "water-technology",
+   "phrase": "desalination",
    "hits": 6
   },
   {
@@ -417,14 +497,6 @@
    "hits": 5
   },
   {
-   "t": "HAWK",
-   "name": "HawkEye 360",
-   "cik": 1750704,
-   "ind": "space-technology",
-   "phrase": "satellite constellation",
-   "hits": 5
-  },
-  {
    "t": "EU",
    "name": "enCore Energy",
    "cik": 1500881,
@@ -433,11 +505,19 @@
    "hits": 5
   },
   {
-   "t": "RNAZ",
-   "name": "Transcode Therapeutics",
-   "cik": 1829635,
+   "t": "TECH",
+   "name": "Bio-Techne",
+   "cik": 842023,
    "ind": "healthcare-technology",
-   "phrase": "minimal residual disease",
+   "phrase": "liquid biopsy",
+   "hits": 5
+  },
+  {
+   "t": "IDXG",
+   "name": "Interpace Biosciences Inc",
+   "cik": 1054102,
+   "ind": "healthcare-technology",
+   "phrase": "molecular diagnostics",
    "hits": 5
   },
   {
@@ -449,9 +529,25 @@
    "hits": 5
   },
   {
+   "t": "ARQ",
+   "name": "Arq",
+   "cik": 1515156,
+   "ind": "water-technology",
+   "phrase": "water treatment",
+   "hits": 5
+  },
+  {
    "t": "WTTR",
    "name": "Select Water Solutions",
    "cik": 1693256,
+   "ind": "water-technology",
+   "phrase": "water treatment",
+   "hits": 5
+  },
+  {
+   "t": "CWT",
+   "name": "California Water Service Group",
+   "cik": 1035201,
    "ind": "water-technology",
    "phrase": "water treatment",
    "hits": 5
@@ -478,22 +574,6 @@
    "cik": 1892704,
    "ind": "agricultural-technology",
    "phrase": "precision agriculture",
-   "hits": 5
-  },
-  {
-   "t": "SATT",
-   "name": "Sativus Tech Corp",
-   "cik": 1661600,
-   "ind": "agricultural-technology",
-   "phrase": "vertical farming",
-   "hits": 5
-  },
-  {
-   "t": "UGRO",
-   "name": "urban-gro",
-   "cik": 1706524,
-   "ind": "agricultural-technology",
-   "phrase": "vertical farming",
    "hits": 5
   },
   {
@@ -601,9 +681,25 @@
    "hits": 4
   },
   {
-   "t": "FJET",
-   "name": "Starfighters Space",
-   "cik": 1947016,
+   "t": "MNTS",
+   "name": "Momentus",
+   "cik": 1781162,
+   "ind": "space-technology",
+   "phrase": "low Earth orbit",
+   "hits": 4
+  },
+  {
+   "t": "SIDU",
+   "name": "Sidus Space",
+   "cik": 1879726,
+   "ind": "space-technology",
+   "phrase": "low Earth orbit",
+   "hits": 4
+  },
+  {
+   "t": "YSS",
+   "name": "York Space Systems",
+   "cik": 2086587,
    "ind": "space-technology",
    "phrase": "low Earth orbit",
    "hits": 4
@@ -638,6 +734,14 @@
    "cik": 2093101,
    "ind": "biotechnology",
    "phrase": "CRISPR",
+   "hits": 4
+  },
+  {
+   "t": "VNRX",
+   "name": "Volitionrx Ltd",
+   "cik": 93314,
+   "ind": "healthcare-technology",
+   "phrase": "liquid biopsy",
    "hits": 4
   },
   {
@@ -678,6 +782,22 @@
    "cik": 2119292,
    "ind": "quantum-computing",
    "phrase": "quantum computing",
+   "hits": 4
+  },
+  {
+   "t": "AWR",
+   "name": "American States Water Co",
+   "cik": 1056903,
+   "ind": "water-technology",
+   "phrase": "water treatment",
+   "hits": 4
+  },
+  {
+   "t": "PESI",
+   "name": "Perma Fix Environmental Services Inc",
+   "cik": 891532,
+   "ind": "water-technology",
+   "phrase": "PFAS",
    "hits": 4
   },
   {
@@ -1057,17 +1177,17 @@
    "hits": 3
   },
   {
-   "t": "MNTS",
-   "name": "Momentus",
-   "cik": 1781162,
+   "t": "AADX",
+   "name": "Applied Aerospace & Defense",
+   "cik": 2118195,
    "ind": "space-technology",
    "phrase": "low Earth orbit",
    "hits": 3
   },
   {
-   "t": "AADX",
-   "name": "Applied Aerospace & Defense",
-   "cik": 2118195,
+   "t": "NSTR",
+   "name": "NorthStar Earth & Space Enterprises",
+   "cik": 2080023,
    "ind": "space-technology",
    "phrase": "low Earth orbit",
    "hits": 3
@@ -1078,126 +1198,6 @@
    "cik": 1007587,
    "ind": "space-technology",
    "phrase": "low Earth orbit",
-   "hits": 3
-  },
-  {
-   "t": "GOGO",
-   "name": "Gogo",
-   "cik": 1537054,
-   "ind": "space-technology",
-   "phrase": "low Earth orbit",
-   "hits": 3
-  },
-  {
-   "t": "SATL",
-   "name": "Satellogic",
-   "cik": 1874315,
-   "ind": "space-technology",
-   "phrase": "satellite constellation",
-   "hits": 3
-  },
-  {
-   "t": "TVC",
-   "name": "Tennessee Valley Authority",
-   "cik": 1376986,
-   "ind": "nuclear-energy",
-   "phrase": "small modular reactor",
-   "hits": 3
-  },
-  {
-   "t": "MIR",
-   "name": "Mirion Technologies",
-   "cik": 1809987,
-   "ind": "nuclear-energy",
-   "phrase": "small modular reactor",
-   "hits": 3
-  },
-  {
-   "t": "NKLR",
-   "name": "Terra Innovatum Global",
-   "cik": 2067627,
-   "ind": "nuclear-energy",
-   "phrase": "small modular reactor",
-   "hits": 3
-  },
-  {
-   "t": "HDRN",
-   "name": "Hadron Energy",
-   "cik": 2023730,
-   "ind": "nuclear-energy",
-   "phrase": "microreactor",
-   "hits": 3
-  },
-  {
-   "t": "VRXA",
-   "name": "Veraxa Biotech",
-   "cik": 2079109,
-   "ind": "nuclear-energy",
-   "phrase": "microreactor",
-   "hits": 3
-  },
-  {
-   "t": "IE",
-   "name": "Ivanhoe Electric",
-   "cik": 1879016,
-   "ind": "energy-storage",
-   "phrase": "grid-scale energy storage",
-   "hits": 3
-  },
-  {
-   "t": "DFLI",
-   "name": "Dragonfly Energy",
-   "cik": 1847986,
-   "ind": "energy-storage",
-   "phrase": "solid-state battery",
-   "hits": 3
-  },
-  {
-   "t": "ZEO",
-   "name": "Zeo Energy",
-   "cik": 1865506,
-   "ind": "energy-storage",
-   "phrase": "long-duration energy storage",
-   "hits": 3
-  },
-  {
-   "t": "D",
-   "name": "Dominion Energy Inc",
-   "cik": 715957,
-   "ind": "energy-storage",
-   "phrase": "long-duration energy storage",
-   "hits": 3
-  },
-  {
-   "t": "WVE",
-   "name": "Wave Life Sciences",
-   "cik": 1631574,
-   "ind": "biotechnology",
-   "phrase": "base editing",
-   "hits": 3
-  },
-  {
-   "t": "KRRO",
-   "name": "Korro Bio",
-   "cik": 1703647,
-   "ind": "biotechnology",
-   "phrase": "base editing",
-   "hits": 3
-  },
-  {
-   "t": "NKTX",
-   "name": "Nkarta",
-   "cik": 1787400,
-   "ind": "biotechnology",
-   "phrase": "CRISPR",
-   "hits": 3
-  },
-  {
-   "t": "ACET",
-   "name": "Adicet Bio",
-   "cik": 1720580,
-   "ind": "biotechnology",
-   "phrase": "CRISPR",
    "hits": 3
   }
  ],

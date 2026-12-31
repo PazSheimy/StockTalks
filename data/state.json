@@ -9,14 +9,6 @@
    "hits": 23
   },
   {
-   "t": "NIMU",
-   "name": "Non Invasive Monitoring Systems Inc /Fl/",
-   "cik": 720762,
-   "ind": "space-technology",
-   "phrase": "low Earth orbit",
-   "hits": 18
-  },
-  {
    "t": "NCLA",
    "name": "Nuclea Energy",
    "cik": 2101996,
@@ -57,14 +49,6 @@
    "hits": 12
   },
   {
-   "t": "FJET",
-   "name": "Starfighters Space",
-   "cik": 1947016,
-   "ind": "space-technology",
-   "phrase": "low Earth orbit",
-   "hits": 12
-  },
-  {
    "t": "STI",
    "name": "Solidion Technology",
    "cik": 1881551,
@@ -89,12 +73,12 @@
    "hits": 10
   },
   {
-   "t": "BLGO",
-   "name": "Biolargo Inc",
-   "cik": 880242,
-   "ind": "energy-storage",
-   "phrase": "grid-scale energy storage",
-   "hits": 10
+   "t": "NIMU",
+   "name": "Non Invasive Monitoring Systems Inc /Fl/",
+   "cik": 720762,
+   "ind": "space-technology",
+   "phrase": "launch services",
+   "hits": 9
   },
   {
    "t": "LIS",
@@ -118,6 +102,14 @@
    "cik": 2091680,
    "ind": "ai-infrastructure",
    "phrase": "AI data center",
+   "hits": 8
+  },
+  {
+   "t": "FJET",
+   "name": "Starfighters Space",
+   "cik": 1947016,
+   "ind": "space-technology",
+   "phrase": "launch services",
    "hits": 8
   },
   {
@@ -246,14 +238,6 @@
    "cik": 1874315,
    "ind": "space-technology",
    "phrase": "satellite constellation",
-   "hits": 6
-  },
-  {
-   "t": "LSTM",
-   "name": "Libertystream Infrastructure Partners Inc",
-   "cik": 2107904,
-   "ind": "energy-storage",
-   "phrase": "grid-scale energy storage",
    "hits": 6
   },
   {
@@ -505,6 +489,14 @@
    "hits": 5
   },
   {
+   "t": "BLGO",
+   "name": "Biolargo Inc",
+   "cik": 880242,
+   "ind": "energy-storage",
+   "phrase": "long-duration energy storage",
+   "hits": 5
+  },
+  {
    "t": "TECH",
    "name": "Bio-Techne",
    "cik": 842023,
@@ -574,6 +566,22 @@
    "cik": 1892704,
    "ind": "agricultural-technology",
    "phrase": "precision agriculture",
+   "hits": 5
+  },
+  {
+   "t": "SATT",
+   "name": "Sativus Tech Corp",
+   "cik": 1661600,
+   "ind": "agricultural-technology",
+   "phrase": "vertical farming",
+   "hits": 5
+  },
+  {
+   "t": "UGRO",
+   "name": "urban-gro",
+   "cik": 1706524,
+   "ind": "agricultural-technology",
+   "phrase": "vertical farming",
    "hits": 5
   },
   {
@@ -678,30 +686,6 @@
    "cik": 1811935,
    "ind": "robotics",
    "phrase": "warehouse automation",
-   "hits": 4
-  },
-  {
-   "t": "MNTS",
-   "name": "Momentus",
-   "cik": 1781162,
-   "ind": "space-technology",
-   "phrase": "low Earth orbit",
-   "hits": 4
-  },
-  {
-   "t": "SIDU",
-   "name": "Sidus Space",
-   "cik": 1879726,
-   "ind": "space-technology",
-   "phrase": "low Earth orbit",
-   "hits": 4
-  },
-  {
-   "t": "YSS",
-   "name": "York Space Systems",
-   "cik": 2086587,
-   "ind": "space-technology",
-   "phrase": "low Earth orbit",
    "hits": 4
   },
   {
@@ -1177,27 +1161,43 @@
    "hits": 3
   },
   {
-   "t": "AADX",
-   "name": "Applied Aerospace & Defense",
-   "cik": 2118195,
+   "t": "YSS",
+   "name": "York Space Systems",
+   "cik": 2086587,
    "ind": "space-technology",
-   "phrase": "low Earth orbit",
+   "phrase": "launch services",
    "hits": 3
   },
   {
-   "t": "NSTR",
-   "name": "NorthStar Earth & Space Enterprises",
-   "cik": 2080023,
+   "t": "AMZN",
+   "name": "Amazon Com Inc",
+   "cik": 1018724,
    "ind": "space-technology",
-   "phrase": "low Earth orbit",
+   "phrase": "launch services",
    "hits": 3
   },
   {
-   "t": "KVHI",
-   "name": "Kvh Industries Inc \\De\\",
-   "cik": 1007587,
+   "t": "CMRC",
+   "name": "Commercecom",
+   "cik": 1626450,
    "ind": "space-technology",
-   "phrase": "low Earth orbit",
+   "phrase": "launch services",
+   "hits": 3
+  },
+  {
+   "t": "TVC",
+   "name": "Tennessee Valley Authority",
+   "cik": 1376986,
+   "ind": "nuclear-energy",
+   "phrase": "small modular reactor",
+   "hits": 3
+  },
+  {
+   "t": "MIR",
+   "name": "Mirion Technologies",
+   "cik": 1809987,
+   "ind": "nuclear-energy",
+   "phrase": "small modular reactor",
    "hits": 3
   }
  ],

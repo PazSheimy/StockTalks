@@ -1,6 +1,14 @@
 {
  "discovered": [
   {
+   "t": "SDEV",
+   "name": "Stablecoin Development",
+   "cik": 1389545,
+   "ind": "financial-technology",
+   "phrase": "stablecoin",
+   "hits": 23
+  },
+  {
    "t": "NIMU",
    "name": "Non Invasive Monitoring Systems Inc /Fl/",
    "cik": 720762,
@@ -73,6 +81,14 @@
    "hits": 11
   },
   {
+   "t": "HAWK",
+   "name": "HawkEye 360",
+   "cik": 1750704,
+   "ind": "space-technology",
+   "phrase": "satellite constellation",
+   "hits": 10
+  },
+  {
    "t": "BLGO",
    "name": "Biolargo Inc",
    "cik": 880242,
@@ -105,11 +121,27 @@
    "hits": 8
   },
   {
+   "t": "SCTX",
+   "name": "Scribe Therapeutics",
+   "cik": 1853921,
+   "ind": "biotechnology",
+   "phrase": "base editing",
+   "hits": 8
+  },
+  {
    "t": "HQ",
    "name": "Horizon Quantum",
    "cik": 2088256,
    "ind": "quantum-computing",
    "phrase": "quantum computing",
+   "hits": 8
+  },
+  {
+   "t": "BKKT",
+   "name": "Bakkt",
+   "cik": 1820302,
+   "ind": "financial-technology",
+   "phrase": "payment infrastructure",
    "hits": 8
   },
   {
@@ -126,14 +158,6 @@
    "cik": 2089283,
    "ind": "nuclear-energy",
    "phrase": "small modular reactor",
-   "hits": 7
-  },
-  {
-   "t": "SCTX",
-   "name": "Scribe Therapeutics",
-   "cik": 1853921,
-   "ind": "biotechnology",
-   "phrase": "base editing",
    "hits": 7
   },
   {
@@ -217,6 +241,14 @@
    "hits": 6
   },
   {
+   "t": "SATL",
+   "name": "Satellogic",
+   "cik": 1874315,
+   "ind": "space-technology",
+   "phrase": "satellite constellation",
+   "hits": 6
+  },
+  {
    "t": "LSTM",
    "name": "Libertystream Infrastructure Partners Inc",
    "cik": 2107904,
@@ -238,6 +270,22 @@
    "cik": 1785279,
    "ind": "biotechnology",
    "phrase": "base editing",
+   "hits": 6
+  },
+  {
+   "t": "ALLO",
+   "name": "Allogene Therapeutics",
+   "cik": 1737287,
+   "ind": "biotechnology",
+   "phrase": "CRISPR",
+   "hits": 6
+  },
+  {
+   "t": "DTIL",
+   "name": "Precision Biosciences Inc",
+   "cik": 1357874,
+   "ind": "biotechnology",
+   "phrase": "CRISPR",
    "hits": 6
   },
   {
@@ -361,6 +409,22 @@
    "hits": 6
   },
   {
+   "t": "SBET",
+   "name": "Sharplink",
+   "cik": 1981535,
+   "ind": "financial-technology",
+   "phrase": "digital bank",
+   "hits": 6
+  },
+  {
+   "t": "HYPD",
+   "name": "Hyperion Defi Inc",
+   "cik": 1682639,
+   "ind": "financial-technology",
+   "phrase": "digital bank",
+   "hits": 6
+  },
+  {
    "t": "WULF",
    "name": "Terawulf Inc",
    "cik": 1083301,
@@ -433,14 +497,6 @@
    "hits": 5
   },
   {
-   "t": "HAWK",
-   "name": "HawkEye 360",
-   "cik": 1750704,
-   "ind": "space-technology",
-   "phrase": "launch services",
-   "hits": 5
-  },
-  {
    "t": "EU",
    "name": "enCore Energy",
    "cik": 1500881,
@@ -502,14 +558,6 @@
    "cik": 1874178,
    "ind": "autonomous-transportation",
    "phrase": "robotaxi",
-   "hits": 5
-  },
-  {
-   "t": "BKKT",
-   "name": "Bakkt",
-   "cik": 1820302,
-   "ind": "financial-technology",
-   "phrase": "payment infrastructure",
    "hits": 5
   },
   {
@@ -737,6 +785,14 @@
    "hits": 4
   },
   {
+   "t": "ATDS",
+   "name": "Data443 Risk Mitigation",
+   "cik": 1068689,
+   "ind": "cybersecurity",
+   "phrase": "extended detection and response",
+   "hits": 4
+  },
+  {
    "t": "PSQL",
    "name": "Pasqal Holding",
    "cik": 2119292,
@@ -774,6 +830,14 @@
    "cik": 2095096,
    "ind": "autonomous-transportation",
    "phrase": "autonomous trucking",
+   "hits": 4
+  },
+  {
+   "t": "TKNZ",
+   "name": "T Rowe Price Active Crypto ETF",
+   "cik": 2089855,
+   "ind": "financial-technology",
+   "phrase": "digital bank",
    "hits": 4
   },
   {
@@ -1134,70 +1198,6 @@
    "cik": 2118195,
    "ind": "space-technology",
    "phrase": "low Earth orbit",
-   "hits": 3
-  },
-  {
-   "t": "KVHI",
-   "name": "Kvh Industries Inc \\De\\",
-   "cik": 1007587,
-   "ind": "space-technology",
-   "phrase": "low Earth orbit",
-   "hits": 3
-  },
-  {
-   "t": "GOGO",
-   "name": "Gogo",
-   "cik": 1537054,
-   "ind": "space-technology",
-   "phrase": "low Earth orbit",
-   "hits": 3
-  },
-  {
-   "t": "AMZN",
-   "name": "Amazon Com Inc",
-   "cik": 1018724,
-   "ind": "space-technology",
-   "phrase": "launch services",
-   "hits": 3
-  },
-  {
-   "t": "SATL",
-   "name": "Satellogic",
-   "cik": 1874315,
-   "ind": "space-technology",
-   "phrase": "launch services",
-   "hits": 3
-  },
-  {
-   "t": "CMRC",
-   "name": "Commercecom",
-   "cik": 1626450,
-   "ind": "space-technology",
-   "phrase": "launch services",
-   "hits": 3
-  },
-  {
-   "t": "TVC",
-   "name": "Tennessee Valley Authority",
-   "cik": 1376986,
-   "ind": "nuclear-energy",
-   "phrase": "small modular reactor",
-   "hits": 3
-  },
-  {
-   "t": "MIR",
-   "name": "Mirion Technologies",
-   "cik": 1809987,
-   "ind": "nuclear-energy",
-   "phrase": "small modular reactor",
-   "hits": 3
-  },
-  {
-   "t": "NKLR",
-   "name": "Terra Innovatum Global",
-   "cik": 2067627,
-   "ind": "nuclear-energy",
-   "phrase": "small modular reactor",
    "hits": 3
   }
  ],
